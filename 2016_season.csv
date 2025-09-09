@@ -1,0 +1,381 @@
+,Home Team,Away Team,KO Time,Match Date,Stadium,Attendance,Weekend,Distance between stadiums,Travel duration between stadiums,Capacity,AP Diff,5Y GD
+0,Arsenal,Liverpool,16:00,2016-08-14,"Emirates Stadium, London",60033.0,True,336992,14345,60704,0.6000000000000001,254
+1,Bournemouth,Man Utd,13:30,2016-08-14,"Vitality Stadium, Bournemouth",11355.0,True,402379,15227,11307,0.0,137
+2,Burnley,Swansea,15:00,2016-08-13,"Turf Moor, Burnley",19126.0,True,414346,16276,21744,3.0,-49
+3,Chelsea,West Ham,20:00,2016-08-15,"Stamford Bridge, London",41521.0,False,19308,3318,40173,0.75,138
+4,Crystal Palace,West Brom,15:00,2016-08-13,"Selhurst Park, London",24490.0,True,253645,10475,25486,0.5,-85
+5,Everton,Spurs,15:00,2016-08-13,"Goodison Park, Liverpool",39494.0,True,337061,14380,39414,0.6000000000000001,137
+6,Hull,Leicester,12:30,2016-08-13,"MKM Stadium, Hull",21037.0,True,155771,7933,25400,1.5,-33
+7,Man City,Sunderland,17:30,2016-08-13,"Etihad Stadium, Manchester",54362.0,True,218252,9238,52900,0.5999999999999999,167
+8,Middlesbrough,Stoke,15:00,2016-08-13,"Riverside Stadium, Middlesbrough",32110.0,True,260680,10428,33746,0.0,-46
+9,Southampton,Watford,15:00,2016-08-13,"St. Mary's Stadium, Southampton",31488.0,True,128681,5919,32384,1.5,26
+10,Leicester,Arsenal,17:30,2016-08-20,"King Power Stadium, Leicester",32008.0,True,158560,7766,32259,2.25,151
+11,Liverpool,Burnley,16:00,2017-03-12,"Anfield, Liverpool",53145.0,True,83775,4261,61276,3.0,78
+12,Man Utd,Southampton,20:00,2016-08-19,"Old Trafford, Manchester",75326.0,False,357761,14765,74197,0.75,195
+13,Stoke,Man City,12:30,2016-08-20,"bet365 Stadium, Stoke",27455.0,True,76302,3787,30089,0.9,190
+14,Sunderland,Middlesbrough,13:30,2016-08-21,"Stadium of Light, Sunderland",43515.0,True,50933,2423,48707,0.0,-69
+15,Swansea,Hull,15:00,2016-08-20,"Liberty Stadium, Swansea",20024.0,True,458915,18370,20937,0.75,-57
+16,Spurs,Crystal Palace,15:00,2016-08-20,"White Hart Lane, London",31447.0,True,42402,4306,36284,1.5,57
+17,Watford,Chelsea,15:00,2016-08-20,"Vicarage Road, Watford",20772.0,True,50843,3220,22200,0.0,136
+18,West Brom,Everton,15:00,2016-08-20,"The Hawthorns, West Bromwich",23654.0,True,151621,6374,26445,0.9,-5
+19,West Ham,Bournemouth,16:00,2016-08-21,"London Stadium, London",56977.0,True,234518,9684,62500,0.0,-30
+20,Chelsea,Burnley,15:00,2016-08-27,"Stamford Bridge, London",41607.0,True,385761,15356,40173,1.5,121
+21,Crystal Palace,Bournemouth,15:00,2016-08-27,"Selhurst Park, London",23503.0,True,187655,8567,25486,1.5,-53
+22,Everton,Stoke,15:00,2016-08-27,"Goodison Park, Liverpool",39581.0,True,94143,4358,39414,0.3,3
+23,Hull,Man Utd,17:30,2016-08-27,"MKM Stadium, Hull",24560.0,True,158416,7711,25400,2.25,126
+24,Leicester,Swansea,15:00,2016-08-27,"King Power Stadium, Leicester",31727.0,True,298913,12183,32259,1.5,-24
+25,Man City,West Ham,16:00,2016-08-28,"Etihad Stadium, Manchester",54008.0,True,348903,14600,52900,0.75,228
+26,Southampton,Sunderland,15:00,2016-08-27,"St. Mary's Stadium, Southampton",30152.0,True,518143,20764,32384,0.0,-33
+27,Spurs,Liverpool,12:30,2016-08-27,"White Hart Lane, London",31211.0,True,337290,14472,36284,0.9,191
+28,Watford,Arsenal,15:00,2016-08-27,"Vicarage Road, Watford",20545.0,True,29146,2457,22200,3.0,141
+29,West Brom,Middlesbrough,13:30,2016-08-28,"The Hawthorns, West Bromwich",23690.0,True,292489,11857,26445,0.0,-54
+30,Arsenal,Southampton,15:00,2016-09-10,"Emirates Stadium, London",59962.0,True,146250,7673,60704,0.375,187
+31,Bournemouth,West Brom,15:00,2016-09-10,"Vitality Stadium, Bournemouth",11184.0,True,276143,10205,11307,1.5,-76
+32,Burnley,Hull,15:00,2016-09-10,"Turf Moor, Burnley",18803.0,True,149669,7599,21744,3.0,-58
+33,Liverpool,Leicester,17:30,2016-09-10,"Anfield, Liverpool",51232.0,True,193775,8502,61276,0.75,103
+34,Man Utd,Man City,12:30,2016-09-10,"Old Trafford, Manchester",75272.0,True,6011,638,74197,0.8999999999999999,395
+35,Middlesbrough,Crystal Palace,15:00,2016-09-10,"Riverside Stadium, Middlesbrough",30551.0,True,429254,18273,33746,0.0,-31
+36,Stoke,Spurs,15:00,2016-09-10,"bet365 Stadium, Stoke",27385.0,True,248816,10923,30089,0.3,42
+37,Sunderland,Everton,20:00,2016-09-12,"Stadium of Light, Sunderland",42406.0,False,271092,11367,48707,0.0,-20
+38,Swansea,Chelsea,16:00,2016-09-11,"Liberty Stadium, Swansea",20865.0,True,300553,12003,20937,1.5,122
+39,West Ham,Watford,15:00,2016-09-10,"London Stadium, London",56974.0,True,50052,3730,62500,0.0,-18
+40,Chelsea,Liverpool,20:00,2016-09-16,"Stamford Bridge, London",41514.0,False,355119,14351,40173,0.0,249
+41,Crystal Palace,Stoke,14:15,2016-09-18,"Selhurst Park, London",23781.0,True,312045,12841,25486,1.5,-77
+42,Everton,Middlesbrough,17:30,2016-09-17,"Goodison Park, Liverpool",39074.0,True,234538,9742,39414,0.0,49
+43,Hull,Arsenal,15:00,2016-09-17,"MKM Stadium, Hull",22536.0,True,293238,13708,25400,2.25,118
+44,Leicester,Burnley,15:00,2016-09-17,"King Power Stadium, Leicester",31916.0,True,227864,9788,32259,1.5,-25
+45,Man City,Bournemouth,15:00,2016-09-17,"Etihad Stadium, Manchester",54335.0,True,403262,16318,52900,3.0,214
+46,Southampton,Swansea,14:15,2016-09-18,"St. Mary's Stadium, Southampton",29087.0,True,274590,11037,32384,1.5,12
+47,Spurs,Sunderland,16:30,2016-09-18,"White Hart Lane, London",31251.0,True,444319,17318,36284,2.4,19
+48,Watford,Man Utd,12:00,2016-09-18,"Vicarage Road, Watford",21118.0,True,297373,11840,22200,3.0,149
+49,West Brom,West Ham,15:00,2016-09-17,"The Hawthorns, West Bromwich",22209.0,True,224632,9590,26445,0.75,-62
+50,Arsenal,Chelsea,17:30,2016-09-24,"Emirates Stadium, London",60028.0,True,11797,2903,60704,1.5,297
+51,Bournemouth,Everton,15:00,2016-09-24,"Vitality Stadium, Bournemouth",11291.0,True,422587,16197,11307,1.5,27
+52,Burnley,Watford,20:00,2016-09-26,"Turf Moor, Burnley",18519.0,False,349381,13855,21744,0.0,-35
+53,Liverpool,Hull,15:00,2016-09-24,"Anfield, Liverpool",53109.0,True,206823,9009,61276,0.75,70
+54,Man Utd,Leicester,12:30,2016-09-24,"Old Trafford, Manchester",75256.0,True,172443,7744,74197,0.0,159
+55,Middlesbrough,Spurs,15:00,2016-09-24,"Riverside Stadium, Middlesbrough",32703.0,True,405329,15481,33746,0.0,88
+56,Stoke,West Brom,15:00,2016-09-24,"bet365 Stadium, Stoke",27645.0,True,64677,2772,30089,0.0,-100
+57,Sunderland,Crystal Palace,15:00,2016-09-24,"Stadium of Light, Sunderland",38941.0,True,468561,20005,48707,0.0,-100
+58,Swansea,Man City,15:00,2016-09-24,"Liberty Stadium, Swansea",20786.0,True,366296,14716,20937,1.7999999999999998,212
+59,West Ham,Southampton,16:00,2016-09-25,"London Stadium, London",56864.0,True,193251,8467,62500,0.375,28
+60,Burnley,Arsenal,16:30,2016-10-02,"Turf Moor, Burnley",20982.0,True,369267,15341,21744,3.0,126
+61,Everton,Crystal Palace,20:00,2016-09-30,"Goodison Park, Liverpool",38758.0,False,399721,16277,39414,0.5,18
+62,Hull,Chelsea,15:00,2016-10-01,"MKM Stadium, Hull",21257.0,True,306722,14748,25400,3.0,113
+63,Leicester,Southampton,14:15,2016-10-02,"King Power Stadium, Leicester",31563.0,True,251483,10467,32259,0.75,36
+64,Man Utd,Stoke,12:00,2016-10-02,"Old Trafford, Manchester",75251.0,True,72111,3577,74197,1.2,113
+65,Sunderland,West Brom,15:00,2016-10-01,"Stadium of Light, Sunderland",40043.0,True,331871,13397,48707,1.2,-123
+66,Swansea,Liverpool,12:30,2016-10-01,"Liberty Stadium, Swansea",20862.0,True,278233,14558,20937,0.9,79
+67,Spurs,Man City,14:15,2016-10-02,"White Hart Lane, London",31793.0,True,319168,13890,36284,1.2000000000000002,324
+68,Watford,Bournemouth,15:00,2016-10-01,"Vicarage Road, Watford",20575.0,True,170121,7057,22200,0.0,-32
+69,West Ham,Middlesbrough,15:00,2016-10-01,"London Stadium, London",56945.0,True,405700,15658,62500,0.0,-8
+70,Arsenal,Swansea,15:00,2016-10-15,"Emirates Stadium, London",60007.0,True,311856,13855,60704,0.3,127
+71,Bournemouth,Hull,15:00,2016-10-15,"Vitality Stadium, Bournemouth",11029.0,True,436789,17403,11307,0.0,-55
+72,Chelsea,Leicester,12:30,2016-10-15,"Stamford Bridge, London",41547.0,True,182049,8519,40173,0.75,146
+73,Crystal Palace,West Ham,17:30,2016-10-15,"Selhurst Park, London",25643.0,True,22425,3456,25486,0.5,-39
+74,Liverpool,Man Utd,20:00,2016-10-17,"Anfield, Liverpool",52769.0,False,53806,2958,61276,1.5000000000000002,262
+75,Man City,Everton,15:00,2016-10-15,"Etihad Stadium, Manchester",54512.0,True,58339,3296,52900,0.9,285
+76,Middlesbrough,Watford,13:30,2016-10-16,"Riverside Stadium, Middlesbrough",28131.0,True,381077,15316,33746,0.0,-10
+77,Southampton,Burnley,16:00,2016-10-16,"St. Mary's Stadium, Southampton",29040.0,True,412624,16098,32384,0.0,11
+78,Stoke,Sunderland,15:00,2016-10-15,"bet365 Stadium, Stoke",27701.0,True,299823,12090,30089,1.2,-115
+79,West Brom,Spurs,15:00,2016-10-15,"The Hawthorns, West Bromwich",24263.0,True,194992,8925,26445,0.8999999999999999,34
+80,Arsenal,Middlesbrough,15:00,2016-10-22,"Emirates Stadium, London",59982.0,True,390835,16296,60704,0.0,151
+81,Bournemouth,Spurs,12:30,2016-10-22,"Vitality Stadium, Bournemouth",11201.0,True,203229,8894,11307,3.0,66
+82,Burnley,Everton,15:00,2016-10-22,"Turf Moor, Burnley",21416.0,True,81011,4009,21744,3.0,24
+83,Chelsea,Man Utd,16:00,2016-10-23,"Stamford Bridge, London",41424.0,True,335584,13425,40173,0.2999999999999998,305
+84,Hull,Stoke,15:00,2016-10-22,"MKM Stadium, Hull",18522.0,True,204381,9161,25400,1.5,-79
+85,Leicester,Crystal Palace,15:00,2016-10-22,"King Power Stadium, Leicester",31969.0,True,226986,10569,32259,0.0,-31
+86,Liverpool,West Brom,17:30,2016-10-22,"Anfield, Liverpool",53218.0,True,150375,6220,61276,0.0,49
+87,Man City,Southampton,13:30,2016-10-23,"Etihad Stadium, Manchester",53731.0,True,361995,15100,52900,1.125,272
+88,Swansea,Watford,15:00,2016-10-22,"Liberty Stadium, Swansea",20694.0,True,303938,11942,20937,0.0,-34
+89,West Ham,Sunderland,15:00,2016-10-22,"London Stadium, London",56985.0,True,444951,17396,62500,0.75,-77
+90,Crystal Palace,Liverpool,17:30,2016-10-29,"Selhurst Park, London",25628.0,True,399416,16422,25486,0.5,72
+91,Everton,West Ham,13:30,2016-10-30,"Goodison Park, Liverpool",39574.0,True,366701,15045,39414,1.875,41
+92,Man Utd,Burnley,15:00,2016-10-29,"Old Trafford, Manchester",75325.0,True,56487,2960,74197,1.5,134
+93,Middlesbrough,Bournemouth,15:00,2016-10-29,"Riverside Stadium, Middlesbrough",29600.0,True,535031,20746,33746,0.0,-22
+94,Southampton,Chelsea,16:00,2016-10-30,"St. Mary's Stadium, Southampton",31827.0,True,125076,6000,32384,0.375,182
+95,Stoke,Swansea,20:00,2016-10-31,"bet365 Stadium, Stoke",26602.0,False,295623,11759,30089,0.3,-70
+96,Sunderland,Arsenal,12:30,2016-10-29,"Stadium of Light, Sunderland",44322.0,True,430609,18007,48707,2.1,82
+97,Spurs,Leicester,15:00,2016-10-29,"White Hart Lane, London",31868.0,True,158261,7837,36284,0.75,88
+98,Watford,Hull,15:00,2016-10-29,"Vicarage Road, Watford",20022.0,True,288743,12482,22200,0.0,-43
+99,West Brom,Man City,15:00,2016-10-29,"The Hawthorns, West Bromwich",22470.0,True,132825,5747,26445,2.7,182
+100,Arsenal,Spurs,12:00,2016-11-06,"Emirates Stadium, London",60039.0,True,7291,1455,60704,0.3,239
+101,Bournemouth,Sunderland,15:00,2016-11-05,"Vitality Stadium, Bournemouth",11084.0,True,558074,21824,11307,1.5,-91
+102,Burnley,Crystal Palace,15:00,2016-11-05,"Turf Moor, Burnley",19196.0,True,432047,17324,21744,1.5,-56
+103,Chelsea,Everton,17:30,2016-11-05,"Stamford Bridge, London",41429.0,True,355793,14396,40173,0.8999999999999999,195
+104,Hull,Southampton,14:15,2016-11-06,"MKM Stadium, Hull",17768.0,True,406634,17099,25400,3.0,3
+105,Leicester,West Brom,16:30,2016-11-06,"King Power Stadium, Leicester",31879.0,True,78431,3539,32259,0.75,-54
+106,Liverpool,Watford,14:15,2016-11-06,"Anfield, Liverpool",53163.0,True,316357,12786,61276,0.0,93
+107,Man City,Middlesbrough,15:00,2016-11-05,"Etihad Stadium, Manchester",54294.0,True,179001,7500,52900,0.0,236
+108,Swansea,Man Utd,15:00,2016-11-06,"Liberty Stadium, Swansea",20938.0,True,364884,14373,20937,0.8999999999999999,135
+109,West Ham,Stoke,15:00,2016-11-05,"London Stadium, London",56970.0,True,280077,11541,62500,0.75,-54
+110,Crystal Palace,Man City,15:00,2016-11-19,"Selhurst Park, London",25529.0,True,381293,15840,25486,2.0,205
+111,Everton,Swansea,15:00,2016-11-19,"Goodison Park, Liverpool",38773.0,True,279969,14461,39414,1.2,25
+112,Man Utd,Arsenal,12:30,2016-11-19,"Old Trafford, Manchester",75264.0,True,314910,13514,74197,1.5,310
+113,Middlesbrough,Chelsea,16:00,2016-11-20,"Riverside Stadium, Middlesbrough",32704.0,True,404785,17315,33746,0.0,146
+114,Southampton,Liverpool,15:00,2016-11-19,"St. Mary's Stadium, Southampton",31848.0,True,381982,15093,32384,0.375,139
+115,Stoke,Bournemouth,15:00,2016-11-19,"bet365 Stadium, Stoke",27815.0,True,334663,13293,30089,3.0,-68
+116,Sunderland,Hull,15:00,2016-11-19,"Stadium of Light, Sunderland",41271.0,True,219632,8727,48707,2.25,-102
+117,Spurs,West Ham,17:30,2016-11-19,"White Hart Lane, London",31212.0,True,19115,1588,36284,0.375,80
+118,Watford,Leicester,15:00,2016-11-19,"Vicarage Road, Watford",20640.0,True,137880,6130,22200,3.0,-10
+119,West Brom,Burnley,20:00,2016-11-21,"The Hawthorns, West Bromwich",23016.0,False,181589,7334,26445,1.5,-79
+120,Arsenal,Bournemouth,14:15,2016-11-27,"Emirates Stadium, London",59978.0,True,187517,8891,60704,3.0,129
+121,Burnley,Man City,12:30,2016-11-26,"Turf Moor, Burnley",21794.0,True,46948,2777,21744,1.5,211
+122,Chelsea,Spurs,17:30,2016-11-26,"Stamford Bridge, London",41513.0,True,18446,3840,40173,0.6,234
+123,Hull,West Brom,15:00,2016-11-26,"MKM Stadium, Hull",18086.0,True,230678,9685,25400,0.0,-87
+124,Leicester,Middlesbrough,15:00,2016-11-26,"King Power Stadium, Leicester",32058.0,True,254148,10660,32259,0.0,0
+125,Liverpool,Sunderland,15:00,2016-11-26,"Anfield, Liverpool",53114.0,True,273089,11458,61276,1.2,34
+126,Man Utd,West Ham,16:30,2016-11-27,"Old Trafford, Manchester",75313.0,True,344669,14265,74197,1.125,151
+127,Southampton,Everton,16:30,2016-11-27,"St. Mary's Stadium, Southampton",31132.0,True,382656,15138,32384,0.75,85
+128,Swansea,Crystal Palace,15:00,2016-11-26,"Liberty Stadium, Swansea",20276.0,True,313069,14230,20937,0.0,-55
+129,Watford,Stoke,12:00,2016-11-27,"Vicarage Road, Watford",20058.0,True,229538,9184,22200,0.0,-56
+130,Bournemouth,Liverpool,13:30,2016-12-04,"Vitality Stadium, Bournemouth",11183.0,True,421914,16152,11307,3.0,81
+131,Crystal Palace,Southampton,15:00,2016-12-03,"Selhurst Park, London",25393.0,True,146388,7349,25486,2.0,5
+132,Everton,Man Utd,16:00,2016-12-04,"Goodison Park, Liverpool",39550.0,True,54506,2979,39414,0.3,208
+133,Man City,Chelsea,12:30,2016-12-03,"Etihad Stadium, Manchester",54457.0,True,338007,13684,52900,0.3,382
+134,Middlesbrough,Hull,20:00,2016-12-05,"Riverside Stadium, Middlesbrough",27395.0,False,180324,6995,33746,0.0,-33
+135,Stoke,Burnley,15:00,2016-12-03,"bet365 Stadium, Stoke",27306.0,True,125067,5374,30089,1.5,-71
+136,Sunderland,Leicester,15:00,2016-12-03,"Stadium of Light, Sunderland",39725.0,True,293322,12143,48707,1.5,-69
+137,Spurs,Swansea,15:00,2016-12-03,"White Hart Lane, London",31663.0,True,314797,13984,36284,2.4,64
+138,West Brom,Watford,15:00,2016-12-03,"The Hawthorns, West Bromwich",22244.0,True,174987,7353,26445,1.5,-64
+139,West Ham,Arsenal,17:30,2016-12-03,"London Stadium, London",56980.0,True,8805,1885,62500,1.875,143
+140,Arsenal,Stoke,15:00,2016-12-10,"Emirates Stadium, London",59964.0,True,249622,10764,60704,0.9,105
+141,Burnley,Bournemouth,15:00,2016-12-10,"Turf Moor, Burnley",19680.0,True,453385,17809,21744,0.0,-47
+142,Chelsea,West Brom,12:00,2016-12-11,"Stamford Bridge, London",41622.0,True,209349,8403,40173,0.3,92
+143,Hull,Crystal Palace,15:00,2016-12-10,"MKM Stadium, Hull",17403.0,True,331190,15706,25400,0.0,-64
+144,Leicester,Man City,17:30,2016-12-10,"King Power Stadium, Leicester",31966.0,True,179100,8201,32259,0.75,236
+145,Liverpool,West Ham,16:30,2016-12-11,"Anfield, Liverpool",53068.0,True,366001,15023,61276,0.375,95
+146,Man Utd,Spurs,14:15,2016-12-11,"Old Trafford, Manchester",75271.0,True,315029,13600,74197,0.3,247
+147,Southampton,Middlesbrough,14:15,2016-12-11,"St. Mary's Stadium, Southampton",28976.0,True,478892,19027,32384,0.0,36
+148,Swansea,Sunderland,15:00,2016-12-10,"Liberty Stadium, Swansea",20453.0,True,559480,22421,20937,0.0,-93
+149,Watford,Everton,12:30,2016-12-10,"Vicarage Road, Watford",20769.0,True,317582,12810,22200,0.0,39
+150,Bournemouth,Leicester,19:45,2016-12-13,"Vitality Stadium, Bournemouth",11068.0,False,275795,10671,11307,0.0,-22
+151,Crystal Palace,Man Utd,20:00,2016-12-14,"Selhurst Park, London",25547.0,False,379880,15497,25486,2.5,128
+152,Middlesbrough,Liverpool,19:45,2016-12-14,"Riverside Stadium, Middlesbrough",32704.0,False,234160,9839,33746,0.0,103
+153,Sunderland,Chelsea,19:45,2016-12-14,"Stadium of Light, Sunderland",41008.0,False,444093,19047,48707,1.5000000000000002,77
+154,West Brom,Swansea,20:00,2016-12-14,"The Hawthorns, West Bromwich",21467.0,False,233029,9336,26445,0.8999999999999999,-78
+155,West Ham,Burnley,19:45,2016-12-14,"London Stadium, London",56990.0,False,398089,16127,62500,3.0,-33
+156,Everton,Arsenal,19:45,2016-12-13,"Goodison Park, Liverpool",39510.0,False,336941,14295,39414,1.2,200
+157,Man City,Watford,20:00,2016-12-14,"Etihad Stadium, Manchester",51527.0,False,299258,12363,52900,3.0,226
+158,Stoke,Southampton,20:00,2016-12-14,"bet365 Stadium, Stoke",27002.0,False,293396,12075,30089,0.0,-10
+159,Spurs,Hull,20:00,2016-12-14,"White Hart Lane, London",31347.0,False,311777,12831,36284,2.25,55
+160,Bournemouth,Southampton,13:30,2016-12-18,"Vitality Stadium, Bournemouth",11113.0,True,50882,2519,11307,0.0,14
+161,Crystal Palace,Chelsea,12:30,2016-12-17,"Selhurst Park, London",25259.0,True,14262,2582,25486,1.0,115
+162,Everton,Liverpool,20:00,2016-12-19,"Goodison Park, Liverpool",39590.0,False,1977,331,39414,1.2000000000000002,152
+163,Man City,Arsenal,16:00,2016-12-18,"Etihad Stadium, Manchester",54409.0,True,319143,13850,52900,0.0,387
+164,Middlesbrough,Swansea,15:00,2016-12-17,"Riverside Stadium, Middlesbrough",28302.0,True,517771,20465,33746,0.0,-24
+165,Stoke,Leicester,15:00,2016-12-17,"bet365 Stadium, Stoke",27663.0,True,101749,4446,30089,0.75,-46
+166,Sunderland,Watford,15:00,2016-12-17,"Stadium of Light, Sunderland",40267.0,True,420385,17047,48707,1.5,-79
+167,Spurs,Burnley,16:00,2016-12-18,"White Hart Lane, London",31467.0,True,367932,15477,36284,1.5,63
+168,West Brom,Man Utd,17:30,2016-12-17,"The Hawthorns, West Bromwich",26308.0,True,131412,5404,26445,0.5999999999999999,105
+169,West Ham,Hull,15:00,2016-12-17,"London Stadium, London",56952.0,True,312409,12909,62500,0.75,-41
+170,Arsenal,West Brom,15:00,2016-12-26,"Emirates Stadium, London",59925.0,False,195272,8924,60704,2.1,97
+171,Burnley,Middlesbrough,15:00,2016-12-26,"Turf Moor, Burnley",21562.0,False,140691,7328,21744,0.0,-25
+172,Chelsea,Bournemouth,15:00,2016-12-26,"Stamford Bridge, London",41384.0,False,165859,7339,40173,0.0,124
+173,Hull,Man City,17:15,2016-12-26,"MKM Stadium, Hull",23134.0,False,152617,7020,25400,2.25,203
+174,Leicester,Everton,15:00,2016-12-26,"King Power Stadium, Leicester",31985.0,False,197896,8828,32259,1.5,49
+175,Liverpool,Stoke,17:15,2016-12-27,"Anfield, Liverpool",53094.0,False,93443,4336,61276,0.5999999999999999,57
+176,Man Utd,Sunderland,15:00,2016-12-26,"Old Trafford, Manchester",75325.0,False,225096,9934,74197,1.5000000000000002,90
+177,Southampton,Spurs,19:45,2016-12-28,"St. Mary's Stadium, Southampton",31853.0,False,163297,7834,32384,1.875,124
+178,Swansea,West Ham,15:00,2016-12-26,"Liberty Stadium, Swansea",20757.0,False,368195,14522,20937,0.375,-32
+179,Watford,Crystal Palace,12:30,2016-12-26,"Vicarage Road, Watford",20304.0,False,94759,5368,22200,0.0,-41
+180,Arsenal,Crystal Palace,16:00,2017-01-01,"Emirates Stadium, London",59975.0,True,20722,4101,60704,2.5,120
+181,Burnley,Sunderland,15:00,2016-12-31,"Turf Moor, Burnley",21124.0,True,181165,9052,21744,1.5,-94
+182,Chelsea,Stoke,15:00,2016-12-31,"Stamford Bridge, London",41601.0,True,267749,10769,40173,1.2,100
+183,Hull,Everton,20:00,2016-12-30,"MKM Stadium, Hull",20111.0,False,206942,9322,25400,0.75,16
+184,Leicester,West Ham,15:00,2016-12-31,"King Power Stadium, Leicester",32060.0,True,188319,8516,32259,0.75,-8
+185,Liverpool,Man City,17:30,2016-12-31,"Anfield, Liverpool",53120.0,True,57458,3131,61276,0.3,339
+186,Man Utd,Middlesbrough,15:00,2016-12-31,"Old Trafford, Manchester",75314.0,True,185845,8196,74197,0.0,159
+187,Southampton,West Brom,15:00,2016-12-31,"St. Mary's Stadium, Southampton",30975.0,True,236211,9145,32384,0.0,-18
+188,Swansea,Bournemouth,15:00,2016-12-31,"Liberty Stadium, Swansea",20316.0,True,317472,12143,20937,1.5,-46
+189,Watford,Spurs,13:30,2017-01-01,"Vicarage Road, Watford",20882.0,True,32452,2538,22200,3.0,78
+190,Bournemouth,Arsenal,19:45,2017-01-03,"Vitality Stadium, Bournemouth",11202.0,False,175389,8928,11307,3.0,129
+191,Crystal Palace,Swansea,20:00,2017-01-03,"Selhurst Park, London",24913.0,False,311054,14506,25486,0.0,-55
+192,Everton,Southampton,15:00,2017-01-02,"Goodison Park, Liverpool",38891.0,False,379793,15545,39414,0.75,85
+193,Man City,Burnley,15:00,2017-01-02,"Etihad Stadium, Manchester",54463.0,False,46434,2734,52900,1.5,211
+194,Middlesbrough,Leicester,12:30,2017-01-02,"Riverside Stadium, Middlesbrough",32437.0,False,254014,10411,33746,0.0,0
+195,Stoke,Watford,20:00,2017-01-03,"bet365 Stadium, Stoke",27010.0,False,228812,9351,30089,0.0,-56
+196,Sunderland,Liverpool,15:00,2017-01-02,"Stadium of Light, Sunderland",46494.0,False,276229,11550,48707,1.2,34
+197,Spurs,Chelsea,20:00,2017-01-04,"White Hart Lane, London",31491.0,False,33943,3850,36284,0.6,234
+198,West Brom,Hull,15:00,2017-01-02,"The Hawthorns, West Bromwich",23402.0,False,231176,9543,26445,0.0,-87
+199,West Ham,Man Utd,17:15,2017-01-02,"London Stadium, London",56996.0,False,347912,14197,62500,1.125,151
+200,Burnley,Southampton,15:00,2017-01-14,"Turf Moor, Burnley",20254.0,True,412118,16592,21744,0.0,11
+201,Everton,Man City,13:30,2017-01-15,"Goodison Park, Liverpool",39588.0,True,58157,3153,39414,0.9,285
+202,Hull,Bournemouth,15:00,2017-01-14,"MKM Stadium, Hull",17963.0,True,447901,18317,25400,0.0,-55
+203,Leicester,Chelsea,17:30,2017-01-14,"King Power Stadium, Leicester",32066.0,True,183069,8421,32259,0.75,146
+204,Man Utd,Liverpool,16:00,2017-01-15,"Old Trafford, Manchester",75276.0,True,53923,2979,74197,1.5000000000000002,262
+205,Sunderland,Stoke,15:00,2017-01-14,"Stadium of Light, Sunderland",42722.0,True,299988,12159,48707,1.2,-115
+206,Swansea,Arsenal,15:00,2017-01-14,"Liberty Stadium, Swansea",20875.0,True,310934,13872,20937,0.3,127
+207,Spurs,West Brom,12:30,2017-01-14,"White Hart Lane, London",31613.0,True,195570,9051,36284,0.8999999999999999,34
+208,Watford,Middlesbrough,15:00,2017-01-14,"Vicarage Road, Watford",20659.0,True,380888,15515,22200,0.0,-10
+209,West Ham,Crystal Palace,15:00,2017-01-14,"London Stadium, London",56984.0,True,23457,3247,62500,0.5,-39
+210,Arsenal,Burnley,14:15,2017-01-22,"Emirates Stadium, London",59955.0,True,367634,15350,60704,3.0,126
+211,Bournemouth,Watford,15:00,2017-01-21,"Vitality Stadium, Bournemouth",11123.0,True,168612,6978,11307,0.0,-32
+212,Chelsea,Hull,16:30,2017-01-22,"Stamford Bridge, London",41605.0,True,303267,14775,40173,3.0,113
+213,Crystal Palace,Everton,15:00,2017-01-21,"Selhurst Park, London",25594.0,True,400089,16467,25486,0.5,18
+214,Liverpool,Swansea,12:30,2017-01-21,"Anfield, Liverpool",53169.0,True,280088,14556,61276,0.9,79
+215,Man City,Spurs,17:30,2017-01-21,"Etihad Stadium, Manchester",54402.0,True,319263,13936,52900,1.2000000000000002,324
+216,Middlesbrough,West Ham,15:00,2017-01-21,"Riverside Stadium, Middlesbrough",30848.0,True,405966,15556,33746,0.0,-8
+217,Southampton,Leicester,12:00,2017-01-22,"St. Mary's Stadium, Southampton",30548.0,True,235864,9611,32384,0.75,36
+218,Stoke,Man Utd,15:00,2017-01-21,"bet365 Stadium, Stoke",27423.0,True,74889,3443,30089,1.2,113
+219,West Brom,Sunderland,15:00,2017-01-21,"The Hawthorns, West Bromwich",24380.0,True,331740,13594,26445,1.2,-123
+220,Arsenal,Watford,19:45,2017-01-31,"Emirates Stadium, London",60035.0,False,29804,2601,60704,3.0,141
+221,Bournemouth,Crystal Palace,19:45,2017-01-31,"Vitality Stadium, Bournemouth",11286.0,False,186100,8356,11307,1.5,-53
+222,Burnley,Leicester,19:45,2017-01-31,"Turf Moor, Burnley",19202.0,False,226800,9571,21744,1.5,-25
+223,Man Utd,Hull,20:00,2017-02-01,"Old Trafford, Manchester",75297.0,False,158829,7484,74197,2.25,126
+224,Middlesbrough,West Brom,19:45,2017-01-31,"Riverside Stadium, Middlesbrough",27316.0,False,292563,11666,33746,0.0,-54
+225,Sunderland,Spurs,19:45,2017-01-31,"Stadium of Light, Sunderland",40058.0,False,444636,17212,48707,2.4,19
+226,Swansea,Southampton,19:45,2017-01-31,"Liberty Stadium, Swansea",20359.0,False,276205,10925,20937,1.5,12
+227,West Ham,Man City,19:45,2017-02-01,"London Stadium, London",56980.0,False,349325,14540,62500,0.75,228
+228,Liverpool,Chelsea,20:00,2017-01-31,"Anfield, Liverpool",53157.0,False,355105,14106,61276,0.0,249
+229,Stoke,Everton,20:00,2017-02-01,"bet365 Stadium, Stoke",27612.0,False,95098,4414,30089,0.3,3
+230,Chelsea,Arsenal,12:30,2017-02-04,"Stamford Bridge, London",41490.0,True,12697,2720,40173,1.5,297
+231,Crystal Palace,Sunderland,15:00,2017-02-04,"Selhurst Park, London",25310.0,True,489698,20114,25486,0.0,-100
+232,Everton,Bournemouth,15:00,2017-02-04,"Goodison Park, Liverpool",39026.0,True,421060,16763,39414,1.5,27
+233,Hull,Liverpool,15:00,2017-02-04,"MKM Stadium, Hull",24822.0,True,206269,9277,25400,0.75,70
+234,Leicester,Man Utd,16:00,2017-02-05,"King Power Stadium, Leicester",32072.0,True,177687,7858,32259,0.0,159
+235,Man City,Swansea,13:30,2017-02-05,"Etihad Stadium, Manchester",54065.0,True,364222,14784,52900,1.7999999999999998,212
+236,Southampton,West Ham,15:00,2017-02-04,"St. Mary's Stadium, Southampton",31891.0,True,192937,8499,32384,0.375,28
+237,Spurs,Middlesbrough,17:30,2017-02-04,"White Hart Lane, London",31949.0,True,405068,15580,36284,0.0,88
+238,Watford,Burnley,15:00,2017-02-04,"Vicarage Road, Watford",20178.0,True,347550,13770,22200,0.0,-35
+239,West Brom,Stoke,15:00,2017-02-04,"The Hawthorns, West Bromwich",23921.0,True,63577,2747,26445,0.0,-100
+240,Arsenal,Hull,12:30,2017-02-11,"Emirates Stadium, London",59962.0,True,297544,13546,60704,2.25,118
+241,Bournemouth,Man City,20:00,2017-02-13,"Vitality Stadium, Bournemouth",11129.0,False,403791,15570,11307,3.0,214
+242,Burnley,Chelsea,13:30,2017-02-12,"Turf Moor, Burnley",21744.0,True,388130,15175,21744,1.5,121
+243,Liverpool,Spurs,17:30,2017-02-11,"Anfield, Liverpool",53159.0,True,336361,14358,61276,0.9,191
+244,Man Utd,Watford,15:00,2017-02-11,"Old Trafford, Manchester",75301.0,True,295024,12027,74197,3.0,149
+245,Middlesbrough,Everton,15:00,2017-02-11,"Riverside Stadium, Middlesbrough",31496.0,True,234834,9884,33746,0.0,49
+246,Stoke,Crystal Palace,15:00,2017-02-11,"bet365 Stadium, Stoke",27007.0,True,313324,12807,30089,1.5,-77
+247,Sunderland,Southampton,15:00,2017-02-11,"Stadium of Light, Sunderland",39931.0,True,533072,21260,48707,0.0,-33
+248,Swansea,Leicester,16:00,2017-02-12,"Liberty Stadium, Swansea",20391.0,True,300384,12067,20937,1.5,-24
+249,West Ham,West Brom,15:00,2017-02-11,"London Stadium, London",56983.0,True,225728,9702,62500,0.75,-62
+250,Chelsea,Swansea,15:00,2017-02-25,"Stamford Bridge, London",41612.0,True,298222,12265,40173,1.5,122
+251,Crystal Palace,Middlesbrough,15:00,2017-02-25,"Selhurst Park, London",25416.0,True,450447,18376,25486,0.0,-31
+252,Everton,Sunderland,15:00,2017-02-25,"Goodison Park, Liverpool",39595.0,True,271759,11544,39414,0.0,-20
+253,Hull,Burnley,15:00,2017-02-25,"MKM Stadium, Hull",20156.0,True,142080,7711,25400,3.0,-58
+254,Leicester,Liverpool,20:00,2017-02-27,"King Power Stadium, Leicester",32034.0,False,197223,8783,32259,0.75,103
+255,Man City,Man Utd,20:00,2017-04-27,"Etihad Stadium, Manchester",54176.0,False,6366,742,52900,0.8999999999999999,395
+256,Southampton,Arsenal,19:45,2017-05-10,"St. Mary's Stadium, Southampton",31474.0,False,135457,7869,32384,0.375,187
+257,Spurs,Stoke,13:30,2017-02-26,"White Hart Lane, London",31864.0,True,249920,10891,36284,0.3,42
+258,Watford,West Ham,17:30,2017-02-25,"Vicarage Road, Watford",20702.0,True,49176,3537,22200,0.0,-18
+259,West Brom,Bournemouth,15:00,2017-02-25,"The Hawthorns, West Bromwich",24162.0,True,272069,10869,26445,1.5,-76
+260,Leicester,Hull,15:00,2017-03-04,"King Power Stadium, Leicester",31971.0,True,161490,7954,32259,1.5,-33
+261,Liverpool,Arsenal,17:30,2017-03-04,"Anfield, Liverpool",53146.0,True,336242,14273,61276,0.6000000000000001,254
+262,Man Utd,Bournemouth,12:30,2017-03-04,"Old Trafford, Manchester",75245.0,True,399028,15982,74197,0.0,137
+263,Stoke,Middlesbrough,15:00,2017-03-04,"bet365 Stadium, Stoke",27644.0,True,260572,10353,30089,0.0,-46
+264,Sunderland,Man City,16:00,2017-03-05,"Stadium of Light, Sunderland",41107.0,True,219816,9314,48707,0.5999999999999999,167
+265,Swansea,Burnley,15:00,2017-03-04,"Liberty Stadium, Swansea",20679.0,True,415061,16304,20937,3.0,-49
+266,Spurs,Everton,13:30,2017-03-05,"White Hart Lane, London",31962.0,True,337964,14517,36284,0.6000000000000001,137
+267,Watford,Southampton,15:00,2017-03-04,"Vicarage Road, Watford",20670.0,True,128854,5839,22200,1.5,26
+268,West Brom,Crystal Palace,15:00,2017-03-04,"The Hawthorns, West Bromwich",24051.0,True,254308,10431,26445,0.5,-85
+269,West Ham,Chelsea,20:00,2017-03-06,"London Stadium, London",56984.0,False,19346,3636,62500,0.75,138
+270,Arsenal,Leicester,19:45,2017-04-26,"Emirates Stadium, London",59829.0,False,157963,7710,60704,2.25,151
+271,Bournemouth,West Ham,15:00,2017-03-11,"Vitality Stadium, Bournemouth",11369.0,True,232869,9559,11307,0.0,-30
+272,Burnley,Liverpool,15:00,2016-08-20,"Turf Moor, Burnley",21313.0,True,86148,4192,21744,3.0,78
+273,Chelsea,Watford,20:00,2017-05-15,"Stamford Bridge, London",41473.0,False,49340,3373,40173,0.0,136
+274,Crystal Palace,Spurs,20:00,2017-04-26,"Selhurst Park, London",25596.0,False,43059,4547,25486,1.5,57
+275,Everton,West Brom,15:00,2017-03-11,"Goodison Park, Liverpool",39592.0,True,151074,6242,39414,0.9,-5
+276,Hull,Swansea,15:00,2017-03-11,"MKM Stadium, Hull",19195.0,True,455885,18485,25400,0.75,-57
+277,Man City,Stoke,20:00,2017-03-08,"Etihad Stadium, Manchester",52625.0,False,76345,3913,52900,0.9,190
+278,Middlesbrough,Sunderland,19:45,2017-04-26,"Riverside Stadium, Middlesbrough",30742.0,False,50265,2390,33746,0.0,-69
+279,Southampton,Man Utd,19:45,2017-05-17,"St. Mary's Stadium, Southampton",31425.0,False,362447,14167,32384,0.75,195
+280,Bournemouth,Swansea,17:30,2017-03-18,"Vitality Stadium, Bournemouth",11240.0,True,314521,12097,11307,1.5,-46
+281,Crystal Palace,Watford,15:00,2017-03-18,"Selhurst Park, London",25109.0,True,93637,5444,25486,0.0,-41
+282,Everton,Hull,15:00,2017-03-18,"Goodison Park, Liverpool",39248.0,True,207522,9031,39414,0.75,16
+283,Man City,Liverpool,16:30,2017-03-19,"Etihad Stadium, Manchester",54449.0,True,57665,3251,52900,0.3,339
+284,Middlesbrough,Man Utd,12:00,2017-03-19,"Riverside Stadium, Middlesbrough",32689.0,True,186308,8272,33746,0.0,159
+285,Stoke,Chelsea,15:00,2017-03-18,"bet365 Stadium, Stoke",27724.0,True,269407,10658,30089,1.2,100
+286,Sunderland,Burnley,15:00,2017-03-18,"Stadium of Light, Sunderland",41518.0,True,181223,8887,48707,1.5,-94
+287,Spurs,Southampton,14:15,2017-03-19,"White Hart Lane, London",31697.0,True,163094,7816,36284,1.875,124
+288,West Brom,Arsenal,12:30,2017-03-18,"The Hawthorns, West Bromwich",24065.0,True,194872,8840,26445,2.1,97
+289,West Ham,Leicester,15:00,2017-03-18,"London Stadium, London",56979.0,True,188419,8487,62500,0.75,-8
+290,Arsenal,Man City,16:00,2017-04-02,"Emirates Stadium, London",60001.0,True,318869,13763,60704,0.0,387
+291,Burnley,Spurs,15:00,2017-04-01,"Turf Moor, Burnley",21684.0,True,369386,15427,21744,1.5,63
+292,Chelsea,Crystal Palace,15:00,2017-04-01,"Stamford Bridge, London",41489.0,True,13906,2453,40173,1.0,115
+293,Hull,West Ham,15:00,2017-04-01,"MKM Stadium, Hull",20820.0,True,307903,12988,25400,0.75,-41
+294,Leicester,Stoke,15:00,2017-04-01,"King Power Stadium, Leicester",31958.0,True,104780,4770,32259,0.75,-46
+295,Liverpool,Everton,12:30,2017-04-01,"Anfield, Liverpool",52920.0,True,2002,336,61276,1.2000000000000002,152
+296,Man Utd,West Brom,15:00,2017-04-01,"Old Trafford, Manchester",75397.0,True,129042,5462,74197,0.5999999999999999,105
+297,Southampton,Bournemouth,17:30,2017-04-01,"St. Mary's Stadium, Southampton",31847.0,True,52488,2724,32384,0.0,14
+298,Swansea,Middlesbrough,13:30,2017-04-02,"Liberty Stadium, Swansea",20354.0,True,520229,20683,20937,0.0,-24
+299,Watford,Sunderland,15:00,2017-04-01,"Vicarage Road, Watford",20805.0,True,420139,17253,22200,1.5,-79
+300,Arsenal,West Ham,19:45,2017-04-05,"Emirates Stadium, London",59961.0,False,8705,1980,60704,1.875,143
+301,Burnley,Stoke,19:45,2017-04-04,"Turf Moor, Burnley",19881.0,False,126468,5405,21744,1.5,-71
+302,Hull,Middlesbrough,19:45,2017-04-05,"MKM Stadium, Hull",20380.0,False,179210,7157,25400,0.0,-33
+303,Leicester,Sunderland,19:45,2017-04-04,"King Power Stadium, Leicester",31757.0,False,293399,12398,32259,1.5,-69
+304,Man Utd,Everton,20:00,2017-04-04,"Old Trafford, Manchester",75272.0,False,54596,3024,74197,0.3,208
+305,Swansea,Spurs,19:45,2017-04-05,"Liberty Stadium, Swansea",20855.0,False,338555,13858,20937,2.4,64
+306,Watford,West Brom,19:45,2017-04-04,"Vicarage Road, Watford",20090.0,False,175189,7345,22200,1.5,-64
+307,Chelsea,Man City,20:00,2017-04-05,"Stamford Bridge, London",41528.0,False,336997,13768,40173,0.3,382
+308,Liverpool,Bournemouth,20:00,2017-04-05,"Anfield, Liverpool",53292.0,False,420361,16741,61276,3.0,81
+309,Southampton,Crystal Palace,19:45,2017-04-05,"St. Mary's Stadium, Southampton",29968.0,False,146168,7297,32384,2.0,5
+310,Bournemouth,Chelsea,17:30,2017-04-08,"Vitality Stadium, Bournemouth",11283.0,True,165008,7060,11307,0.0,124
+311,Crystal Palace,Arsenal,20:00,2017-04-10,"Selhurst Park, London",25648.0,False,20588,4110,25486,2.5,120
+312,Everton,Leicester,16:00,2017-04-09,"Goodison Park, Liverpool",39573.0,True,194474,8524,39414,1.5,49
+313,Man City,Hull,15:00,2017-04-08,"Etihad Stadium, Manchester",54393.0,True,151986,6789,52900,2.25,203
+314,Middlesbrough,Burnley,15:00,2017-04-08,"Riverside Stadium, Middlesbrough",29547.0,True,140725,7186,33746,0.0,-25
+315,Stoke,Liverpool,15:00,2017-04-08,"bet365 Stadium, Stoke",27568.0,True,94425,4369,30089,0.5999999999999999,57
+316,Sunderland,Man Utd,13:30,2017-04-09,"Stadium of Light, Sunderland",43779.0,True,225615,10004,48707,1.5000000000000002,90
+317,Spurs,Watford,12:30,2017-04-08,"White Hart Lane, London",31706.0,True,32745,2729,36284,3.0,78
+318,West Brom,Southampton,15:00,2017-04-08,"The Hawthorns, West Bromwich",24697.0,True,230802,9652,26445,0.0,-18
+319,West Ham,Swansea,15:00,2017-04-08,"London Stadium, London",56973.0,True,366737,14635,62500,0.375,-32
+320,Crystal Palace,Leicester,15:00,2017-04-15,"Selhurst Park, London",25504.0,True,226345,10591,25486,0.0,-31
+321,Everton,Burnley,15:00,2017-04-15,"Goodison Park, Liverpool",39328.0,True,81794,4039,39414,3.0,24
+322,Man Utd,Chelsea,16:00,2017-04-16,"Old Trafford, Manchester",75272.0,True,333773,13348,74197,0.2999999999999998,305
+323,Middlesbrough,Arsenal,20:00,2017-04-17,"Riverside Stadium, Middlesbrough",31298.0,False,391302,16276,33746,0.0,151
+324,Southampton,Man City,17:30,2017-04-15,"St. Mary's Stadium, Southampton",31850.0,True,363860,14510,32384,1.125,272
+325,Stoke,Hull,15:00,2017-04-15,"bet365 Stadium, Stoke",27505.0,True,204698,8762,30089,1.5,-79
+326,Sunderland,West Ham,15:00,2017-04-15,"Stadium of Light, Sunderland",40168.0,True,445274,17287,48707,0.75,-77
+327,Spurs,Bournemouth,12:30,2017-04-15,"White Hart Lane, London",31943.0,True,204361,9034,36284,3.0,66
+328,Watford,Swansea,15:00,2017-04-15,"Vicarage Road, Watford",20272.0,True,302340,12008,22200,0.0,-34
+329,West Brom,Liverpool,13:30,2017-04-16,"The Hawthorns, West Bromwich",25669.0,True,150948,6329,26445,0.0,49
+330,Arsenal,Sunderland,19:45,2017-05-16,"Emirates Stadium, London",59510.0,False,430086,18033,60704,2.1,82
+331,Bournemouth,Middlesbrough,15:00,2017-04-22,"Vitality Stadium, Bournemouth",10890.0,True,518823,20086,11307,0.0,-22
+332,Burnley,Man Utd,14:15,2017-04-23,"Turf Moor, Burnley",21870.0,True,57292,2944,21744,1.5,134
+333,Chelsea,Southampton,19:45,2017-04-25,"Stamford Bridge, London",41168.0,False,124592,6121,40173,0.375,182
+334,Hull,Watford,15:00,2017-04-22,"MKM Stadium, Hull",20432.0,True,289662,12697,25400,0.0,-43
+335,Leicester,Spurs,19:45,2017-05-18,"King Power Stadium, Leicester",31351.0,False,158679,7852,32259,0.75,88
+336,Liverpool,Crystal Palace,16:30,2017-04-23,"Anfield, Liverpool",53086.0,True,399022,16255,61276,0.5,72
+337,Man City,West Brom,20:00,2017-05-16,"Etihad Stadium, Manchester",53624.0,False,133276,5797,52900,2.7,182
+338,Swansea,Stoke,15:00,2017-04-22,"Liberty Stadium, Swansea",20566.0,True,297049,11717,20937,0.3,-70
+339,West Ham,Everton,15:00,2017-04-22,"London Stadium, London",56971.0,True,368121,15167,62500,1.875,41
+340,Crystal Palace,Burnley,17:30,2017-04-29,"Selhurst Park, London",25013.0,True,430058,17427,25486,1.5,-56
+341,Everton,Chelsea,14:05,2017-04-30,"Goodison Park, Liverpool",39595.0,True,355805,14128,39414,0.8999999999999999,195
+342,Man Utd,Swansea,12:00,2017-04-30,"Old Trafford, Manchester",75271.0,True,359989,14449,74197,0.8999999999999999,135
+343,Middlesbrough,Man City,14:05,2017-04-30,"Riverside Stadium, Middlesbrough",29763.0,True,180509,7582,33746,0.0,236
+344,Southampton,Hull,15:00,2017-04-29,"St. Mary's Stadium, Southampton",31120.0,True,396857,16343,32384,3.0,3
+345,Stoke,West Ham,15:00,2017-04-29,"bet365 Stadium, Stoke",27628.0,True,278456,11588,30089,0.75,-54
+346,Sunderland,Bournemouth,15:00,2017-04-29,"Stadium of Light, Sunderland",38394.0,True,574339,22477,48707,1.5,-91
+347,Spurs,Arsenal,16:30,2017-04-30,"White Hart Lane, London",31811.0,True,7261,1458,36284,0.3,239
+348,Watford,Liverpool,20:00,2017-05-01,"Vicarage Road, Watford",20959.0,False,316909,12766,22200,0.0,93
+349,West Brom,Leicester,15:00,2017-04-29,"The Hawthorns, West Bromwich",24611.0,True,79535,3517,26445,0.75,-54
+350,Arsenal,Man Utd,16:00,2017-05-07,"Emirates Stadium, London",60055.0,True,317457,13420,60704,1.5,310
+351,Bournemouth,Stoke,15:00,2017-05-06,"Vitality Stadium, Bournemouth",11046.0,True,334544,12571,11307,3.0,-68
+352,Burnley,West Brom,15:00,2017-05-06,"Turf Moor, Burnley",20825.0,True,183399,7289,21744,1.5,-79
+353,Chelsea,Middlesbrough,20:00,2017-05-08,"Stamford Bridge, London",41500.0,False,396559,17525,40173,0.0,146
+354,Hull,Sunderland,15:00,2017-05-06,"MKM Stadium, Hull",22480.0,True,218461,8895,25400,2.25,-102
+355,Leicester,Watford,15:00,2017-05-06,"King Power Stadium, Leicester",31628.0,True,138675,6279,32259,3.0,-10
+356,Liverpool,Southampton,13:30,2017-05-07,"Anfield, Liverpool",53159.0,True,379093,15523,61276,0.375,139
+357,Man City,Crystal Palace,12:30,2017-05-06,"Etihad Stadium, Manchester",54119.0,True,381923,15832,52900,2.0,205
+358,Swansea,Everton,17:30,2017-05-06,"Liberty Stadium, Swansea",20827.0,True,278147,14487,20937,1.2,25
+359,West Ham,Spurs,20:00,2017-05-05,"London Stadium, London",56992.0,False,19300,1600,62500,0.375,80
+360,Bournemouth,Burnley,15:00,2017-05-13,"Vitality Stadium, Bournemouth",11388.0,True,452556,17157,11307,0.0,-47
+361,Crystal Palace,Hull,12:00,2017-05-14,"Selhurst Park, London",25176.0,True,357155,15627,25486,0.0,-64
+362,Everton,Watford,19:45,2017-05-12,"Goodison Park, Liverpool",38550.0,False,317056,12808,39414,0.0,39
+363,Man City,Leicester,12:30,2017-05-13,"Etihad Stadium, Manchester",54407.0,True,176677,8080,52900,0.75,236
+364,Middlesbrough,Southampton,15:00,2017-05-13,"Riverside Stadium, Middlesbrough",28203.0,True,493764,19528,33746,0.0,36
+365,Stoke,Arsenal,17:30,2017-05-13,"bet365 Stadium, Stoke",27535.0,True,248697,10837,30089,0.9,105
+366,Sunderland,Swansea,15:00,2017-05-13,"Stadium of Light, Sunderland",38781.0,True,557078,22197,48707,0.0,-93
+367,Spurs,Man Utd,16:30,2017-05-14,"White Hart Lane, London",31848.0,True,317755,13547,36284,0.3,247
+368,West Brom,Chelsea,20:00,2017-05-12,"The Hawthorns, West Bromwich",25367.0,False,210392,8283,26445,0.3,92
+369,West Ham,Liverpool,14:15,2017-05-14,"London Stadium, London",56985.0,True,367448,15123,62500,0.375,95
+370,Arsenal,Everton,15:00,2017-05-21,"Emirates Stadium, London",59976.0,True,337666,14390,60704,1.2,200
+371,Burnley,West Ham,15:00,2017-05-21,"Turf Moor, Burnley",21634.0,True,399026,16092,21744,3.0,-33
+372,Chelsea,Sunderland,15:00,2017-05-21,"Stamford Bridge, London",41618.0,True,435810,19263,40173,1.5000000000000002,77
+373,Hull,Spurs,15:00,2017-05-21,"MKM Stadium, Hull",23804.0,True,307266,12913,25400,2.25,55
+374,Leicester,Bournemouth,15:00,2017-05-21,"King Power Stadium, Leicester",32000.0,True,292750,11685,32259,0.0,-22
+375,Liverpool,Middlesbrough,15:00,2017-05-21,"Anfield, Liverpool",53191.0,True,233838,9721,61276,0.0,103
+376,Man Utd,Crystal Palace,15:00,2017-05-21,"Old Trafford, Manchester",75254.0,True,377690,15496,74197,2.5,128
+377,Southampton,Stoke,15:00,2017-05-21,"St. Mary's Stadium, Southampton",31286.0,True,294612,11511,32384,0.0,-10
+378,Swansea,West Brom,15:00,2017-05-21,"Liberty Stadium, Swansea",20889.0,True,235010,9212,20937,0.8999999999999999,-78
+379,Watford,Man City,15:00,2017-05-21,"Vicarage Road, Watford",20829.0,True,298786,12183,22200,3.0,226

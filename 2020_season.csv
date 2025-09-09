@@ -1,0 +1,381 @@
+,Home Team,Away Team,KO Time,Match Date,Stadium,Attendance,Weekend,Distance between stadiums,Travel duration between stadiums,Capacity,AP Diff,5Y GD
+0,Arsenal,Brighton,16:00,2021-05-23,"Emirates Stadium, London",10000.0,True,125355,6793,60704,1.0,55
+1,Aston Villa,Chelsea,16:00,2021-05-23,"Villa Park, Birmingham",10000.0,True,202420,8266,42918,3.0,46
+2,Fulham,Newcastle,16:00,2021-05-23,"Craven Cottage, London",2000.0,True,449924,19361,24500,1.5,-102
+3,Leeds,West Brom,16:00,2021-05-23,"Elland Road, Leeds",8000.0,True,201612,8148,37608,0.0,-47
+4,Leicester,Spurs,16:00,2021-05-23,"King Power Stadium, Leicester",8000.0,True,158679,7852,32259,0.5999999999999999,174
+5,Liverpool,Crystal Palace,16:00,2021-05-23,"Anfield, Liverpool",9901.0,True,399022,16255,61276,1.7999999999999998,158
+6,Man City,Everton,16:00,2021-05-23,"Etihad Stadium, Manchester",10000.0,True,58339,3296,52900,1.5,293
+7,Sheffield Utd,Burnley,16:00,2021-05-23,"Bramall Lane, Sheffield",5096.0,True,110512,6313,32050,1.5,-49
+8,West Ham,Southampton,16:00,2021-05-23,"London Stadium, London",10000.0,True,193251,8467,62500,1.2000000000000002,-76
+9,Wolves,Man Utd,16:00,2021-05-23,"Molineux Stadium, Wolverhampton",4500.0,True,121471,5386,31750,0.75,132
+10,Everton,Wolves,18:00,2021-05-19,"Goodison Park, Liverpool",6068.0,False,140826,6277,39414,0.75,16
+11,Newcastle,Sheffield Utd,18:00,2021-05-19,"St. James' Park, Newcastle",10000.0,False,218346,8702,52258,3.0,-55
+12,Spurs,Aston Villa,18:00,2021-05-19,"Tottenham Hotspur Stadium, London",10000.0,False,184420,8630,62850,3.0,99
+13,Crystal Palace,Arsenal,19:00,2021-05-19,"Selhurst Park, London",6500.0,False,20588,4110,25486,0.6000000000000001,59
+14,Burnley,Liverpool,20:15,2021-05-19,"Turf Moor, Burnley",3387.0,False,86148,4192,21744,1.5,165
+15,West Brom,West Ham,20:15,2021-05-19,"The Hawthorns, West Bromwich",5371.0,False,224632,9590,26445,0.5,-86
+16,Man Utd,Fulham,18:00,2021-05-18,"Old Trafford, Manchester",9347.0,False,332306,13204,74197,3.0,73
+17,Southampton,Leeds,18:00,2021-05-18,"St. Mary's Stadium, Southampton",7291.0,False,386709,15532,32384,0.0,-37
+18,Brighton,Man City,19:00,2021-05-18,"American Express Stadium, Falmer",7945.0,False,418464,16078,31876,3.0,229
+19,Chelsea,Leicester,20:15,2021-05-18,"Stamford Bridge, London",7195.0,False,182049,8519,40173,0.2999999999999998,121
+20,Crystal Palace,Aston Villa,12:00,2021-05-16,"Selhurst Park, London",,True,246617,10597,25486,0.0,-131
+21,Spurs,Wolves,14:05,2021-05-16,"Tottenham Hotspur Stadium, London",,True,213584,10137,62850,0.0,186
+22,West Brom,Liverpool,16:30,2021-05-16,"The Hawthorns, West Bromwich",,True,150948,6329,26445,1.0,167
+23,Everton,Sheffield Utd,19:00,2021-05-16,"Goodison Park, Liverpool",,True,129689,7266,39414,0.0,4
+24,Burnley,Leeds,12:30,2021-05-15,"Turf Moor, Burnley",,True,60929,4148,21744,0.0,-49
+25,Southampton,Fulham,15:00,2021-05-15,"St. Mary's Stadium, Southampton",,True,123609,5856,32384,0.0,-84
+26,Brighton,West Ham,20:00,2021-05-15,"American Express Stadium, Falmer",,True,126311,5720,31876,1.5,-99
+27,Newcastle,Man City,20:00,2021-05-14,"St. James' Park, Newcastle",,False,229351,9553,52258,1.5,234
+28,Aston Villa,Everton,18:00,2021-05-13,"Villa Park, Birmingham",,False,158941,6768,42918,0.75,-71
+29,Man Utd,Liverpool,20:15,2021-05-13,"Old Trafford, Manchester",,False,53923,2979,74197,0.2999999999999998,334
+30,Chelsea,Arsenal,20:15,2021-05-12,"Stamford Bridge, London",,False,12697,2720,40173,0.9,236
+31,Man Utd,Leicester,18:00,2021-05-11,"Old Trafford, Manchester",,False,172443,7744,74197,2.1,120
+32,Southampton,Crystal Palace,20:15,2021-05-11,"St. Mary's Stadium, Southampton",,False,146168,7297,32384,0.5999999999999999,-93
+33,Fulham,Burnley,20:00,2021-05-10,"Craven Cottage, London",,False,385003,15317,24500,0.0,-96
+34,Wolves,Brighton,12:00,2021-05-09,"Molineux Stadium, Wolverhampton",,True,316231,11792,31750,0.75,-48
+35,Aston Villa,Man Utd,14:05,2021-05-09,"Villa Park, Birmingham",,True,138732,5797,42918,2.25,45
+36,West Ham,Everton,16:30,2021-05-09,"London Stadium, London",,True,368121,15167,62500,0.3,-35
+37,Arsenal,West Brom,19:00,2021-05-09,"Emirates Stadium, London",,True,195272,8924,60704,0.5,68
+38,Man City,Chelsea,17:30,2021-05-08,"Etihad Stadium, Manchester",,True,338007,13684,52900,0.6000000000000001,410
+39,Liverpool,Southampton,20:15,2021-05-08,"Anfield, Liverpool",,True,379093,15523,61276,1.5,177
+40,Leeds,Spurs,12:30,2021-05-08,"Elland Road, Leeds",,True,322027,12783,37608,0.0,174
+41,Sheffield Utd,Crystal Palace,15:00,2021-05-08,"Bramall Lane, Sheffield",,True,321030,14350,32050,3.0,-56
+42,Leicester,Newcastle,20:00,2021-05-07,"King Power Stadium, Leicester",,False,302933,12556,32259,1.5,-55
+43,West Brom,Wolves,18:00,2021-05-03,"The Hawthorns, West Bromwich",,False,28129,1710,26445,0.0,-35
+44,Burnley,West Ham,20:15,2021-05-03,"Turf Moor, Burnley",,False,399026,16092,21744,0.375,-88
+45,Newcastle,Arsenal,14:00,2021-05-02,"St. James' Park, Newcastle",,True,440143,18247,52258,2.25,60
+46,Spurs,Sheffield Utd,19:15,2021-05-02,"Tottenham Hotspur Stadium, London",,True,253263,11768,62850,1.5,174
+47,Crystal Palace,Man City,12:30,2021-05-01,"Selhurst Park, London",,True,381293,15840,25486,1.7999999999999998,233
+48,Brighton,Leeds,15:00,2021-05-01,"American Express Stadium, Falmer",,True,414341,16719,31876,0.0,-60
+49,Chelsea,Fulham,17:30,2021-05-01,"Stamford Bridge, London",,True,3102,621,40173,3.0,74
+50,Everton,Aston Villa,20:00,2021-05-01,"Goodison Park, Liverpool",,True,157533,6552,39414,0.75,-71
+51,Southampton,Leicester,20:00,2021-04-30,"St. Mary's Stadium, Southampton",,False,235864,9611,32384,0.3,-37
+52,Leicester,Crystal Palace,20:00,2021-04-26,"King Power Stadium, Leicester",,False,226986,10569,32259,0.3,-56
+53,Wolves,Burnley,12:00,2021-04-25,"Molineux Stadium, Wolverhampton",,True,171648,7317,31750,0.0,-37
+54,Leeds,Man Utd,14:00,2021-04-25,"Elland Road, Leeds",,True,70309,4108,37608,0.0,120
+55,Aston Villa,West Brom,19:00,2021-04-25,"Villa Park, Birmingham",,True,5980,810,42918,1.5,-122
+56,Liverpool,Newcastle,12:30,2021-04-24,"Anfield, Liverpool",,True,282623,11616,61276,1.5,159
+57,West Ham,Chelsea,17:30,2021-04-24,"London Stadium, London",,True,19346,3636,62500,0.3,82
+58,Sheffield Utd,Brighton,20:00,2021-04-24,"Bramall Lane, Sheffield",,True,357476,14486,32050,1.5,-60
+59,Arsenal,Everton,20:00,2021-04-23,"Emirates Stadium, London",,False,337666,14390,60704,1.5000000000000002,119
+60,Leicester,West Brom,20:00,2021-04-22,"King Power Stadium, Leicester",,False,78431,3539,32259,1.0,-47
+61,Spurs,Southampton,18:00,2021-04-21,"Tottenham Hotspur Stadium, London",,False,163094,7816,62850,0.8999999999999999,137
+62,Aston Villa,Man City,20:15,2021-04-21,"Villa Park, Birmingham",,False,140145,6141,42918,2.25,214
+63,Chelsea,Brighton,20:15,2021-04-20,"Stamford Bridge, London",,False,96975,5165,40173,2.5,61
+64,Leeds,Liverpool,20:00,2021-04-19,"Elland Road, Leeds",,False,118161,5675,37608,0.0,214
+65,Arsenal,Fulham,13:30,2021-04-18,"Emirates Stadium, London",,True,19110,3205,60704,3.0,68
+66,Man Utd,Burnley,16:00,2021-04-18,"Old Trafford, Manchester",,True,56487,2960,74197,1.125,71
+67,Newcastle,West Ham,12:30,2021-04-17,"St. James' Park, Newcastle",,True,454808,17526,52258,0.375,-94
+68,Wolves,Sheffield Utd,20:15,2021-04-17,"Molineux Stadium, Wolverhampton",,True,132165,6545,31750,1.5,12
+69,Everton,Spurs,20:00,2021-04-16,"Goodison Park, Liverpool",,False,337061,14380,39414,1.5,178
+70,West Brom,Southampton,18:00,2021-04-12,"The Hawthorns, West Bromwich",,False,230802,9652,26445,1.5,-84
+71,Brighton,Everton,20:15,2021-04-12,"American Express Stadium, Falmer",,False,437260,16705,31876,0.5,-56
+72,Burnley,Newcastle,12:00,2021-04-11,"Turf Moor, Burnley",,True,185887,9025,21744,0.0,-104
+73,West Ham,Leicester,14:05,2021-04-11,"London Stadium, London",,True,188419,8487,62500,1.2,-39
+74,Spurs,Man Utd,16:30,2021-04-11,"Tottenham Hotspur Stadium, London",,True,317755,13547,62850,0.3,294
+75,Sheffield Utd,Arsenal,19:00,2021-04-11,"Bramall Lane, Sheffield",,True,252604,11546,32050,1.5,115
+76,Man City,Leeds,12:30,2021-04-10,"Etihad Stadium, Manchester",,True,63246,3338,52900,0.0,289
+77,Liverpool,Aston Villa,15:00,2021-04-10,"Anfield, Liverpool",,True,156834,6530,61276,3.0,139
+78,Crystal Palace,Chelsea,17:30,2021-04-10,"Selhurst Park, London",,True,14262,2582,25486,1.2000000000000002,65
+79,Fulham,Wolves,20:00,2021-04-09,"Craven Cottage, London",,False,219275,9927,24500,1.5,-35
+80,Everton,Crystal Palace,18:00,2021-04-05,"Goodison Park, Liverpool",,False,399721,16277,39414,1.2000000000000002,-52
+81,Wolves,West Ham,20:15,2021-04-05,"Molineux Stadium, Wolverhampton",,False,242183,10548,31750,3.0,-27
+82,Southampton,Burnley,12:00,2021-04-04,"St. Mary's Stadium, Southampton",,True,412624,16098,32384,1.125,-86
+83,Newcastle,Spurs,14:05,2021-04-04,"St. James' Park, Newcastle",,True,454171,17451,52258,0.75,119
+84,Aston Villa,Fulham,16:30,2021-04-04,"Villa Park, Birmingham",,True,200954,8123,42918,0.0,-122
+85,Man Utd,Brighton,19:30,2021-04-04,"Old Trafford, Manchester",,True,414135,15633,74197,1.0,60
+86,Chelsea,West Brom,12:30,2021-04-03,"Stamford Bridge, London",,True,209349,8403,40173,2.5,74
+87,Leeds,Sheffield Utd,15:00,2021-04-03,"Elland Road, Leeds",,True,65610,3090,37608,0.0,0
+88,Leicester,Man City,17:30,2021-04-03,"King Power Stadium, Leicester",,True,179100,8201,32259,0.8999999999999999,289
+89,Arsenal,Liverpool,20:00,2021-04-03,"Emirates Stadium, London",,True,336992,14345,60704,1.2,329
+90,West Ham,Arsenal,15:00,2021-03-21,"London Stadium, London",,True,8805,1885,62500,1.2,76
+91,Aston Villa,Spurs,19:30,2021-03-21,"Villa Park, Birmingham",,True,184391,8567,42918,3.0,99
+92,Brighton,Newcastle,20:00,2021-03-20,"American Express Stadium, Falmer",,True,559168,21242,31876,1.0,-115
+93,Fulham,Leeds,20:00,2021-03-19,"Craven Cottage, London",,False,332116,14371,24500,0.0,-47
+94,Wolves,Liverpool,20:00,2021-03-15,"Molineux Stadium, Wolverhampton",,False,141006,6312,31750,3.0,226
+95,Southampton,Brighton,12:00,2021-03-14,"St. Mary's Stadium, Southampton",,True,105740,5251,32384,1.0,-97
+96,Leicester,Sheffield Utd,14:00,2021-03-14,"King Power Stadium, Leicester",,True,106142,5206,32259,3.0,0
+97,Arsenal,Spurs,16:30,2021-03-14,"Emirates Stadium, London",,True,7291,1455,60704,0.2999999999999998,289
+98,Man Utd,West Ham,19:15,2021-03-14,"Old Trafford, Manchester",,True,344669,14265,74197,0.0,81
+99,Fulham,Man City,20:00,2021-03-13,"Craven Cottage, London",,True,336238,13730,24500,3.0,242
+100,Leeds,Chelsea,12:30,2021-03-13,"Elland Road, Leeds",,True,333238,14126,37608,0.0,121
+101,Crystal Palace,West Brom,15:00,2021-03-13,"Selhurst Park, London",,True,253645,10475,25486,0.5,-103
+102,Everton,Burnley,17:30,2021-03-13,"Goodison Park, Liverpool",,True,81794,4039,39414,0.0,-45
+103,Newcastle,Aston Villa,20:00,2021-03-12,"St. James' Park, Newcastle",,False,330254,13215,52258,0.75,-130
+104,Man City,Southampton,18:00,2021-03-10,"Etihad Stadium, Manchester",,False,361995,15100,52900,1.5000000000000002,252
+105,Chelsea,Everton,18:00,2021-03-08,"Stamford Bridge, London",,False,355793,14396,40173,0.3,125
+106,West Ham,Leeds,20:00,2021-03-08,"London Stadium, London",,False,322484,12902,62500,0.0,-39
+107,West Brom,Newcastle,12:00,2021-03-07,"The Hawthorns, West Bromwich",,True,341274,13752,26445,0.75,-102
+108,Liverpool,Fulham,14:00,2021-03-07,"Anfield, Liverpool",,True,353638,13963,61276,3.0,167
+109,Man City,Man Utd,16:30,2021-03-07,"Etihad Stadium, Manchester",,True,6366,742,52900,0.0,409
+110,Spurs,Crystal Palace,19:15,2021-03-07,"Tottenham Hotspur Stadium, London",,True,42402,4306,62850,2.7,118
+111,Burnley,Arsenal,12:30,2021-03-06,"Turf Moor, Burnley",,True,369267,15341,21744,2.625,66
+112,Sheffield Utd,Southampton,15:00,2021-03-06,"Bramall Lane, Sheffield",,True,345406,14272,32050,3.0,-37
+113,Aston Villa,Wolves,17:30,2021-03-06,"Villa Park, Birmingham",,True,35449,2104,42918,3.0,-63
+114,Brighton,Leicester,20:00,2021-03-06,"American Express Stadium, Falmer",,True,263516,10829,31876,2.0,-60
+115,Fulham,Spurs,18:00,2021-03-04,"Craven Cottage, London",,False,31812,3887,24500,3.0,127
+116,West Brom,Everton,18:00,2021-03-04,"The Hawthorns, West Bromwich",,False,151621,6374,26445,1.0,-43
+117,Liverpool,Chelsea,20:15,2021-03-04,"Anfield, Liverpool",,False,355105,14106,61276,1.2,335
+118,Burnley,Leicester,18:00,2021-03-03,"Turf Moor, Burnley",,False,226800,9571,21744,0.375,-49
+119,Crystal Palace,Man Utd,20:15,2021-03-03,"Selhurst Park, London",,False,379880,15497,25486,1.7999999999999998,64
+120,Sheffield Utd,Aston Villa,18:00,2021-03-03,"Bramall Lane, Sheffield",,False,133054,5988,32050,1.5,-75
+121,Man City,Wolves,20:00,2021-03-02,"Etihad Stadium, Manchester",,False,123028,5832,52900,0.75,301
+122,Everton,Southampton,20:00,2021-03-01,"Goodison Park, Liverpool",,False,379793,15545,39414,0.3,-33
+123,Crystal Palace,Fulham,12:00,2021-02-28,"Selhurst Park, London",,True,15751,2733,25486,3.0,-103
+124,Leicester,Arsenal,12:00,2021-02-28,"King Power Stadium, Leicester",,True,158560,7766,32259,0.5999999999999999,115
+125,Spurs,Burnley,14:00,2021-02-28,"Tottenham Hotspur Stadium, London",,True,367932,15477,62850,1.5,125
+126,Chelsea,Man Utd,16:30,2021-02-28,"Stamford Bridge, London",,True,335584,13425,40173,0.6000000000000001,241
+127,Sheffield Utd,Liverpool,19:15,2021-02-28,"Bramall Lane, Sheffield",,True,130264,7373,32050,3.0,214
+128,Man City,West Ham,12:30,2021-02-27,"Etihad Stadium, Manchester",,True,348903,14600,52900,2.1,250
+129,West Brom,Brighton,15:00,2021-02-27,"The Hawthorns, West Bromwich",,True,290754,10568,26445,0.0,-107
+130,Leeds,Aston Villa,17:30,2021-02-27,"Elland Road, Leeds",,True,189178,7913,37608,0.0,-75
+131,Newcastle,Wolves,20:00,2021-02-27,"St. James' Park, Newcastle",,True,328238,13720,52258,0.75,-43
+132,Leeds,Southampton,18:00,2021-02-23,"Elland Road, Leeds",,False,401530,16197,37608,0.0,-37
+133,Brighton,Crystal Palace,20:00,2021-02-22,"American Express Stadium, Falmer",,False,73614,3996,31876,0.0,-116
+134,West Ham,Spurs,12:00,2021-02-21,"London Stadium, London",,True,19300,1600,62500,0.8999999999999999,135
+135,Aston Villa,Leicester,14:05,2021-02-21,"Villa Park, Birmingham",,True,68935,3158,42918,2.25,-75
+136,Arsenal,Man City,16:30,2021-02-21,"Emirates Stadium, London",,True,318869,13763,60704,1.7999999999999998,404
+137,Man Utd,Newcastle,19:00,2021-02-21,"Old Trafford, Manchester",,True,234629,10091,74197,0.75,65
+138,Liverpool,Everton,17:30,2021-02-20,"Anfield, Liverpool",,True,2002,336,61276,1.5,218
+139,Fulham,Sheffield Utd,20:00,2021-02-20,"Craven Cottage, London",,True,276292,12412,24500,0.0,-47
+140,Southampton,Chelsea,12:30,2021-02-20,"St. Mary's Stadium, Southampton",,True,125076,6000,32384,1.5000000000000002,84
+141,Burnley,West Brom,15:00,2021-02-20,"Turf Moor, Burnley",,True,183399,7289,21744,0.75,-96
+142,Wolves,Leeds,20:00,2021-02-19,"Molineux Stadium, Wolverhampton",,False,191398,8134,31750,0.0,12
+143,Burnley,Fulham,18:00,2021-02-17,"Turf Moor, Burnley",,False,386663,15032,21744,0.0,-96
+144,Everton,Man City,20:15,2021-02-17,"Goodison Park, Liverpool",,False,58157,3153,39414,1.5,293
+145,West Ham,Sheffield Utd,18:00,2021-02-15,"London Stadium, London",,False,285301,11729,62500,1.5,-39
+146,Chelsea,Newcastle,20:00,2021-02-15,"Stamford Bridge, London",,False,445343,19420,40173,1.125,66
+147,Southampton,Wolves,12:00,2021-02-14,"St. Mary's Stadium, Southampton",,True,246896,10707,32384,0.75,-25
+148,West Brom,Man Utd,14:00,2021-02-14,"The Hawthorns, West Bromwich",,True,131412,5404,26445,0.5,73
+149,Arsenal,Leeds,16:30,2021-02-14,"Emirates Stadium, London",,True,308789,13600,60704,0.0,115
+150,Everton,Fulham,19:00,2021-02-14,"Goodison Park, Liverpool",,True,354338,13985,39414,0.0,-43
+151,Leicester,Liverpool,12:30,2021-02-13,"King Power Stadium, Leicester",,True,197223,8783,32259,1.5000000000000002,214
+152,Crystal Palace,Burnley,15:00,2021-02-13,"Selhurst Park, London",,True,430058,17427,25486,0.0,-105
+153,Man City,Spurs,17:30,2021-02-13,"Etihad Stadium, Manchester",,True,319263,13936,52900,0.0,463
+154,Brighton,Aston Villa,20:00,2021-02-13,"American Express Stadium, Falmer",,True,283788,10835,31876,1.5,-135
+155,Leeds,Crystal Palace,20:00,2021-02-08,"Elland Road, Leeds",,False,345952,15576,37608,0.0,-56
+156,Spurs,West Brom,12:00,2021-02-07,"Tottenham Hotspur Stadium, London",,True,195570,9051,62850,0.0,127
+157,Wolves,Leicester,14:00,2021-02-07,"Molineux Stadium, Wolverhampton",,True,97086,4474,31750,0.0,12
+158,Liverpool,Man City,16:30,2021-02-07,"Anfield, Liverpool",,True,57458,3131,61276,0.5999999999999999,503
+159,Sheffield Utd,Chelsea,19:15,2021-02-07,"Bramall Lane, Sheffield",,True,277114,12201,32050,1.5,121
+160,Aston Villa,Arsenal,12:30,2021-02-06,"Villa Park, Birmingham",,True,184272,8481,42918,1.5,40
+161,Burnley,Brighton,15:00,2021-02-06,"Turf Moor, Burnley",,True,468492,17460,21744,0.5,-109
+162,Newcastle,Southampton,15:00,2021-02-06,"St. James' Park, Newcastle",,True,542606,21499,52258,1.125,-92
+163,Fulham,West Ham,17:30,2021-02-06,"Craven Cottage, London",,True,22141,3793,24500,3.0,-86
+164,Man Utd,Everton,20:00,2021-02-06,"Old Trafford, Manchester",,True,54596,3024,74197,1.2,124
+165,Spurs,Chelsea,20:00,2021-02-04,"Tottenham Hotspur Stadium, London",,False,33943,3850,62850,0.5999999999999999,295
+166,Burnley,Man City,18:00,2021-02-03,"Turf Moor, Burnley",,False,46948,2777,21744,2.625,240
+167,Fulham,Leicester,18:00,2021-02-03,"Craven Cottage, London",,False,181290,8481,24500,1.5,-47
+168,Leeds,Everton,19:30,2021-02-03,"Elland Road, Leeds",,False,118835,5720,37608,0.0,4
+169,Aston Villa,West Ham,20:15,2021-02-03,"Villa Park, Birmingham",,False,214031,9231,42918,0.75,-114
+170,Liverpool,Brighton,20:15,2021-02-03,"Anfield, Liverpool",,False,435468,16392,61276,3.0,154
+171,Sheffield Utd,West Brom,18:00,2021-02-02,"Bramall Lane, Sheffield",,False,144205,6409,32050,0.0,-47
+172,Wolves,Arsenal,18:00,2021-02-02,"Molineux Stadium, Wolverhampton",,False,212424,9798,31750,0.0,127
+173,Man Utd,Southampton,20:15,2021-02-02,"Old Trafford, Manchester",,False,357761,14765,74197,0.8999999999999999,83
+174,Newcastle,Crystal Palace,20:15,2021-02-02,"St. James' Park, Newcastle",,False,478095,20244,52258,0.0,-111
+175,Chelsea,Burnley,12:00,2021-01-31,"Stamford Bridge, London",,True,385761,15356,40173,1.5,72
+176,Leicester,Leeds,14:00,2021-01-31,"King Power Stadium, Leicester",,True,161966,7166,32259,0.0,0
+177,West Ham,Liverpool,16:30,2021-01-31,"London Stadium, London",,True,367448,15123,62500,1.2,175
+178,Brighton,Spurs,19:15,2021-01-31,"American Express Stadium, Falmer",,True,134216,6018,31876,1.5,114
+179,Southampton,Aston Villa,20:00,2021-01-30,"St. Mary's Stadium, Southampton",,True,229184,9267,32384,2.25,-112
+180,Everton,Newcastle,12:30,2021-01-30,"Goodison Park, Liverpool",,True,276480,11517,39414,1.5,-51
+181,Crystal Palace,Wolves,15:00,2021-01-30,"Selhurst Park, London",,True,264329,12036,25486,0.75,-44
+182,Man City,Sheffield Utd,15:00,2021-01-30,"Etihad Stadium, Manchester",,True,64091,4716,52900,3.0,289
+183,West Brom,Fulham,15:00,2021-01-30,"The Hawthorns, West Bromwich",,True,208925,8139,26445,0.0,-94
+184,Arsenal,Man Utd,17:30,2021-01-30,"Emirates Stadium, London",,True,317457,13420,60704,0.3,235
+185,Spurs,Liverpool,20:00,2021-01-28,"Tottenham Hotspur Stadium, London",,False,337290,14472,62850,1.2,388
+186,Burnley,Aston Villa,18:00,2021-01-27,"Turf Moor, Burnley",,False,189859,7599,21744,1.5,-124
+187,Chelsea,Wolves,18:00,2021-01-27,"Stamford Bridge, London",,False,220033,9965,40173,0.75,133
+188,Brighton,Fulham,19:30,2021-01-27,"American Express Stadium, Falmer",,False,96097,4885,31876,1.5,-107
+189,Everton,Leicester,20:15,2021-01-27,"Goodison Park, Liverpool",,False,194474,8524,39414,0.0,4
+190,Man Utd,Sheffield Utd,20:15,2021-01-27,"Old Trafford, Manchester",,False,67964,5130,74197,1.5,120
+191,Crystal Palace,West Ham,18:00,2021-01-26,"Selhurst Park, London",,False,22425,3456,25486,0.6000000000000001,-95
+192,Newcastle,Leeds,18:00,2021-01-26,"St. James' Park, Newcastle",,False,165810,6746,52258,0.0,-55
+193,Southampton,Arsenal,20:15,2021-01-26,"St. Mary's Stadium, Southampton",,False,135457,7869,32384,0.9,78
+194,West Brom,Man City,20:15,2021-01-26,"The Hawthorns, West Bromwich",,False,132825,5747,26445,3.0,242
+195,Aston Villa,Newcastle,20:00,2021-01-23,"Villa Park, Birmingham",,True,330674,13393,42918,0.75,-130
+196,Liverpool,Burnley,20:00,2021-01-21,"Anfield, Liverpool",,False,83775,4261,61276,1.5,165
+197,Man City,Aston Villa,18:00,2021-01-20,"Etihad Stadium, Manchester",,False,139735,6108,52900,2.25,214
+198,Fulham,Man Utd,20:15,2021-01-20,"Craven Cottage, London",,False,334826,13387,24500,3.0,73
+199,Leicester,Chelsea,20:15,2021-01-19,"King Power Stadium, Leicester",,False,183069,8421,32259,0.2999999999999998,121
+200,West Ham,West Brom,18:00,2021-01-19,"London Stadium, London",,False,225728,9702,62500,0.5,-86
+201,Arsenal,Newcastle,20:00,2021-01-18,"Emirates Stadium, London",,False,439620,18191,60704,2.25,60
+202,Sheffield Utd,Spurs,14:00,2021-01-17,"Bramall Lane, Sheffield",,True,252723,11632,32050,1.5,174
+203,Liverpool,Man Utd,16:30,2021-01-17,"Anfield, Liverpool",,True,53806,2958,61276,0.2999999999999998,334
+204,Man City,Crystal Palace,19:15,2021-01-17,"Etihad Stadium, Manchester",,True,381923,15832,52900,1.7999999999999998,233
+205,Wolves,West Brom,12:30,2021-01-16,"Molineux Stadium, Wolverhampton",,True,27560,1572,31750,0.0,-35
+206,Leeds,Brighton,15:00,2021-01-16,"Elland Road, Leeds",,True,413600,16412,37608,0.0,-60
+207,West Ham,Burnley,15:00,2021-01-16,"London Stadium, London",,True,398089,16127,62500,0.375,-88
+208,Fulham,Chelsea,17:30,2021-01-16,"Craven Cottage, London",,True,3209,746,24500,3.0,74
+209,Leicester,Southampton,20:00,2021-01-16,"King Power Stadium, Leicester",,True,251483,10467,32259,0.3,-37
+210,Arsenal,Crystal Palace,20:00,2021-01-14,"Emirates Stadium, London",,False,20722,4101,60704,0.6000000000000001,59
+211,Man City,Brighton,18:00,2021-01-13,"Etihad Stadium, Manchester",,False,418369,15969,52900,3.0,229
+212,Spurs,Fulham,20:15,2021-01-13,"Tottenham Hotspur Stadium, London",,False,30941,3758,62850,3.0,127
+213,Sheffield Utd,Newcastle,18:00,2021-01-12,"Bramall Lane, Sheffield",,False,210432,8688,32050,3.0,-55
+214,Burnley,Man Utd,20:15,2021-01-12,"Turf Moor, Burnley",,False,57292,2944,21744,1.125,71
+215,Wolves,Everton,20:15,2021-01-12,"Molineux Stadium, Wolverhampton",,False,141680,6357,31750,0.75,16
+216,Southampton,Liverpool,20:00,2021-01-04,"St. Mary's Stadium, Southampton",,False,381982,15093,32384,1.5,177
+217,Newcastle,Leicester,14:15,2021-01-03,"St. James' Park, Newcastle",,True,302856,12382,52258,1.5,-55
+218,Chelsea,Man City,16:30,2021-01-03,"Stamford Bridge, London",,True,336997,13768,40173,0.6000000000000001,410
+219,West Brom,Arsenal,20:00,2021-01-02,"The Hawthorns, West Bromwich",,True,194872,8840,26445,0.5,68
+220,Spurs,Leeds,12:30,2021-01-02,"Tottenham Hotspur Stadium, London",,True,321851,12824,62850,0.0,174
+221,Crystal Palace,Sheffield Utd,15:00,2021-01-02,"Selhurst Park, London",,True,321347,14522,25486,3.0,-56
+222,Brighton,Wolves,17:30,2021-01-02,"American Express Stadium, Falmer",,True,301500,12274,31876,0.75,-48
+223,Everton,West Ham,17:30,2021-01-01,"Goodison Park, Liverpool",,False,366701,15045,39414,0.3,-35
+224,Man Utd,Aston Villa,20:00,2021-01-01,"Old Trafford, Manchester",,False,135501,5772,74197,2.25,45
+225,Newcastle,Liverpool,20:00,2020-12-30,"St. James' Park, Newcastle",,False,281010,11608,52258,1.5,159
+226,Brighton,Arsenal,18:00,2020-12-29,"American Express Stadium, Falmer",,False,133875,7107,31876,1.0,55
+227,Burnley,Sheffield Utd,18:00,2020-12-29,"Turf Moor, Burnley",,False,110800,6332,21744,1.5,-49
+228,Southampton,West Ham,18:00,2020-12-29,"St. Mary's Stadium, Southampton",,False,192937,8499,32384,1.2000000000000002,-76
+229,West Brom,Leeds,18:00,2020-12-29,"The Hawthorns, West Bromwich",,False,201339,8151,26445,0.0,-47
+230,Man Utd,Wolves,20:00,2020-12-29,"Old Trafford, Manchester",,False,118794,5496,74197,0.75,132
+231,Crystal Palace,Leicester,15:00,2020-12-28,"Selhurst Park, London",,False,226345,10591,25486,0.3,-56
+232,Chelsea,Aston Villa,17:30,2020-12-28,"Stamford Bridge, London",,False,202321,8525,40173,3.0,46
+233,Leeds,Burnley,12:00,2020-12-27,"Elland Road, Leeds",,True,53972,4109,37608,0.0,-49
+234,West Ham,Brighton,14:15,2020-12-27,"London Stadium, London",,True,117979,5391,62500,1.5,-99
+235,Liverpool,West Brom,16:30,2020-12-27,"Anfield, Liverpool",2000.0,True,150375,6220,61276,1.0,167
+236,Wolves,Spurs,19:15,2020-12-27,"Molineux Stadium, Wolverhampton",,True,212543,9883,31750,0.0,186
+237,Arsenal,Chelsea,17:30,2020-12-26,"Emirates Stadium, London",,True,11797,2903,60704,0.9,236
+238,Man City,Newcastle,20:00,2020-12-26,"Etihad Stadium, Manchester",,True,227786,9396,52900,1.5,234
+239,Sheffield Utd,Everton,20:00,2020-12-26,"Bramall Lane, Sheffield",,True,130937,7418,32050,0.0,4
+240,Leicester,Man Utd,12:30,2020-12-26,"King Power Stadium, Leicester",,True,177687,7858,32259,2.1,120
+241,Aston Villa,Crystal Palace,15:00,2020-12-26,"Villa Park, Birmingham",,True,246337,10414,42918,0.0,-131
+242,Fulham,Southampton,15:00,2020-12-26,"Craven Cottage, London",,True,123834,6083,24500,0.0,-84
+243,Burnley,Wolves,17:30,2020-12-21,"Turf Moor, Burnley",,False,173151,7324,21744,0.0,-37
+244,Chelsea,West Ham,20:00,2020-12-21,"Stamford Bridge, London",,False,19308,3318,40173,0.3,82
+245,Brighton,Sheffield Utd,12:00,2020-12-20,"American Express Stadium, Falmer",2000.0,True,358517,14760,31876,1.5,-60
+246,Spurs,Leicester,14:15,2020-12-20,"Tottenham Hotspur Stadium, London",,True,158261,7837,62850,0.5999999999999999,174
+247,Man Utd,Leeds,16:30,2020-12-20,"Old Trafford, Manchester",,True,70089,4034,74197,0.0,120
+248,West Brom,Aston Villa,19:15,2020-12-20,"The Hawthorns, West Bromwich",,True,5989,852,26445,1.5,-122
+249,Crystal Palace,Liverpool,12:30,2020-12-19,"Selhurst Park, London",,True,399416,16422,25486,1.7999999999999998,158
+250,Southampton,Man City,15:00,2020-12-19,"St. Mary's Stadium, Southampton",2000.0,True,363860,14510,32384,1.5000000000000002,252
+251,Everton,Arsenal,17:30,2020-12-19,"Goodison Park, Liverpool",2000.0,True,336941,14295,39414,1.5000000000000002,119
+252,Newcastle,Fulham,20:00,2020-12-19,"St. James' Park, Newcastle",,True,450625,19195,52258,1.5,-102
+253,Aston Villa,Burnley,18:00,2020-12-17,"Villa Park, Birmingham",,False,188909,7728,42918,1.5,-124
+254,Sheffield Utd,Man Utd,20:00,2020-12-17,"Bramall Lane, Sheffield",,False,68568,5210,32050,1.5,120
+255,Arsenal,Southampton,18:00,2020-12-16,"Emirates Stadium, London",,False,146250,7673,60704,0.9,78
+256,Leeds,Newcastle,18:00,2020-12-16,"Elland Road, Leeds",,False,165802,6687,37608,0.0,-55
+257,Fulham,Brighton,20:00,2020-12-16,"Craven Cottage, London",,False,95951,4922,24500,1.5,-107
+258,Liverpool,Spurs,20:00,2020-12-16,"Anfield, Liverpool",2000.0,False,336361,14358,61276,1.2,388
+259,West Ham,Crystal Palace,20:00,2020-12-16,"London Stadium, London",,False,23457,3247,62500,0.6000000000000001,-95
+260,Leicester,Everton,18:00,2020-12-16,"King Power Stadium, Leicester",,False,197896,8828,32259,0.0,4
+261,Wolves,Chelsea,18:00,2020-12-15,"Molineux Stadium, Wolverhampton",,False,235868,9506,31750,0.75,133
+262,Man City,West Brom,20:00,2020-12-15,"Etihad Stadium, Manchester",,False,133276,5797,52900,3.0,242
+263,Southampton,Sheffield Utd,12:00,2020-12-13,"St. Mary's Stadium, Southampton",2000.0,True,330885,13573,32384,3.0,-37
+264,Crystal Palace,Spurs,14:15,2020-12-13,"Selhurst Park, London",2000.0,True,43059,4547,25486,2.7,118
+265,Fulham,Liverpool,16:30,2020-12-13,"Craven Cottage, London",2000.0,True,354361,14312,24500,3.0,167
+266,Arsenal,Burnley,19:15,2020-12-13,"Emirates Stadium, London",2000.0,True,367634,15350,60704,2.625,66
+267,Leicester,Brighton,19:15,2020-12-13,"King Power Stadium, Leicester",,True,263432,10706,32259,2.0,-60
+268,Wolves,Aston Villa,12:30,2020-12-12,"Molineux Stadium, Wolverhampton",,True,34019,1883,31750,3.0,-63
+269,Newcastle,West Brom,15:00,2020-12-12,"St. James' Park, Newcastle",,True,341405,13636,52258,0.75,-102
+270,Man Utd,Man City,17:30,2020-12-12,"Old Trafford, Manchester",,True,6011,638,74197,0.0,409
+271,Everton,Chelsea,20:00,2020-12-12,"Goodison Park, Liverpool",2000.0,True,355805,14128,39414,0.3,125
+272,Leeds,West Ham,20:00,2020-12-11,"Elland Road, Leeds",,False,322665,12858,37608,0.0,-39
+273,Brighton,Southampton,20:00,2020-12-07,"American Express Stadium, Falmer",2000.0,False,105720,5235,31876,1.0,-97
+274,West Brom,Crystal Palace,12:00,2020-12-06,"The Hawthorns, West Bromwich",,True,254308,10431,26445,0.5,-103
+275,Sheffield Utd,Leicester,14:15,2020-12-06,"Bramall Lane, Sheffield",,True,105656,5155,32050,3.0,0
+276,Spurs,Arsenal,16:30,2020-12-06,"Tottenham Hotspur Stadium, London",2000.0,True,7261,1458,62850,0.2999999999999998,289
+277,Liverpool,Wolves,19:15,2020-12-06,"Anfield, Liverpool",2000.0,True,140127,6255,61276,3.0,226
+278,West Ham,Man Utd,17:30,2020-12-05,"London Stadium, London",2000.0,True,347912,14197,62500,0.0,81
+279,Chelsea,Leeds,20:00,2020-12-05,"Stamford Bridge, London",2000.0,True,332874,14409,40173,0.0,121
+280,Burnley,Everton,12:30,2020-12-05,"Turf Moor, Burnley",,True,81011,4009,21744,0.0,-45
+281,Man City,Fulham,15:00,2020-12-05,"Etihad Stadium, Manchester",,True,336540,13540,52900,3.0,242
+282,Leicester,Fulham,17:30,2020-11-30,"King Power Stadium, Leicester",,False,181603,8278,32259,1.5,-47
+283,West Ham,Aston Villa,20:00,2020-11-30,"London Stadium, London",,False,214577,9280,62500,0.75,-114
+284,Southampton,Man Utd,14:00,2020-11-29,"St. Mary's Stadium, Southampton",,True,362447,14167,32384,0.8999999999999999,83
+285,Chelsea,Spurs,16:30,2020-11-29,"Stamford Bridge, London",,True,18446,3840,40173,0.5999999999999999,295
+286,Arsenal,Wolves,19:15,2020-11-29,"Emirates Stadium, London",,True,213285,10011,60704,0.0,127
+287,Brighton,Liverpool,12:30,2020-11-28,"American Express Stadium, Falmer",,True,436586,16660,31876,3.0,154
+288,Man City,Burnley,15:00,2020-11-28,"Etihad Stadium, Manchester",,True,46434,2734,52900,2.625,240
+289,Everton,Leeds,17:30,2020-11-28,"Goodison Park, Liverpool",,True,118782,5580,39414,0.0,4
+290,West Brom,Sheffield Utd,20:00,2020-11-28,"The Hawthorns, West Bromwich",,True,144483,6403,26445,0.0,-47
+291,Crystal Palace,Newcastle,20:00,2020-11-27,"Selhurst Park, London",,False,499231,20272,25486,0.0,-111
+292,Burnley,Crystal Palace,17:30,2020-11-23,"Turf Moor, Burnley",,False,432047,17324,21744,0.0,-105
+293,Wolves,Southampton,20:00,2020-11-23,"Molineux Stadium, Wolverhampton",,False,256279,10875,31750,0.75,-25
+294,Fulham,Everton,12:00,2020-11-22,"Craven Cottage, London",,True,355034,14357,24500,0.0,-43
+295,Sheffield Utd,West Ham,14:00,2020-11-22,"Bramall Lane, Sheffield",,True,296466,11682,32050,1.5,-39
+296,Leeds,Arsenal,16:30,2020-11-22,"Elland Road, Leeds",,True,308728,13471,37608,0.0,115
+297,Liverpool,Leicester,19:15,2020-11-22,"Anfield, Liverpool",,True,193775,8502,61276,1.5000000000000002,214
+298,Spurs,Man City,17:30,2020-11-21,"Tottenham Hotspur Stadium, London",,True,319168,13890,62850,0.0,463
+299,Man Utd,West Brom,20:00,2020-11-21,"Old Trafford, Manchester",,True,129042,5462,74197,0.5,73
+300,Newcastle,Chelsea,12:30,2020-11-21,"St. James' Park, Newcastle",,True,453627,19286,52258,1.125,66
+301,Aston Villa,Brighton,15:00,2020-11-21,"Villa Park, Birmingham",,True,282783,10551,42918,1.5,-135
+302,West Brom,Spurs,12:00,2020-11-08,"The Hawthorns, West Bromwich",,True,194992,8925,26445,0.0,127
+303,Leicester,Wolves,14:00,2020-11-08,"King Power Stadium, Leicester",,True,96444,4625,32259,0.0,12
+304,Man City,Liverpool,16:30,2020-11-08,"Etihad Stadium, Manchester",,True,57665,3251,52900,0.5999999999999999,503
+305,Arsenal,Aston Villa,19:15,2020-11-08,"Emirates Stadium, London",,True,184122,8503,60704,1.5,40
+306,Everton,Man Utd,12:30,2020-11-07,"Goodison Park, Liverpool",,True,54506,2979,39414,1.2,124
+307,Crystal Palace,Leeds,15:00,2020-11-07,"Selhurst Park, London",,True,367230,15620,25486,0.0,-56
+308,Chelsea,Sheffield Utd,17:30,2020-11-07,"Stamford Bridge, London",,True,277050,12450,40173,1.5,121
+309,West Ham,Fulham,20:00,2020-11-07,"London Stadium, London",,True,21778,4032,62500,3.0,-86
+310,Brighton,Burnley,17:30,2020-11-06,"American Express Stadium, Falmer",,False,467228,17665,31876,0.5,-109
+311,Southampton,Newcastle,20:00,2020-11-06,"St. Mary's Stadium, Southampton",,False,527676,20922,32384,1.125,-92
+312,Fulham,West Brom,17:30,2020-11-02,"Craven Cottage, London",,False,208590,8365,24500,0.0,-94
+313,Leeds,Leicester,20:00,2020-11-02,"Elland Road, Leeds",,False,161780,7080,37608,0.0,0
+314,Aston Villa,Southampton,12:00,2020-11-01,"Villa Park, Birmingham",,True,243274,9932,42918,2.25,-112
+315,Newcastle,Everton,14:00,2020-11-01,"St. James' Park, Newcastle",,True,275874,11425,52258,1.5,-51
+316,Man Utd,Arsenal,16:30,2020-11-01,"Old Trafford, Manchester",,True,314910,13514,74197,0.3,235
+317,Spurs,Brighton,19:15,2020-11-01,"Tottenham Hotspur Stadium, London",,True,134310,6015,62850,1.5,114
+318,Burnley,Chelsea,15:00,2020-10-31,"Turf Moor, Burnley",,True,388130,15175,21744,1.5,72
+319,Liverpool,West Ham,17:30,2020-10-31,"Anfield, Liverpool",,True,366001,15023,61276,1.2,175
+320,Sheffield Utd,Man City,12:30,2020-10-31,"Bramall Lane, Sheffield",,True,64304,4791,32050,3.0,289
+321,Wolves,Crystal Palace,20:00,2020-10-30,"Molineux Stadium, Wolverhampton",,False,279785,11655,31750,0.75,-44
+322,Brighton,West Brom,17:30,2020-10-26,"American Express Stadium, Falmer",,False,290815,10713,31876,0.0,-107
+323,Burnley,Spurs,20:00,2020-10-26,"Turf Moor, Burnley",,False,369386,15427,21744,1.5,125
+324,Southampton,Everton,14:00,2020-10-25,"St. Mary's Stadium, Southampton",,True,382656,15138,32384,0.3,-33
+325,Wolves,Newcastle,16:30,2020-10-25,"Molineux Stadium, Wolverhampton",,True,328956,13895,31750,0.75,-43
+326,Arsenal,Leicester,19:15,2020-10-25,"Emirates Stadium, London",,True,157963,7710,60704,0.5999999999999999,115
+327,West Ham,Man City,12:30,2020-10-24,"London Stadium, London",,True,349325,14540,62500,2.1,250
+328,Fulham,Crystal Palace,15:00,2020-10-24,"Craven Cottage, London",,True,15205,2677,24500,3.0,-103
+329,Man Utd,Chelsea,17:30,2020-10-24,"Old Trafford, Manchester",,True,333773,13348,74197,0.6000000000000001,241
+330,Liverpool,Sheffield Utd,20:00,2020-10-24,"Anfield, Liverpool",,True,128989,7244,61276,3.0,214
+331,Aston Villa,Leeds,20:00,2020-10-23,"Villa Park, Birmingham",,False,189706,8003,42918,0.0,-75
+332,West Brom,Burnley,17:30,2020-10-19,"The Hawthorns, West Bromwich",,False,181589,7334,26445,0.75,-96
+333,Leeds,Wolves,20:00,2020-10-19,"Elland Road, Leeds",,False,191365,8183,37608,0.0,12
+334,Sheffield Utd,Fulham,12:00,2020-10-18,"Bramall Lane, Sheffield",,True,275647,12058,32050,0.0,-47
+335,Crystal Palace,Brighton,14:00,2020-10-18,"Selhurst Park, London",,True,73752,3934,25486,0.0,-116
+336,Spurs,West Ham,16:30,2020-10-18,"Tottenham Hotspur Stadium, London",,True,19115,1588,62850,0.8999999999999999,135
+337,Leicester,Aston Villa,19:15,2020-10-18,"King Power Stadium, Leicester",,True,67280,3118,32259,2.25,-75
+338,Man City,Arsenal,17:30,2020-10-17,"Etihad Stadium, Manchester",,True,319143,13850,52900,1.7999999999999998,404
+339,Newcastle,Man Utd,20:00,2020-10-17,"St. James' Park, Newcastle",,True,235149,10243,52258,0.75,65
+340,Everton,Liverpool,12:30,2020-10-17,"Goodison Park, Liverpool",,True,1977,331,39414,1.5,218
+341,Chelsea,Southampton,15:00,2020-10-17,"Stamford Bridge, London",,True,124592,6121,40173,1.5000000000000002,84
+342,Leicester,West Ham,12:00,2020-10-04,"King Power Stadium, Leicester",,True,188319,8516,32259,1.2,-39
+343,Southampton,West Brom,12:00,2020-10-04,"St. Mary's Stadium, Southampton",,True,236211,9145,32384,1.5,-84
+344,Arsenal,Sheffield Utd,14:00,2020-10-04,"Emirates Stadium, London",,True,252965,11641,60704,1.5,115
+345,Wolves,Fulham,14:00,2020-10-04,"Molineux Stadium, Wolverhampton",,True,234401,9363,31750,1.5,-35
+346,Man Utd,Spurs,16:30,2020-10-04,"Old Trafford, Manchester",,True,315029,13600,74197,0.3,294
+347,Aston Villa,Liverpool,19:15,2020-10-04,"Villa Park, Birmingham",,True,158267,6723,42918,3.0,139
+348,Chelsea,Crystal Palace,12:30,2020-10-03,"Stamford Bridge, London",,True,13906,2453,40173,1.2000000000000002,65
+349,Everton,Brighton,15:00,2020-10-03,"Goodison Park, Liverpool",,True,436167,16414,39414,0.5,-56
+350,Leeds,Man City,17:30,2020-10-03,"Elland Road, Leeds",,True,64510,3418,37608,0.0,289
+351,Newcastle,Burnley,20:00,2020-10-03,"St. James' Park, Newcastle",,True,186004,8946,52258,0.0,-104
+352,Fulham,Aston Villa,17:45,2020-09-28,"Craven Cottage, London",,False,201563,8487,24500,0.0,-122
+353,Liverpool,Arsenal,20:00,2020-09-28,"Anfield, Liverpool",,False,336242,14273,61276,1.2,329
+354,Sheffield Utd,Leeds,12:00,2020-09-27,"Bramall Lane, Sheffield",,True,58126,3156,32050,0.0,0
+355,Spurs,Newcastle,14:00,2020-09-27,"Tottenham Hotspur Stadium, London",,True,453853,17476,62850,0.75,119
+356,Man City,Leicester,16:30,2020-09-27,"Etihad Stadium, Manchester",,True,176677,8080,52900,0.8999999999999999,289
+357,West Ham,Wolves,19:00,2020-09-27,"London Stadium, London",,True,243741,10788,62500,3.0,-27
+358,West Brom,Chelsea,17:30,2020-09-26,"The Hawthorns, West Bromwich",,True,210392,8283,26445,2.5,74
+359,Burnley,Southampton,20:00,2020-09-26,"Turf Moor, Burnley",,True,412118,16592,21744,1.125,-86
+360,Brighton,Man Utd,12:30,2020-09-26,"American Express Stadium, Falmer",,True,417051,15735,31876,1.0,60
+361,Crystal Palace,Everton,15:00,2020-09-26,"Selhurst Park, London",,True,400089,16467,25486,1.2000000000000002,-52
+362,Aston Villa,Sheffield Utd,18:00,2020-09-21,"Villa Park, Birmingham",,False,133882,6044,42918,1.5,-75
+363,Wolves,Man City,20:15,2020-09-21,"Molineux Stadium, Wolverhampton",,False,122884,5730,31750,0.75,301
+364,Southampton,Spurs,12:00,2020-09-20,"St. Mary's Stadium, Southampton",,True,163297,7834,32384,0.8999999999999999,137
+365,Newcastle,Brighton,14:00,2020-09-20,"St. James' Park, Newcastle",,True,560597,21268,52258,1.0,-115
+366,Chelsea,Liverpool,16:30,2020-09-20,"Stamford Bridge, London",,True,355119,14351,40173,1.2,335
+367,Leicester,Burnley,19:00,2020-09-20,"King Power Stadium, Leicester",,True,227864,9788,32259,0.375,-49
+368,Everton,West Brom,12:30,2020-09-19,"Goodison Park, Liverpool",,True,151074,6242,39414,1.0,-43
+369,Leeds,Fulham,15:00,2020-09-19,"Elland Road, Leeds",,True,331771,13983,37608,0.0,-47
+370,Man Utd,Crystal Palace,17:30,2020-09-19,"Old Trafford, Manchester",,True,377690,15496,74197,1.7999999999999998,64
+371,Arsenal,West Ham,20:00,2020-09-19,"Emirates Stadium, London",,True,8705,1980,60704,1.2,76
+372,Sheffield Utd,Wolves,18:00,2020-09-14,"Bramall Lane, Sheffield",,False,131038,6493,32050,1.5,12
+373,Brighton,Chelsea,20:15,2020-09-14,"American Express Stadium, Falmer",,False,97201,5245,31876,2.5,61
+374,West Brom,Leicester,14:00,2020-09-13,"The Hawthorns, West Bromwich",,True,79535,3517,26445,1.0,-47
+375,Spurs,Everton,16:30,2020-09-13,"Tottenham Hotspur Stadium, London",,True,337964,14517,62850,1.5,178
+376,Fulham,Arsenal,12:30,2020-09-12,"Craven Cottage, London",,True,16849,2874,24500,3.0,68
+377,Crystal Palace,Southampton,15:00,2020-09-12,"Selhurst Park, London",,True,146388,7349,25486,0.5999999999999999,-93
+378,Liverpool,Leeds,17:30,2020-09-12,"Anfield, Liverpool",,True,118083,5558,61276,0.0,214
+379,West Ham,Newcastle,20:00,2020-09-12,"London Stadium, London",,True,454485,17553,62500,0.375,-94

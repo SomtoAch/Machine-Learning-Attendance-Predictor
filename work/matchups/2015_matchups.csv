@@ -1,0 +1,191 @@
+,Teams,Home Wins,Away Wins,Draws,Games Played,Sum. scores,AP Diff
+0,"('Aston Villa', 'Bournemouth')",1,1,0,2,"(2, 2)",0.0
+1,"('Chelsea', 'Swansea')",0,1,1,2,"(2, 3)",1.5
+2,"('Everton', 'Watford')",0,0,2,2,"(3, 3)",0.0
+3,"('Leicester', 'Sunderland')",2,0,0,2,"(6, 2)",3.0
+4,"('Man Utd', 'Spurs')",1,1,0,2,"(1, 3)",0.0
+5,"('Crystal Palace', 'Norwich')",2,0,0,2,"(4, 1)",3.0
+6,"('Arsenal', 'West Ham')",0,1,1,2,"(3, 5)",1.5
+7,"('Newcastle', 'Southampton')",0,1,1,2,"(3, 5)",1.5
+8,"('Liverpool', 'Stoke')",2,0,0,2,"(5, 1)",3.0
+9,"('Man City', 'West Brom')",2,0,0,2,"(5, 1)",3.0
+10,"('Aston Villa', 'Man Utd')",0,2,0,2,"(0, 2)",3.0
+11,"('Everton', 'Southampton')",1,0,1,2,"(4, 1)",1.5
+12,"('Norwich', 'Sunderland')",1,1,0,2,"(3, 4)",0.0
+13,"('Newcastle', 'Swansea')",1,1,0,2,"(3, 2)",0.0
+14,"('Spurs', 'Stoke')",1,0,1,2,"(6, 2)",1.5
+15,"('Watford', 'West Brom')",1,0,1,2,"(1, 0)",1.5
+16,"('Leicester', 'West Ham')",1,0,1,2,"(4, 3)",1.5
+17,"('Arsenal', 'Crystal Palace')",1,0,1,2,"(3, 2)",1.5
+18,"('Chelsea', 'Man City')",0,2,0,2,"(0, 6)",3.0
+19,"('Bournemouth', 'Liverpool')",0,2,0,2,"(1, 3)",3.0
+20,"('Aston Villa', 'Crystal Palace')",1,1,0,2,"(2, 2)",0.0
+21,"('Leicester', 'Spurs')",1,0,1,2,"(2, 1)",1.5
+22,"('Man Utd', 'Newcastle')",0,0,2,2,"(3, 3)",0.0
+23,"('Norwich', 'Stoke')",0,1,1,2,"(2, 4)",1.5
+24,"('Sunderland', 'Swansea')",1,0,1,2,"(5, 3)",1.5
+25,"('Bournemouth', 'West Ham')",1,1,0,2,"(5, 6)",0.0
+26,"('Everton', 'Man City')",0,1,1,2,"(0, 2)",1.5
+27,"('Southampton', 'Watford')",1,0,1,2,"(2, 0)",1.5
+28,"('Chelsea', 'West Brom')",1,0,1,2,"(5, 4)",1.5
+29,"('Arsenal', 'Liverpool')",0,0,2,2,"(3, 3)",0.0
+30,"('Aston Villa', 'Sunderland')",0,1,1,2,"(3, 5)",1.5
+31,"('Bournemouth', 'Leicester')",0,0,2,2,"(1, 1)",0.0
+32,"('Chelsea', 'Crystal Palace')",1,1,0,2,"(4, 2)",0.0
+33,"('Liverpool', 'West Ham')",0,2,0,2,"(0, 5)",3.0
+34,"('Man City', 'Watford')",2,0,0,2,"(4, 1)",3.0
+35,"('Arsenal', 'Newcastle')",2,0,0,2,"(2, 0)",3.0
+36,"('Stoke', 'West Brom')",0,2,0,2,"(1, 3)",3.0
+37,"('Everton', 'Spurs')",0,0,2,2,"(1, 1)",0.0
+38,"('Norwich', 'Southampton')",1,1,0,2,"(1, 3)",0.0
+39,"('Man Utd', 'Swansea')",1,1,0,2,"(3, 3)",0.0
+40,"('Arsenal', 'Stoke')",1,0,1,2,"(2, 0)",1.5
+41,"('Crystal Palace', 'Man City')",0,2,0,2,"(0, 5)",3.0
+42,"('Chelsea', 'Everton')",0,1,1,2,"(4, 6)",1.5
+43,"('Liverpool', 'Man Utd')",0,2,0,2,"(1, 4)",3.0
+44,"('Bournemouth', 'Norwich')",1,1,0,2,"(4, 3)",0.0
+45,"('Swansea', 'Watford')",1,1,0,2,"(1, 1)",0.0
+46,"('Southampton', 'West Brom')",1,0,1,2,"(3, 0)",1.5
+47,"('Aston Villa', 'Leicester')",0,1,1,2,"(3, 4)",1.5
+48,"('Spurs', 'Sunderland')",2,0,0,2,"(5, 1)",3.0
+49,"('Newcastle', 'West Ham')",1,1,0,2,"(2, 3)",0.0
+50,"('Aston Villa', 'West Brom')",0,1,1,2,"(0, 1)",1.5
+51,"('Bournemouth', 'Sunderland')",1,0,1,2,"(3, 1)",1.5
+52,"('Arsenal', 'Chelsea')",0,2,0,2,"(0, 3)",3.0
+53,"('Man City', 'West Ham')",0,1,1,2,"(3, 4)",1.5
+54,"('Newcastle', 'Watford')",0,2,0,2,"(2, 4)",3.0
+55,"('Leicester', 'Stoke')",1,0,1,2,"(5, 2)",1.5
+56,"('Everton', 'Swansea')",0,1,1,2,"(1, 2)",1.5
+57,"('Liverpool', 'Norwich')",1,0,1,2,"(6, 5)",1.5
+58,"('Man Utd', 'Southampton')",1,1,0,2,"(3, 3)",0.0
+59,"('Crystal Palace', 'Spurs')",0,2,0,2,"(1, 4)",3.0
+60,"('Arsenal', 'Leicester')",2,0,0,2,"(7, 3)",3.0
+61,"('Aston Villa', 'Liverpool')",0,2,0,2,"(2, 9)",3.0
+62,"('Man Utd', 'Sunderland')",1,1,0,2,"(4, 2)",0.0
+63,"('Chelsea', 'Newcastle')",1,0,1,2,"(7, 3)",1.5
+64,"('Southampton', 'Swansea')",2,0,0,2,"(4, 1)",3.0
+65,"('Bournemouth', 'Stoke')",0,2,0,2,"(2, 5)",3.0
+66,"('Man City', 'Spurs')",0,2,0,2,"(2, 6)",3.0
+67,"('Norwich', 'West Ham')",0,0,2,2,"(4, 4)",0.0
+68,"('Crystal Palace', 'Watford')",1,1,0,2,"(2, 2)",0.0
+69,"('Everton', 'West Brom')",1,1,0,2,"(3, 3)",0.0
+70,"('Aston Villa', 'Stoke')",0,2,0,2,"(1, 3)",3.0
+71,"('Bournemouth', 'Watford')",0,0,2,2,"(1, 1)",0.0
+72,"('Chelsea', 'Southampton')",1,1,0,2,"(3, 4)",0.0
+73,"('Crystal Palace', 'West Brom')",1,1,0,2,"(4, 3)",0.0
+74,"('Man City', 'Newcastle')",1,0,1,2,"(7, 2)",1.5
+75,"('Leicester', 'Norwich')",2,0,0,2,"(3, 1)",3.0
+76,"('Sunderland', 'West Ham')",0,1,1,2,"(2, 3)",1.5
+77,"('Arsenal', 'Man Utd')",1,1,0,2,"(5, 3)",0.0
+78,"('Everton', 'Liverpool')",0,1,1,2,"(1, 5)",1.5
+79,"('Spurs', 'Swansea')",1,0,1,2,"(4, 3)",1.5
+80,"('Aston Villa', 'Chelsea')",0,2,0,2,"(0, 6)",3.0
+81,"('Crystal Palace', 'West Ham')",0,1,1,2,"(3, 5)",1.5
+82,"('Everton', 'Man Utd')",0,2,0,2,"(0, 4)",3.0
+83,"('Bournemouth', 'Man City')",0,2,0,2,"(1, 9)",3.0
+84,"('Leicester', 'Southampton')",1,0,1,2,"(3, 2)",1.5
+85,"('Liverpool', 'Spurs')",0,0,2,2,"(1, 1)",0.0
+86,"('Arsenal', 'Watford')",2,0,0,2,"(7, 0)",3.0
+87,"('Sunderland', 'West Brom')",0,1,1,2,"(0, 1)",1.5
+88,"('Newcastle', 'Norwich')",1,1,0,2,"(8, 5)",0.0
+89,"('Stoke', 'Swansea')",1,0,1,2,"(3, 2)",1.5
+90,"('Arsenal', 'Everton')",2,0,0,2,"(4, 1)",3.0
+91,"('Aston Villa', 'Swansea')",0,2,0,2,"(1, 3)",3.0
+92,"('Crystal Palace', 'Leicester')",0,2,0,2,"(0, 2)",3.0
+93,"('Norwich', 'West Brom')",1,1,0,2,"(1, 1)",0.0
+94,"('Stoke', 'Watford')",1,1,0,2,"(2, 3)",0.0
+95,"('Chelsea', 'West Ham')",0,1,1,2,"(3, 4)",1.5
+96,"('Bournemouth', 'Spurs')",0,2,0,2,"(1, 8)",3.0
+97,"('Liverpool', 'Southampton')",0,1,1,2,"(3, 4)",1.5
+98,"('Man City', 'Man Utd')",0,1,1,2,"(0, 1)",1.5
+99,"('Newcastle', 'Sunderland')",0,1,1,2,"(1, 4)",1.5
+100,"('Chelsea', 'Liverpool')",0,1,1,2,"(2, 4)",1.5
+101,"('Crystal Palace', 'Man Utd')",0,1,1,2,"(0, 2)",1.5
+102,"('Man City', 'Norwich')",1,0,1,2,"(2, 1)",1.5
+103,"('Newcastle', 'Stoke')",0,1,1,2,"(0, 1)",1.5
+104,"('Arsenal', 'Swansea')",1,1,0,2,"(4, 2)",0.0
+105,"('Watford', 'West Ham')",1,1,0,2,"(3, 3)",0.0
+106,"('Leicester', 'West Brom')",1,0,1,2,"(5, 4)",1.5
+107,"('Everton', 'Sunderland')",1,1,0,2,"(6, 5)",0.0
+108,"('Bournemouth', 'Southampton')",1,1,0,2,"(2, 2)",0.0
+109,"('Aston Villa', 'Spurs')",0,2,0,2,"(1, 5)",3.0
+110,"('Bournemouth', 'Newcastle')",1,1,0,2,"(3, 2)",0.0
+111,"('Leicester', 'Watford')",2,0,0,2,"(3, 1)",3.0
+112,"('Man Utd', 'West Brom')",1,1,0,2,"(2, 1)",0.0
+113,"('Norwich', 'Swansea')",1,1,0,2,"(1, 1)",0.0
+114,"('Chelsea', 'Stoke')",0,1,1,2,"(1, 2)",1.5
+115,"('Southampton', 'Sunderland')",1,0,1,2,"(2, 1)",1.5
+116,"('Everton', 'West Ham')",0,1,1,2,"(3, 4)",1.5
+117,"('Arsenal', 'Spurs')",0,0,2,2,"(3, 3)",0.0
+118,"('Aston Villa', 'Man City')",0,1,1,2,"(0, 4)",1.5
+119,"('Crystal Palace', 'Liverpool')",1,1,0,2,"(3, 3)",0.0
+120,"('Chelsea', 'Norwich')",2,0,0,2,"(3, 1)",3.0
+121,"('Aston Villa', 'Everton')",0,2,0,2,"(1, 7)",3.0
+122,"('Liverpool', 'Man City')",2,0,0,2,"(7, 1)",3.0
+123,"('Leicester', 'Newcastle')",2,0,0,2,"(4, 0)",3.0
+124,"('Southampton', 'Stoke')",1,1,0,2,"(2, 2)",0.0
+125,"('Bournemouth', 'Swansea')",1,0,1,2,"(5, 4)",1.5
+126,"('Man Utd', 'Watford')",2,0,0,2,"(3, 1)",3.0
+127,"('Arsenal', 'West Brom')",1,1,0,2,"(3, 2)",0.0
+128,"('Spurs', 'West Ham')",1,1,0,2,"(4, 2)",0.0
+129,"('Crystal Palace', 'Sunderland')",0,1,1,2,"(2, 3)",1.5
+130,"('Aston Villa', 'Watford')",0,2,0,2,"(4, 6)",3.0
+131,"('Bournemouth', 'Everton')",0,1,1,2,"(4, 5)",1.5
+132,"('Crystal Palace', 'Newcastle')",1,1,0,2,"(5, 2)",0.0
+133,"('Leicester', 'Man Utd')",0,0,2,2,"(2, 2)",0.0
+134,"('Man City', 'Southampton')",1,1,0,2,"(5, 5)",0.0
+135,"('Stoke', 'Sunderland')",0,1,1,2,"(1, 3)",1.5
+136,"('Liverpool', 'Swansea')",1,1,0,2,"(2, 3)",0.0
+137,"('Arsenal', 'Norwich')",1,0,1,2,"(2, 1)",1.5
+138,"('Chelsea', 'Spurs')",0,0,2,2,"(2, 2)",0.0
+139,"('West Brom', 'West Ham')",0,1,1,2,"(1, 4)",1.5
+140,"('Arsenal', 'Sunderland')",1,0,1,2,"(3, 1)",1.5
+141,"('Bournemouth', 'Chelsea')",1,1,0,2,"(2, 4)",0.0
+142,"('Man Utd', 'West Ham')",0,1,1,2,"(2, 3)",1.5
+143,"('Aston Villa', 'Southampton')",0,1,1,2,"(3, 5)",1.5
+144,"('Man City', 'Stoke')",1,1,0,2,"(4, 2)",0.0
+145,"('Leicester', 'Swansea')",2,0,0,2,"(7, 0)",3.0
+146,"('Norwich', 'Watford')",1,1,0,2,"(4, 4)",0.0
+147,"('Spurs', 'West Brom')",0,0,2,2,"(2, 2)",0.0
+148,"('Liverpool', 'Newcastle')",0,1,1,2,"(2, 4)",1.5
+149,"('Crystal Palace', 'Everton')",0,0,2,2,"(1, 1)",0.0
+150,"('Bournemouth', 'Man Utd')",1,1,0,2,"(3, 4)",0.0
+151,"('Crystal Palace', 'Southampton')",1,1,0,2,"(2, 4)",0.0
+152,"('Man City', 'Swansea')",1,0,1,2,"(3, 2)",1.5
+153,"('Everton', 'Norwich')",1,0,1,2,"(4, 1)",1.5
+154,"('Sunderland', 'Watford')",0,1,1,2,"(2, 3)",1.5
+155,"('Stoke', 'West Ham')",1,0,1,2,"(2, 1)",1.5
+156,"('Arsenal', 'Aston Villa')",2,0,0,2,"(6, 0)",3.0
+157,"('Liverpool', 'West Brom')",0,0,2,2,"(3, 3)",0.0
+158,"('Newcastle', 'Spurs')",2,0,0,2,"(7, 2)",3.0
+159,"('Chelsea', 'Leicester')",0,1,1,2,"(2, 3)",1.5
+160,"('Chelsea', 'Sunderland')",1,1,0,2,"(5, 4)",0.0
+161,"('Everton', 'Leicester')",0,2,0,2,"(3, 6)",3.0
+162,"('Man Utd', 'Norwich')",1,1,0,2,"(2, 2)",0.0
+163,"('Aston Villa', 'Newcastle')",0,0,2,2,"(1, 1)",0.0
+164,"('Southampton', 'Spurs')",1,1,0,2,"(2, 3)",0.0
+165,"('Crystal Palace', 'Stoke')",2,0,0,2,"(4, 2)",3.0
+166,"('Bournemouth', 'West Brom')",1,0,1,2,"(3, 2)",1.5
+167,"('Swansea', 'West Ham')",1,0,1,2,"(4, 1)",1.5
+168,"('Liverpool', 'Watford')",1,1,0,2,"(2, 3)",0.0
+169,"('Arsenal', 'Man City')",1,0,1,2,"(4, 3)",1.5
+170,"('Aston Villa', 'West Ham')",0,1,1,2,"(1, 3)",1.5
+171,"('Bournemouth', 'Crystal Palace')",1,0,1,2,"(2, 1)",1.5
+172,"('Chelsea', 'Watford')",0,0,2,2,"(2, 2)",0.0
+173,"('Leicester', 'Liverpool')",1,1,0,2,"(2, 1)",0.0
+174,"('Man City', 'Sunderland')",2,0,0,2,"(5, 1)",3.0
+175,"('Everton', 'Newcastle')",2,0,0,2,"(4, 0)",3.0
+176,"('Arsenal', 'Southampton')",0,1,1,2,"(0, 4)",1.5
+177,"('Man Utd', 'Stoke')",1,1,0,2,"(3, 2)",0.0
+178,"('Swansea', 'West Brom')",1,0,1,2,"(2, 1)",1.5
+179,"('Norwich', 'Spurs')",0,2,0,2,"(0, 6)",3.0
+180,"('Arsenal', 'Bournemouth')",2,0,0,2,"(4, 0)",3.0
+181,"('Crystal Palace', 'Swansea')",0,0,2,2,"(1, 1)",0.0
+182,"('Everton', 'Stoke')",1,1,0,2,"(6, 4)",0.0
+183,"('Chelsea', 'Man Utd')",0,0,2,2,"(1, 1)",0.0
+184,"('Aston Villa', 'Norwich')",1,1,0,2,"(2, 2)",0.0
+185,"('Spurs', 'Watford')",2,0,0,2,"(3, 1)",3.0
+186,"('Newcastle', 'West Brom')",1,1,0,2,"(1, 1)",0.0
+187,"('Southampton', 'West Ham')",1,1,0,2,"(2, 2)",0.0
+188,"('Leicester', 'Man City')",1,0,1,2,"(3, 1)",1.5
+189,"('Liverpool', 'Sunderland')",1,0,1,2,"(3, 2)",1.5

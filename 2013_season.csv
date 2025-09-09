@@ -1,0 +1,381 @@
+,Home Team,Away Team,KO Time,Match Date,Stadium,Attendance,Weekend,Distance between stadiums,Travel duration between stadiums,Capacity,AP Diff,5Y GD
+0,Arsenal,Aston Villa,15:00,2013-08-17,"Emirates Stadium, London",60003.0,True,184122,8503,60704,0.9,132
+1,Liverpool,Stoke,12:45,2013-08-17,"Anfield, Liverpool",44822.0,True,93443,4336,61276,0.2999999999999998,65
+2,Norwich,Everton,15:00,2013-08-17,"Carrow Road, Norwich",26824.0,True,412059,15932,27359,0.75,29
+3,Sunderland,Fulham,15:00,2013-08-17,"Stadium of Light, Sunderland",43905.0,True,441090,18956,48707,0.2999999999999998,-62
+4,Swansea,Man Utd,17:30,2013-08-17,"Liberty Stadium, Swansea",20733.0,True,364884,14373,20937,2.25,231
+5,West Brom,Southampton,15:00,2013-08-17,"The Hawthorns, West Bromwich",25927.0,True,230802,9652,26445,3.0,-68
+6,West Ham,Cardiff,15:00,2013-08-17,"Boleyn Ground, London",34977.0,True,308846,12840,35345,0.0,-57
+7,Chelsea,Hull,16:00,2013-08-18,"Stamford Bridge, London",41374.0,True,303267,14775,40173,1.5,140
+8,Crystal Palace,Spurs,13:30,2013-08-18,"Selhurst Park, London",23285.0,True,43059,4547,25486,0.0,80
+9,Man City,Newcastle,20:00,2013-08-19,"Etihad Stadium, Manchester",46842.0,False,227786,9396,52900,2.625,121
+10,Chelsea,Aston Villa,19:45,2013-08-21,"Stamford Bridge, London",41527.0,False,202321,8525,40173,1.2,176
+11,Aston Villa,Liverpool,17:30,2013-08-24,"Villa Park, Birmingham",42098.0,True,158267,6723,42918,0.5999999999999999,96
+12,Everton,West Brom,15:00,2013-08-24,"Goodison Park, Liverpool",36410.0,True,151074,6242,39414,0.75,3
+13,Fulham,Arsenal,12:45,2013-08-24,"Craven Cottage, London",25622.0,True,16849,2874,24500,0.6000000000000001,153
+14,Hull,Norwich,15:00,2013-08-24,"MKM Stadium, Hull",23682.0,True,234995,12078,25400,0.0,-97
+15,Newcastle,West Ham,15:00,2013-08-24,"St. James' Park, Newcastle",49622.0,True,454808,17526,52258,0.0,-95
+16,Southampton,Sunderland,15:00,2013-08-24,"St. Mary's Stadium, Southampton",29596.0,True,518143,20764,32384,1.5,-64
+17,Stoke,Crystal Palace,15:00,2013-08-24,"Britannia Stadium, Stoke",25270.0,True,313324,12807,27500,0.0,-61
+18,Cardiff,Man City,16:00,2013-08-25,"Cardiff City Stadium, Cardiff",27068.0,True,305952,12926,33280,0.0,159
+19,Spurs,Swansea,16:00,2013-08-25,"White Hart Lane, London",36005.0,True,314797,13984,36284,2.25,69
+20,Man Utd,Chelsea,20:00,2013-08-26,"Old Trafford, Manchester",75032.0,False,333773,13348,74197,0.0,448
+21,Cardiff,Everton,15:00,2013-08-31,"Cardiff City Stadium, Cardiff",27344.0,True,324748,13554,33280,0.0,60
+22,Crystal Palace,Sunderland,17:30,2013-08-31,"Selhurst Park, London",22671.0,True,489698,20114,25486,0.0,-53
+23,Man City,Hull,12:45,2013-08-31,"Etihad Stadium, Manchester",46903.0,True,151986,6789,52900,0.0,93
+24,Newcastle,Fulham,15:00,2013-08-31,"St. James' Park, Newcastle",46402.0,True,450625,19195,52258,1.125,-47
+25,Norwich,Southampton,15:00,2013-08-31,"Carrow Road, Norwich",26819.0,True,311709,12999,27359,0.0,-42
+26,West Ham,Stoke,15:00,2013-08-31,"Boleyn Ground, London",34946.0,True,280077,11541,35345,0.75,-118
+27,Arsenal,Spurs,16:00,2013-09-01,"Emirates Stadium, London",60071.0,True,7291,1455,60704,0.3,242
+28,Liverpool,Man Utd,13:30,2013-09-01,"Anfield, Liverpool",44411.0,True,53806,2958,61276,0.3,368
+29,West Brom,Swansea,13:30,2013-09-01,"The Hawthorns, West Bromwich",23395.0,True,233029,9336,26445,1.5,-68
+30,Aston Villa,Newcastle,15:00,2013-09-14,"Villa Park, Birmingham",37554.0,True,330674,13393,42918,0.75,-68
+31,Everton,Chelsea,17:30,2013-09-14,"Goodison Park, Liverpool",36034.0,True,355805,14128,39414,0.0,266
+32,Fulham,West Brom,15:00,2013-09-14,"Craven Cottage, London",25560.0,True,208590,8365,24500,0.75,-66
+33,Hull,Cardiff,15:00,2013-09-14,"MKM Stadium, Hull",21949.0,True,397995,16689,25400,0.0,-66
+34,Man Utd,Crystal Palace,12:45,2013-09-14,"Old Trafford, Manchester",75170.0,True,377690,15496,74197,0.0,242
+35,Stoke,Man City,15:00,2013-09-14,"Britannia Stadium, Stoke",25052.0,True,76302,3787,27500,1.2,98
+36,Sunderland,Arsenal,15:00,2013-09-14,"Stadium of Light, Sunderland",39055.0,True,430609,18007,48707,0.8999999999999999,109
+37,Spurs,Norwich,15:00,2013-09-14,"White Hart Lane, London",35952.0,True,177988,7166,36284,0.0,49
+38,Southampton,West Ham,16:00,2013-09-15,"St. Mary's Stadium, Southampton",28794.0,True,192937,8499,32384,1.5,-68
+39,Swansea,Liverpool,20:00,2013-09-16,"Liberty Stadium, Swansea",20752.0,False,278233,14558,20937,0.0,115
+40,Chelsea,Fulham,17:30,2013-09-21,"Stamford Bridge, London",41608.0,True,3102,621,40173,1.5,197
+41,Liverpool,Southampton,15:00,2013-09-21,"Anfield, Liverpool",44755.0,True,379093,15523,61276,0.0,115
+42,Newcastle,Hull,15:00,2013-09-21,"St. James' Park, Newcastle",51523.0,True,229166,8966,52258,1.5,-104
+43,Norwich,Aston Villa,12:45,2013-09-21,"Carrow Road, Norwich",26813.0,True,258515,10044,27359,0.75,-61
+44,West Brom,Sunderland,15:00,2013-09-21,"The Hawthorns, West Bromwich",24595.0,True,331740,13594,26445,1.875,-110
+45,West Ham,Everton,15:00,2013-09-21,"Boleyn Ground, London",34952.0,True,368121,15167,35345,1.875,3
+46,Arsenal,Stoke,13:30,2013-09-22,"Emirates Stadium, London",60002.0,True,249622,10764,60704,1.2,101
+47,Cardiff,Spurs,16:00,2013-09-22,"Cardiff City Stadium, Cardiff",27815.0,True,278210,12068,33280,0.0,80
+48,Crystal Palace,Swansea,13:30,2013-09-22,"Selhurst Park, London",22466.0,True,311054,14506,25486,0.0,-11
+49,Man City,Man Utd,16:00,2013-09-22,"Etihad Stadium, Manchester",47156.0,True,6366,742,52900,0.8999999999999999,401
+50,Aston Villa,Man City,15:00,2013-09-28,"Villa Park, Birmingham",34063.0,True,140145,6141,42918,1.5000000000000002,129
+51,Fulham,Cardiff,15:00,2013-09-28,"Craven Cottage, London",23020.0,True,239573,10431,24500,0.0,-9
+52,Hull,West Ham,15:00,2013-09-28,"MKM Stadium, Hull",24291.0,True,307903,12988,25400,0.75,-123
+53,Man Utd,West Brom,15:00,2013-09-28,"Old Trafford, Manchester",75042.0,True,129042,5462,74197,2.25,185
+54,Southampton,Crystal Palace,15:00,2013-09-28,"St. Mary's Stadium, Southampton",30699.0,True,146168,7297,32384,0.0,-11
+55,Swansea,Arsenal,17:30,2013-09-28,"Liberty Stadium, Swansea",20712.0,True,310934,13872,20937,0.0,151
+56,Spurs,Chelsea,12:45,2013-09-28,"White Hart Lane, London",35857.0,True,33943,3850,36284,0.2999999999999998,286
+57,Stoke,Norwich,13:30,2013-09-29,"Britannia Stadium, Stoke",26184.0,True,325545,12416,27500,0.75,-92
+58,Sunderland,Liverpool,16:00,2013-09-29,"Stadium of Light, Sunderland",41415.0,True,276229,11550,48707,0.9,73
+59,Everton,Newcastle,20:00,2013-09-30,"Goodison Park, Liverpool",33495.0,False,276480,11517,39414,0.375,22
+60,Cardiff,Newcastle,15:00,2013-10-05,"Cardiff City Stadium, Cardiff",27538.0,True,508669,20789,33280,0.0,-38
+61,Fulham,Stoke,15:00,2013-10-05,"Craven Cottage, London",24634.0,True,266991,10731,24500,0.3,-70
+62,Hull,Aston Villa,15:00,2013-10-05,"MKM Stadium, Hull",24396.0,True,219527,9264,25400,3.0,-96
+63,Liverpool,Crystal Palace,15:00,2013-10-05,"Anfield, Liverpool",44721.0,True,399022,16255,61276,0.0,126
+64,Man City,Everton,12:45,2013-10-05,"Etihad Stadium, Manchester",47267.0,True,58339,3296,52900,1.5000000000000002,219
+65,Sunderland,Man Utd,17:30,2013-10-05,"Stadium of Light, Sunderland",45426.0,True,225615,10004,48707,2.4,189
+66,Norwich,Chelsea,13:30,2013-10-06,"Carrow Road, Norwich",26840.0,True,198552,10212,27359,2.25,175
+67,Southampton,Swansea,13:30,2013-10-06,"St. Mary's Stadium, Southampton",28570.0,True,274590,11037,32384,0.0,-22
+68,Spurs,West Ham,16:00,2013-10-06,"White Hart Lane, London",35977.0,True,19115,1588,36284,1.875,23
+69,West Brom,Arsenal,16:00,2013-10-06,"The Hawthorns, West Bromwich",24839.0,True,194872,8840,26445,1.875,105
+70,Arsenal,Norwich,15:00,2013-10-19,"Emirates Stadium, London",60009.0,True,184837,8370,60704,0.75,131
+71,Chelsea,Cardiff,15:00,2013-10-19,"Stamford Bridge, London",41475.0,True,240331,10470,40173,0.0,206
+72,Everton,Hull,15:00,2013-10-19,"Goodison Park, Liverpool",38828.0,True,207522,9031,39414,0.75,-6
+73,Man Utd,Southampton,15:00,2013-10-19,"Old Trafford, Manchester",75220.0,True,357761,14765,74197,3.0,231
+74,Newcastle,Liverpool,12:45,2013-10-19,"St. James' Park, Newcastle",51703.0,True,281010,11608,52258,1.125,88
+75,Stoke,West Brom,15:00,2013-10-19,"Britannia Stadium, Stoke",25904.0,True,64677,2772,27500,1.5,-118
+76,Swansea,Sunderland,15:00,2013-10-19,"Liberty Stadium, Swansea",20245.0,True,559480,22421,20937,0.75,-64
+77,West Ham,Man City,17:30,2013-10-19,"Boleyn Ground, London",34507.0,True,349325,14540,35345,1.5,102
+78,Aston Villa,Spurs,16:00,2013-10-20,"Villa Park, Birmingham",35391.0,True,184391,8567,42918,1.5,50
+79,Crystal Palace,Fulham,20:00,2013-10-21,"Selhurst Park, London",24881.0,False,15751,2733,25486,0.0,-9
+80,Aston Villa,Everton,15:00,2013-10-26,"Villa Park, Birmingham",35154.0,True,158941,6768,42918,0.3,30
+81,Crystal Palace,Arsenal,12:45,2013-10-26,"Selhurst Park, London",20050.0,True,20588,4110,25486,0.0,162
+82,Liverpool,West Brom,15:00,2013-10-26,"Anfield, Liverpool",44747.0,True,150375,6220,61276,0.0,69
+83,Man Utd,Stoke,15:00,2013-10-26,"Old Trafford, Manchester",75274.0,True,72111,3577,74197,2.7,181
+84,Norwich,Cardiff,15:00,2013-10-26,"Carrow Road, Norwich",26846.0,True,432258,17314,27359,0.0,-31
+85,Southampton,Fulham,17:30,2013-10-26,"St. Mary's Stadium, Southampton",28631.0,True,123609,5856,32384,0.0,-20
+86,Chelsea,Man City,16:00,2013-10-27,"Stamford Bridge, London",41495.0,True,336997,13768,40173,0.3,365
+87,Sunderland,Newcastle,13:30,2013-10-27,"Stadium of Light, Sunderland",46313.0,True,23787,1604,48707,0.0,-91
+88,Swansea,West Ham,16:00,2013-10-27,"Liberty Stadium, Swansea",20455.0,True,368195,14522,20937,0.0,-68
+89,Spurs,Hull,16:00,2013-10-27,"White Hart Lane, London",36080.0,True,311777,12831,36284,0.75,14
+90,Arsenal,Liverpool,17:30,2013-11-02,"Emirates Stadium, London",60042.0,True,336992,14345,60704,0.8999999999999999,288
+91,Fulham,Man Utd,15:00,2013-11-02,"Craven Cottage, London",25700.0,True,334826,13387,24500,1.5000000000000002,233
+92,Hull,Sunderland,15:00,2013-11-02,"MKM Stadium, Hull",24677.0,True,218461,8895,25400,3.0,-119
+93,Man City,Norwich,15:00,2013-11-02,"Etihad Stadium, Manchester",47066.0,True,314280,15338,52900,1.5,128
+94,Newcastle,Chelsea,12:45,2013-11-02,"St. James' Park, Newcastle",51674.0,True,453627,19286,52258,0.375,168
+95,Stoke,Southampton,15:00,2013-11-02,"Britannia Stadium, Stoke",26053.0,True,293396,12075,27500,0.0,-72
+96,West Brom,Crystal Palace,15:00,2013-11-02,"The Hawthorns, West Bromwich",26397.0,True,254308,10431,26445,0.0,-57
+97,West Ham,Aston Villa,15:00,2013-11-02,"Boleyn Ground, London",34977.0,True,214577,9280,35345,0.75,-87
+98,Cardiff,Swansea,16:00,2013-11-03,"Cardiff City Stadium, Cardiff",27463.0,True,67087,2995,33280,0.0,-11
+99,Everton,Spurs,13:30,2013-11-03,"Goodison Park, Liverpool",38378.0,True,337061,14380,39414,0.6000000000000001,140
+100,Aston Villa,Cardiff,15:00,2013-11-09,"Villa Park, Birmingham",35809.0,True,190491,8209,42918,0.0,-30
+101,Chelsea,West Brom,15:00,2013-11-09,"Stamford Bridge, London",41623.0,True,209349,8403,40173,1.5,149
+102,Crystal Palace,Everton,15:00,2013-11-09,"Selhurst Park, London",25231.0,True,400089,16467,25486,0.0,60
+103,Liverpool,Fulham,15:00,2013-11-09,"Anfield, Liverpool",44768.0,True,353638,13963,61276,0.5999999999999999,117
+104,Norwich,West Ham,17:30,2013-11-09,"Carrow Road, Norwich",26824.0,True,178761,7293,27359,1.5,-88
+105,Southampton,Hull,15:00,2013-11-09,"St. Mary's Stadium, Southampton",30022.0,True,396857,16343,32384,0.0,-77
+106,Man Utd,Arsenal,16:10,2013-11-10,"Old Trafford, Manchester",75138.0,True,314910,13514,74197,1.2,404
+107,Sunderland,Man City,14:05,2013-11-10,"Stadium of Light, Sunderland",40137.0,True,219816,9314,48707,0.5999999999999999,106
+108,Swansea,Stoke,16:10,2013-11-10,"Liberty Stadium, Swansea",19242.0,True,297049,11717,20937,0.0,-72
+109,Spurs,Newcastle,12:00,2013-11-10,"White Hart Lane, London",36042.0,True,453853,17476,36284,0.75,42
+110,Arsenal,Southampton,15:00,2013-11-23,"Emirates Stadium, London",60007.0,True,146250,7673,60704,1.5,151
+111,Everton,Liverpool,12:45,2013-11-23,"Goodison Park, Liverpool",39576.0,True,1977,331,39414,1.2,186
+112,Fulham,Swansea,15:00,2013-11-23,"Craven Cottage, London",25258.0,True,297463,12227,24500,1.5,-20
+113,Hull,Crystal Palace,15:00,2013-11-23,"MKM Stadium, Hull",23043.0,True,331190,15706,25400,0.0,-66
+114,Newcastle,Norwich,15:00,2013-11-23,"St. James' Park, Newcastle",51328.0,True,415156,17718,52258,0.75,-69
+115,Stoke,Sunderland,15:00,2013-11-23,"Britannia Stadium, Stoke",26007.0,True,299823,12090,27500,0.3,-114
+116,West Ham,Chelsea,17:30,2013-11-23,"Boleyn Ground, London",34977.0,True,19346,3636,35345,1.5,149
+117,Cardiff,Man Utd,16:00,2013-11-24,"Cardiff City Stadium, Cardiff",28016.0,True,304539,12583,33280,0.0,242
+118,Man City,Spurs,13:30,2013-11-24,"Etihad Stadium, Manchester",47228.0,True,319263,13936,52900,0.3,239
+119,West Brom,Aston Villa,20:00,2013-11-25,"The Hawthorns, West Bromwich",24902.0,False,5989,852,26445,0.375,-87
+120,Aston Villa,Sunderland,15:00,2013-11-30,"Villa Park, Birmingham",33036.0,True,321140,13236,42918,0.9,-83
+121,Cardiff,Arsenal,15:00,2013-11-30,"Cardiff City Stadium, Cardiff",27948.0,True,250589,12082,33280,0.0,162
+122,Everton,Stoke,15:00,2013-11-30,"Goodison Park, Liverpool",35513.0,True,94143,4358,39414,0.6000000000000001,-1
+123,Newcastle,West Brom,17:30,2013-11-30,"St. James' Park, Newcastle",49298.0,True,341405,13636,52258,0.75,-95
+124,Norwich,Crystal Palace,15:00,2013-11-30,"Carrow Road, Norwich",26851.0,True,202048,10011,27359,0.0,-31
+125,West Ham,Fulham,15:00,2013-11-30,"Boleyn Ground, London",34946.0,True,21778,4032,35345,0.75,-66
+126,Chelsea,Southampton,16:10,2013-12-01,"Stamford Bridge, London",41568.0,True,124592,6121,40173,1.5,195
+127,Hull,Liverpool,14:05,2013-12-01,"MKM Stadium, Hull",24940.0,True,206269,9277,25400,1.5,60
+128,Man City,Swansea,16:10,2013-12-01,"Etihad Stadium, Manchester",46559.0,True,364222,14784,52900,0.75,148
+129,Spurs,Man Utd,12:00,2013-12-01,"White Hart Lane, London",35884.0,True,317755,13547,36284,1.5,322
+130,Crystal Palace,West Ham,20:00,2013-12-03,"Selhurst Park, London",23891.0,False,22425,3456,25486,0.0,-57
+131,Arsenal,Hull,19:45,2013-12-04,"Emirates Stadium, London",60017.0,False,297544,13546,60704,1.5,96
+132,Fulham,Spurs,20:00,2013-12-04,"Craven Cottage, London",24128.0,False,31812,3887,24500,1.2,71
+133,Liverpool,Norwich,19:45,2013-12-04,"Anfield, Liverpool",44541.0,False,411243,15864,61276,2.25,95
+134,Man Utd,Everton,19:45,2013-12-04,"Old Trafford, Manchester",75210.0,False,54596,3024,74197,0.9,302
+135,Southampton,Aston Villa,19:45,2013-12-04,"St. Mary's Stadium, Southampton",29814.0,False,229184,9267,32384,3.0,-41
+136,Stoke,Cardiff,19:45,2013-12-04,"Britannia Stadium, Stoke",25014.0,False,237732,9964,27500,0.0,-61
+137,Sunderland,Chelsea,19:45,2013-12-04,"Stadium of Light, Sunderland",40652.0,False,444093,19047,48707,2.4000000000000004,153
+138,Swansea,Newcastle,19:45,2013-12-04,"Liberty Stadium, Swansea",20457.0,False,569014,22579,20937,0.75,-49
+139,West Brom,Man City,20:00,2013-12-04,"The Hawthorns, West Bromwich",22943.0,False,132825,5747,26445,1.875,102
+140,Crystal Palace,Cardiff,15:00,2013-12-07,"Selhurst Park, London",23705.0,True,253163,12711,25486,0.0,0
+141,Liverpool,West Ham,15:00,2013-12-07,"Anfield, Liverpool",44781.0,True,366001,15023,61276,1.5,69
+142,Man Utd,Newcastle,12:45,2013-12-07,"Old Trafford, Manchester",75233.0,True,234629,10091,74197,1.125,204
+143,Southampton,Man City,15:00,2013-12-07,"St. Mary's Stadium, Southampton",31229.0,True,363860,14510,32384,0.0,148
+144,Stoke,Chelsea,15:00,2013-12-07,"Britannia Stadium, Stoke",25154.0,True,269407,10658,27500,2.4,145
+145,Sunderland,Spurs,17:30,2013-12-07,"Stadium of Light, Sunderland",37963.0,True,444636,17212,48707,0.9,27
+146,West Brom,Norwich,15:00,2013-12-07,"The Hawthorns, West Bromwich",23675.0,True,269874,10432,26445,0.0,-88
+147,Arsenal,Everton,16:00,2013-12-08,"Emirates Stadium, London",60001.0,True,337666,14390,60704,1.8000000000000005,222
+148,Fulham,Aston Villa,13:30,2013-12-08,"Craven Cottage, London",22288.0,True,201563,8487,24500,0.2999999999999998,-39
+149,Swansea,Hull,20:00,2013-12-09,"Liberty Stadium, Swansea",19303.0,False,458915,18370,20937,0.0,-77
+150,Cardiff,West Brom,15:00,2013-12-14,"Cardiff City Stadium, Cardiff",26632.0,True,174666,7422,33280,0.0,-57
+151,Chelsea,Crystal Palace,15:00,2013-12-14,"Stamford Bridge, London",41608.0,True,13906,2453,40173,0.0,206
+152,Everton,Fulham,15:00,2013-12-14,"Goodison Park, Liverpool",33796.0,True,354338,13985,39414,1.7999999999999998,51
+153,Hull,Stoke,17:30,2013-12-14,"MKM Stadium, Hull",23324.0,True,204381,9161,25400,0.75,-127
+154,Man City,Arsenal,12:45,2013-12-14,"Etihad Stadium, Manchester",47229.0,True,319143,13850,52900,0.3,321
+155,Newcastle,Southampton,15:00,2013-12-14,"St. James' Park, Newcastle",49164.0,True,542606,21499,52258,0.0,-49
+156,West Ham,Sunderland,15:00,2013-12-14,"Boleyn Ground, London",31843.0,True,444951,17396,35345,0.0,-110
+157,Aston Villa,Man Utd,13:30,2013-12-15,"Villa Park, Birmingham",42682.0,True,138732,5797,42918,1.5,212
+158,Norwich,Swansea,13:30,2013-12-15,"Carrow Road, Norwich",26876.0,True,490148,19110,27359,2.25,-42
+159,Spurs,Liverpool,16:00,2013-12-15,"White Hart Lane, London",36069.0,True,337290,14472,36284,0.8999999999999999,206
+160,Crystal Palace,Newcastle,15:00,2013-12-21,"Selhurst Park, London",24936.0,True,499231,20272,25486,0.0,-38
+161,Fulham,Man City,15:00,2013-12-21,"Craven Cottage, London",25509.0,True,336238,13730,24500,1.2,150
+162,Liverpool,Cardiff,12:45,2013-12-21,"Anfield, Liverpool",44621.0,True,323430,13412,61276,0.0,126
+163,Man Utd,West Ham,15:00,2013-12-21,"Old Trafford, Manchester",75350.0,True,344669,14265,74197,2.625,185
+164,Stoke,Aston Villa,15:00,2013-12-21,"Britannia Stadium, Stoke",26003.0,True,71136,3082,27500,0.0,-91
+165,Sunderland,Norwich,15:00,2013-12-21,"Stadium of Light, Sunderland",37778.0,True,405622,17478,48707,0.75,-84
+166,West Brom,Hull,15:00,2013-12-21,"The Hawthorns, West Bromwich",24753.0,True,231176,9543,26445,1.5,-123
+167,Southampton,Spurs,13:30,2013-12-22,"St. Mary's Stadium, Southampton",31455.0,True,163297,7834,32384,3.0,69
+168,Swansea,Everton,16:00,2013-12-22,"Liberty Stadium, Swansea",20695.0,True,278147,14487,20937,2.25,49
+169,Arsenal,Chelsea,20:00,2013-12-23,"Emirates Stadium, London",60039.0,False,11797,2903,60704,0.8999999999999999,368
+170,Aston Villa,Crystal Palace,15:00,2013-12-26,"Villa Park, Birmingham",37752.0,False,246337,10414,42918,0.0,-30
+171,Cardiff,Southampton,15:00,2013-12-26,"Cardiff City Stadium, Cardiff",27929.0,False,215860,9135,33280,0.0,-11
+172,Chelsea,Swansea,15:00,2013-12-26,"Stamford Bridge, London",41111.0,False,298222,12265,40173,1.5,195
+173,Everton,Sunderland,15:00,2013-12-26,"Goodison Park, Liverpool",39193.0,False,271759,11544,39414,1.5,7
+174,Hull,Man Utd,12:45,2013-12-26,"MKM Stadium, Hull",24826.0,False,158416,7711,25400,3.0,176
+175,Man City,Liverpool,17:30,2013-12-26,"Etihad Stadium, Manchester",47351.0,False,57665,3251,52900,0.0,285
+176,Newcastle,Stoke,15:00,2013-12-26,"St. James' Park, Newcastle",51665.0,False,309522,12398,52258,0.0,-99
+177,Norwich,Fulham,15:00,2013-12-26,"Carrow Road, Norwich",26811.0,False,207488,10214,27359,1.5,-40
+178,Spurs,West Brom,15:00,2013-12-26,"White Hart Lane, London",35545.0,False,195570,9051,36284,1.125,23
+179,West Ham,Arsenal,15:00,2013-12-26,"Boleyn Ground, London",34977.0,False,8805,1885,35345,2.25,105
+180,Aston Villa,Swansea,15:00,2013-12-28,"Villa Park, Birmingham",37028.0,True,248382,10004,42918,0.0,-41
+181,Cardiff,Sunderland,17:30,2013-12-28,"Cardiff City Stadium, Cardiff",27247.0,True,499135,20631,33280,0.0,-53
+182,Hull,Fulham,15:00,2013-12-28,"MKM Stadium, Hull",23925.0,True,303720,14657,25400,1.5,-75
+183,Man City,Crystal Palace,15:00,2013-12-28,"Etihad Stadium, Manchester",47107.0,True,381923,15832,52900,0.0,159
+184,Norwich,Man Utd,15:00,2013-12-28,"Carrow Road, Norwich",26851.0,True,391851,14961,27359,1.5,211
+185,West Ham,West Brom,12:45,2013-12-28,"Boleyn Ground, London",34946.0,True,225728,9702,35345,0.0,-114
+186,Chelsea,Liverpool,16:00,2013-12-29,"Stamford Bridge, London",41614.0,True,355119,14351,40173,1.2,332
+187,Everton,Southampton,13:30,2013-12-29,"Goodison Park, Liverpool",39092.0,True,379793,15545,39414,1.5,49
+188,Newcastle,Arsenal,13:30,2013-12-29,"St. James' Park, Newcastle",52161.0,True,440143,18247,52258,1.5,124
+189,Spurs,Stoke,16:00,2013-12-29,"White Hart Lane, London",36072.0,True,249920,10891,36284,0.5999999999999999,19
+190,Arsenal,Cardiff,15:00,2014-01-01,"Emirates Stadium, London",60004.0,False,253965,12060,60704,0.0,162
+191,Crystal Palace,Norwich,15:00,2014-01-01,"Selhurst Park, London",25189.0,False,223367,9962,25486,0.0,-31
+192,Fulham,West Ham,15:00,2014-01-01,"Craven Cottage, London",25335.0,False,22141,3793,24500,0.75,-66
+193,Liverpool,Hull,15:00,2014-01-01,"Anfield, Liverpool",44627.0,False,206823,9009,61276,1.5,60
+194,Man Utd,Spurs,17:30,2014-01-01,"Old Trafford, Manchester",75265.0,False,315029,13600,74197,1.5,322
+195,Southampton,Chelsea,15:00,2014-01-01,"St. Mary's Stadium, Southampton",31271.0,False,125076,6000,32384,1.5,195
+196,Stoke,Everton,15:00,2014-01-01,"Britannia Stadium, Stoke",25832.0,False,95098,4414,27500,0.6000000000000001,-1
+197,Sunderland,Aston Villa,15:00,2014-01-01,"Stadium of Light, Sunderland",39757.0,False,320720,12976,48707,0.9,-83
+198,Swansea,Man City,12:45,2014-01-01,"Liberty Stadium, Swansea",20498.0,False,366296,14716,20937,0.75,148
+199,West Brom,Newcastle,15:00,2014-01-01,"The Hawthorns, West Bromwich",26430.0,False,341274,13752,26445,0.75,-95
+200,Cardiff,West Ham,15:00,2014-01-11,"Cardiff City Stadium, Cardiff",27750.0,True,307851,12732,33280,0.0,-57
+201,Everton,Norwich,15:00,2014-01-11,"Goodison Park, Liverpool",36827.0,True,411943,15886,39414,0.75,29
+202,Fulham,Sunderland,15:00,2014-01-11,"Craven Cottage, London",25564.0,True,440391,19203,24500,0.2999999999999998,-62
+203,Hull,Chelsea,12:45,2014-01-11,"MKM Stadium, Hull",24924.0,True,306722,14748,25400,1.5,140
+204,Man Utd,Swansea,17:30,2014-01-11,"Old Trafford, Manchester",75035.0,True,359989,14449,74197,2.25,231
+205,Southampton,West Brom,15:00,2014-01-11,"St. Mary's Stadium, Southampton",28610.0,True,236211,9145,32384,3.0,-68
+206,Spurs,Crystal Palace,15:00,2014-01-11,"White Hart Lane, London",36102.0,True,42402,4306,36284,0.0,80
+207,Newcastle,Man City,14:05,2014-01-12,"St. James' Park, Newcastle",49423.0,True,229351,9553,52258,2.625,121
+208,Stoke,Liverpool,16:10,2014-01-12,"Britannia Stadium, Stoke",27160.0,True,94425,4369,27500,0.2999999999999998,65
+209,Aston Villa,Arsenal,20:00,2014-01-13,"Villa Park, Birmingham",36097.0,False,184272,8481,42918,0.9,132
+210,Arsenal,Fulham,15:00,2014-01-18,"Emirates Stadium, London",60000.0,True,19110,3205,60704,0.6000000000000001,153
+211,Crystal Palace,Stoke,15:00,2014-01-18,"Selhurst Park, London",24440.0,True,312045,12841,25486,0.0,-61
+212,Liverpool,Aston Villa,17:30,2014-01-18,"Anfield, Liverpool",44737.0,True,156834,6530,61276,0.5999999999999999,96
+213,Man City,Cardiff,15:00,2014-01-18,"Etihad Stadium, Manchester",47213.0,True,306332,12989,52900,0.0,159
+214,Norwich,Hull,15:00,2014-01-18,"Carrow Road, Norwich",26655.0,True,239554,12060,27359,0.0,-97
+215,Sunderland,Southampton,12:45,2014-01-18,"Stadium of Light, Sunderland",38115.0,True,533072,21260,48707,1.5,-64
+216,West Ham,Newcastle,15:00,2014-01-18,"Boleyn Ground, London",33343.0,True,454485,17553,35345,0.0,-95
+217,Chelsea,Man Utd,16:00,2014-01-19,"Stamford Bridge, London",41615.0,True,335584,13425,40173,0.0,448
+218,Swansea,Spurs,13:30,2014-01-19,"Liberty Stadium, Swansea",20769.0,True,338555,13858,20937,2.25,69
+219,West Brom,Everton,20:00,2014-01-20,"The Hawthorns, West Bromwich",24184.0,False,151621,6374,26445,0.75,3
+220,Crystal Palace,Hull,20:00,2014-01-28,"Selhurst Park, London",22519.0,False,357155,15627,25486,0.0,-66
+221,Liverpool,Everton,20:00,2014-01-28,"Anfield, Liverpool",44450.0,False,2002,336,61276,1.2,186
+222,Man Utd,Cardiff,19:45,2014-01-28,"Old Trafford, Manchester",75301.0,False,302098,12653,74197,0.0,242
+223,Norwich,Newcastle,19:45,2014-01-28,"Carrow Road, Norwich",26762.0,False,414362,17720,27359,0.75,-69
+224,Southampton,Arsenal,19:45,2014-01-28,"St. Mary's Stadium, Southampton",31284.0,False,135457,7869,32384,1.5,151
+225,Swansea,Fulham,19:45,2014-01-28,"Liberty Stadium, Swansea",20004.0,False,299086,11859,20937,1.5,-20
+226,Aston Villa,West Brom,19:45,2014-01-29,"Villa Park, Birmingham",36083.0,False,5980,810,42918,0.375,-87
+227,Chelsea,West Ham,19:45,2014-01-29,"Stamford Bridge, London",41376.0,False,19308,3318,40173,1.5,149
+228,Sunderland,Stoke,19:45,2014-01-29,"Stadium of Light, Sunderland",34745.0,False,299988,12159,48707,0.3,-114
+229,Spurs,Man City,19:45,2014-01-29,"White Hart Lane, London",36071.0,False,319168,13890,36284,0.3,239
+230,Cardiff,Norwich,15:00,2014-02-01,"Cardiff City Stadium, Cardiff",26748.0,True,430377,17192,33280,0.0,-31
+231,Everton,Aston Villa,15:00,2014-02-01,"Goodison Park, Liverpool",39469.0,True,157533,6552,39414,0.3,30
+232,Fulham,Southampton,15:00,2014-02-01,"Craven Cottage, London",25700.0,True,123834,6083,24500,0.0,-20
+233,Hull,Spurs,15:00,2014-02-01,"MKM Stadium, Hull",24932.0,True,307266,12913,25400,0.75,14
+234,Newcastle,Sunderland,12:45,2014-02-01,"St. James' Park, Newcastle",52280.0,True,24858,1701,52258,0.0,-91
+235,Stoke,Man Utd,15:00,2014-02-01,"Britannia Stadium, Stoke",26547.0,True,74889,3443,27500,2.7,181
+236,West Ham,Swansea,12:45,2014-02-01,"Boleyn Ground, London",31848.0,True,366737,14635,35345,0.0,-68
+237,Arsenal,Crystal Palace,16:00,2014-02-02,"Emirates Stadium, London",60005.0,True,20722,4101,60704,0.0,162
+238,West Brom,Liverpool,13:30,2014-02-02,"The Hawthorns, West Bromwich",26132.0,True,150948,6329,26445,0.0,69
+239,Man City,Chelsea,20:00,2014-02-03,"Etihad Stadium, Manchester",47364.0,False,338007,13684,52900,0.3,365
+240,Aston Villa,West Ham,15:00,2014-02-08,"Villa Park, Birmingham",36261.0,True,214031,9231,42918,0.75,-87
+241,Chelsea,Newcastle,15:00,2014-02-08,"Stamford Bridge, London",41387.0,True,445343,19420,40173,0.375,168
+242,Crystal Palace,West Brom,15:00,2014-02-08,"Selhurst Park, London",24501.0,True,253645,10475,25486,0.0,-57
+243,Liverpool,Arsenal,12:45,2014-02-08,"Anfield, Liverpool",44701.0,True,336242,14273,61276,0.8999999999999999,288
+244,Norwich,Man City,15:00,2014-02-08,"Carrow Road, Norwich",26832.0,True,302372,15383,27359,1.5,128
+245,Southampton,Stoke,15:00,2014-02-08,"St. Mary's Stadium, Southampton",27987.0,True,294612,11511,32384,0.0,-72
+246,Sunderland,Hull,15:00,2014-02-08,"Stadium of Light, Sunderland",42810.0,True,219632,8727,48707,3.0,-119
+247,Swansea,Cardiff,17:30,2014-02-08,"Liberty Stadium, Swansea",20402.0,True,69052,2873,20937,0.0,-11
+248,Man Utd,Fulham,16:00,2014-02-09,"Old Trafford, Manchester",74966.0,True,332306,13204,74197,1.5000000000000002,233
+249,Spurs,Everton,13:30,2014-02-09,"White Hart Lane, London",35944.0,True,337964,14517,36284,0.6000000000000001,140
+250,Cardiff,Aston Villa,19:45,2014-02-11,"Cardiff City Stadium, Cardiff",27597.0,False,189595,8105,33280,0.0,-30
+251,Hull,Southampton,19:45,2014-02-11,"MKM Stadium, Hull",23670.0,False,406634,17099,25400,0.0,-77
+252,West Brom,Chelsea,20:00,2014-02-11,"The Hawthorns, West Bromwich",24327.0,False,210392,8283,26445,1.5,149
+253,West Ham,Norwich,19:45,2014-02-11,"Boleyn Ground, London",35153.0,False,178620,7243,35345,1.5,-88
+254,Arsenal,Man Utd,19:45,2014-02-12,"Emirates Stadium, London",60021.0,False,317457,13420,60704,1.2,404
+255,Fulham,Liverpool,20:00,2014-02-12,"Craven Cottage, London",25375.0,False,354361,14312,24500,0.5999999999999999,117
+256,Newcastle,Spurs,19:45,2014-02-12,"St. James' Park, Newcastle",48264.0,False,454171,17451,52258,0.75,42
+257,Stoke,Swansea,19:45,2014-02-12,"Britannia Stadium, Stoke",24822.0,False,295623,11759,27500,0.0,-72
+258,Arsenal,Sunderland,15:00,2014-02-22,"Emirates Stadium, London",60012.0,True,430086,18033,60704,0.8999999999999999,109
+259,Cardiff,Hull,15:00,2014-02-22,"Cardiff City Stadium, Cardiff",26167.0,True,398571,16580,33280,0.0,-66
+260,Chelsea,Everton,12:45,2014-02-22,"Stamford Bridge, London",41580.0,True,355793,14396,40173,0.0,266
+261,Crystal Palace,Man Utd,17:30,2014-02-22,"Selhurst Park, London",24571.0,True,379880,15497,25486,0.0,242
+262,Man City,Stoke,15:00,2014-02-22,"Etihad Stadium, Manchester",47038.0,True,76345,3913,52900,1.2,98
+263,West Brom,Fulham,15:00,2014-02-22,"The Hawthorns, West Bromwich",25782.0,True,208925,8139,26445,0.75,-66
+264,West Ham,Southampton,15:00,2014-02-22,"Boleyn Ground, London",33148.0,True,193251,8467,35345,1.5,-68
+265,Liverpool,Swansea,13:30,2014-02-23,"Anfield, Liverpool",44731.0,True,280088,14556,61276,0.0,115
+266,Newcastle,Aston Villa,13:30,2014-02-23,"St. James' Park, Newcastle",50417.0,True,330254,13215,52258,0.75,-68
+267,Norwich,Spurs,16:00,2014-02-23,"Carrow Road, Norwich",26834.0,True,178124,7218,27359,0.0,49
+268,Everton,West Ham,15:00,2014-03-01,"Goodison Park, Liverpool",38286.0,True,366701,15045,39414,1.875,3
+269,Fulham,Chelsea,15:00,2014-03-01,"Craven Cottage, London",24577.0,True,3209,746,24500,1.5,197
+270,Hull,Newcastle,15:00,2014-03-01,"MKM Stadium, Hull",24903.0,True,227995,9053,25400,1.5,-104
+271,Southampton,Liverpool,17:30,2014-03-01,"St. Mary's Stadium, Southampton",31659.0,True,381982,15093,32384,0.0,115
+272,Stoke,Arsenal,15:00,2014-03-01,"Britannia Stadium, Stoke",26711.0,True,248697,10837,27500,1.2,101
+273,Aston Villa,Norwich,16:30,2014-03-02,"Villa Park, Birmingham",30303.0,True,259273,10073,42918,0.75,-61
+274,Swansea,Crystal Palace,16:30,2014-03-02,"Liberty Stadium, Swansea",20240.0,True,313069,14230,20937,0.0,-11
+275,Spurs,Cardiff,16:30,2014-03-02,"White Hart Lane, London",35512.0,True,256906,12189,36284,0.0,80
+276,Cardiff,Fulham,15:00,2014-03-08,"Cardiff City Stadium, Cardiff",26796.0,True,238741,10069,33280,0.0,-9
+277,Chelsea,Spurs,17:30,2014-03-08,"Stamford Bridge, London",41598.0,True,18446,3840,40173,0.2999999999999998,286
+278,Crystal Palace,Southampton,15:00,2014-03-08,"Selhurst Park, London",25073.0,True,146388,7349,25486,0.0,-11
+279,Norwich,Stoke,15:00,2014-03-08,"Carrow Road, Norwich",26646.0,True,324016,12305,27359,0.75,-92
+280,West Brom,Man Utd,12:45,2014-03-08,"The Hawthorns, West Bromwich",26184.0,True,131412,5404,26445,2.25,185
+281,Aston Villa,Chelsea,17:30,2014-03-15,"Villa Park, Birmingham",40084.0,True,202420,8266,42918,1.2,176
+282,Everton,Cardiff,15:00,2014-03-15,"Goodison Park, Liverpool",38018.0,True,324130,13434,39414,0.0,60
+283,Fulham,Newcastle,15:00,2014-03-15,"Craven Cottage, London",25664.0,True,449924,19361,24500,1.125,-47
+284,Hull,Man City,12:45,2014-03-15,"MKM Stadium, Hull",24895.0,True,152617,7020,25400,0.0,93
+285,Southampton,Norwich,15:00,2014-03-15,"St. Mary's Stadium, Southampton",29828.0,True,312154,13067,32384,0.0,-42
+286,Stoke,West Ham,15:00,2014-03-15,"Britannia Stadium, Stoke",27015.0,True,278456,11588,27500,0.75,-118
+287,Sunderland,Crystal Palace,15:00,2014-03-15,"Stadium of Light, Sunderland",43636.0,True,468561,20005,48707,0.0,-53
+288,Swansea,West Brom,15:00,2014-03-15,"Liberty Stadium, Swansea",20703.0,True,235010,9212,20937,1.5,-68
+289,Man Utd,Liverpool,13:30,2014-03-16,"Old Trafford, Manchester",75225.0,True,53923,2979,74197,0.3,368
+290,Spurs,Arsenal,16:00,2014-03-16,"White Hart Lane, London",35711.0,True,7261,1458,36284,0.3,242
+291,Cardiff,Liverpool,15:00,2014-03-22,"Cardiff City Stadium, Cardiff",28018.0,True,324075,13509,33280,0.0,126
+292,Chelsea,Arsenal,12:45,2014-03-22,"Stamford Bridge, London",41614.0,True,12697,2720,40173,0.8999999999999999,368
+293,Everton,Swansea,15:00,2014-03-22,"Goodison Park, Liverpool",36260.0,True,279969,14461,39414,2.25,49
+294,Hull,West Brom,15:00,2014-03-22,"MKM Stadium, Hull",23486.0,True,230678,9685,25400,1.5,-123
+295,Man City,Fulham,15:00,2014-03-22,"Etihad Stadium, Manchester",47262.0,True,336540,13540,52900,1.2,150
+296,Newcastle,Crystal Palace,15:00,2014-03-22,"St. James' Park, Newcastle",51588.0,True,478095,20244,52258,0.0,-38
+297,Norwich,Sunderland,15:00,2014-03-22,"Carrow Road, Norwich",26654.0,True,404828,17563,27359,0.75,-84
+298,West Ham,Man Utd,17:30,2014-03-22,"Boleyn Ground, London",34237.0,True,347912,14197,35345,2.625,185
+299,Aston Villa,Stoke,16:00,2014-03-23,"Villa Park, Birmingham",30292.0,True,70897,3141,42918,0.0,-91
+300,Spurs,Southampton,13:30,2014-03-23,"White Hart Lane, London",35460.0,True,163094,7816,36284,3.0,69
+301,Arsenal,Swansea,19:45,2014-03-25,"Emirates Stadium, London",59937.0,False,311856,13855,60704,0.0,151
+302,Man Utd,Man City,19:45,2014-03-25,"Old Trafford, Manchester",75203.0,False,6011,638,74197,0.8999999999999999,401
+303,Newcastle,Everton,19:45,2014-03-25,"St. James' Park, Newcastle",47622.0,False,275874,11425,52258,0.375,22
+304,Liverpool,Sunderland,20:00,2014-03-26,"Anfield, Liverpool",44524.0,False,273089,11458,61276,0.9,73
+305,West Ham,Hull,19:45,2014-03-26,"Boleyn Ground, London",31033.0,False,312409,12909,35345,0.75,-123
+306,Arsenal,Man City,17:30,2014-03-29,"Emirates Stadium, London",60060.0,True,318869,13763,60704,0.3,321
+307,Crystal Palace,Chelsea,15:00,2014-03-29,"Selhurst Park, London",25166.0,True,14262,2582,25486,0.0,206
+308,Man Utd,Aston Villa,12:45,2014-03-29,"Old Trafford, Manchester",75368.0,True,135501,5772,74197,1.5,212
+309,Southampton,Newcastle,15:00,2014-03-29,"St. Mary's Stadium, Southampton",31360.0,True,527676,20922,32384,0.0,-49
+310,Stoke,Hull,15:00,2014-03-29,"Britannia Stadium, Stoke",27029.0,True,204698,8762,27500,0.75,-127
+311,Swansea,Norwich,15:00,2014-03-29,"Liberty Stadium, Swansea",20371.0,True,490722,18982,20937,2.25,-42
+312,West Brom,Cardiff,15:00,2014-03-29,"The Hawthorns, West Bromwich",25661.0,True,175138,7540,26445,0.0,-57
+313,Fulham,Everton,13:30,2014-03-30,"Craven Cottage, London",25454.0,True,355034,14357,24500,1.7999999999999998,51
+314,Liverpool,Spurs,16:00,2014-03-30,"Anfield, Liverpool",44762.0,True,336361,14358,61276,0.8999999999999999,206
+315,Sunderland,West Ham,20:00,2014-03-31,"Stadium of Light, Sunderland",37396.0,False,445274,17287,48707,0.0,-110
+316,Aston Villa,Fulham,15:00,2014-04-05,"Villa Park, Birmingham",33532.0,True,200954,8123,42918,0.2999999999999998,-39
+317,Cardiff,Crystal Palace,15:00,2014-04-05,"Cardiff City Stadium, Cardiff",27687.0,True,252724,12441,33280,0.0,0
+318,Chelsea,Stoke,17:30,2014-04-05,"Stamford Bridge, London",41168.0,True,267749,10769,40173,2.4,145
+319,Hull,Swansea,15:00,2014-04-05,"MKM Stadium, Hull",22744.0,True,455885,18485,25400,0.0,-77
+320,Man City,Southampton,12:45,2014-04-05,"Etihad Stadium, Manchester",47009.0,True,361995,15100,52900,0.0,148
+321,Newcastle,Man Utd,15:00,2014-04-05,"St. James' Park, Newcastle",52081.0,True,235149,10243,52258,1.125,204
+322,Norwich,West Brom,15:00,2014-04-05,"Carrow Road, Norwich",26859.0,True,269666,10466,27359,0.0,-88
+323,Everton,Arsenal,13:30,2014-04-06,"Goodison Park, Liverpool",39504.0,True,336941,14295,39414,1.8000000000000005,222
+324,West Ham,Liverpool,16:00,2014-04-06,"Boleyn Ground, London",34977.0,True,367448,15123,35345,1.5,69
+325,Spurs,Sunderland,20:00,2014-04-07,"White Hart Lane, London",34410.0,False,444319,17318,36284,0.9,27
+326,Crystal Palace,Aston Villa,15:07,2014-04-12,"Selhurst Park, London",25564.0,True,246617,10597,25486,0.0,-30
+327,Fulham,Norwich,15:07,2014-04-12,"Craven Cottage, London",25028.0,True,207410,10463,24500,1.5,-40
+328,Southampton,Cardiff,15:07,2014-04-12,"St. Mary's Stadium, Southampton",30526.0,True,216699,9242,32384,0.0,-11
+329,Stoke,Newcastle,15:07,2014-04-12,"Britannia Stadium, Stoke",27400.0,True,309357,12248,27500,0.0,-99
+330,Sunderland,Everton,15:07,2014-04-12,"Stadium of Light, Sunderland",38445.0,True,271092,11367,48707,1.5,7
+331,West Brom,Spurs,15:07,2014-04-12,"The Hawthorns, West Bromwich",25398.0,True,194992,8925,26445,1.125,23
+332,Liverpool,Man City,13:37,2014-04-13,"Anfield, Liverpool",44601.0,True,57458,3131,61276,0.0,285
+333,Swansea,Chelsea,16:07,2014-04-13,"Liberty Stadium, Swansea",20761.0,True,300553,12003,20937,1.5,195
+334,Arsenal,West Ham,19:45,2014-04-15,"Emirates Stadium, London",59977.0,False,8705,1980,60704,2.25,105
+335,Everton,Crystal Palace,19:45,2014-04-16,"Goodison Park, Liverpool",39333.0,False,399721,16277,39414,0.0,60
+336,Man City,Sunderland,19:45,2014-04-16,"Etihad Stadium, Manchester",47046.0,False,218252,9238,52900,0.5999999999999999,106
+337,Aston Villa,Southampton,15:00,2014-04-19,"Villa Park, Birmingham",35134.0,True,243274,9932,42918,3.0,-41
+338,Cardiff,Stoke,15:00,2014-04-19,"Cardiff City Stadium, Cardiff",27686.0,True,236704,9927,33280,0.0,-61
+339,Chelsea,Sunderland,17:30,2014-04-19,"Stamford Bridge, London",41210.0,True,435810,19263,40173,2.4000000000000004,153
+340,Newcastle,Swansea,15:00,2014-04-19,"St. James' Park, Newcastle",51057.0,True,566613,22436,52258,0.75,-49
+341,Spurs,Fulham,12:45,2014-04-19,"White Hart Lane, London",35841.0,True,30941,3758,36284,1.2,71
+342,West Ham,Crystal Palace,15:00,2014-04-19,"Boleyn Ground, London",34977.0,True,23457,3247,35345,0.0,-57
+343,Everton,Man Utd,16:10,2014-04-20,"Goodison Park, Liverpool",39436.0,True,54506,2979,39414,0.9,302
+344,Hull,Arsenal,14:05,2014-04-20,"MKM Stadium, Hull",24762.0,True,293238,13708,25400,1.5,96
+345,Norwich,Liverpool,12:00,2014-04-20,"Carrow Road, Norwich",26857.0,True,411386,15887,27359,2.25,95
+346,Man City,West Brom,20:00,2014-04-21,"Etihad Stadium, Manchester",46564.0,False,133276,5797,52900,1.875,102
+347,Fulham,Hull,15:00,2014-04-26,"Craven Cottage, London",25700.0,True,307848,14716,24500,1.5,-75
+348,Man Utd,Norwich,17:30,2014-04-26,"Old Trafford, Manchester",75208.0,True,389911,15106,74197,1.5,211
+349,Southampton,Everton,12:45,2014-04-26,"St. Mary's Stadium, Southampton",31313.0,True,382656,15138,32384,1.5,49
+350,Stoke,Spurs,15:00,2014-04-26,"Britannia Stadium, Stoke",26021.0,True,248816,10923,27500,0.5999999999999999,19
+351,Swansea,Aston Villa,15:00,2014-04-26,"Liberty Stadium, Swansea",20701.0,True,249939,9895,20937,0.0,-41
+352,West Brom,West Ham,15:00,2014-04-26,"The Hawthorns, West Bromwich",26541.0,True,224632,9590,26445,0.0,-114
+353,Crystal Palace,Man City,16:10,2014-04-27,"Selhurst Park, London",24769.0,True,381293,15840,25486,0.0,159
+354,Liverpool,Chelsea,14:05,2014-04-27,"Anfield, Liverpool",44726.0,True,355105,14106,61276,1.2,332
+355,Sunderland,Cardiff,12:00,2014-04-27,"Stadium of Light, Sunderland",42397.0,True,499188,20401,48707,0.0,-53
+356,Arsenal,Newcastle,20:00,2014-04-28,"Emirates Stadium, London",60023.0,False,439620,18191,60704,1.5,124
+357,Aston Villa,Hull,15:00,2014-05-03,"Villa Park, Birmingham",37182.0,True,220575,9185,42918,3.0,-96
+358,Everton,Man City,17:30,2014-05-03,"Goodison Park, Liverpool",39454.0,True,58157,3153,39414,1.5000000000000002,219
+359,Man Utd,Sunderland,15:00,2014-05-03,"Old Trafford, Manchester",75347.0,True,225096,9934,74197,2.4,189
+360,Newcastle,Cardiff,15:00,2014-05-03,"St. James' Park, Newcastle",50239.0,True,508722,20641,52258,0.0,-38
+361,Stoke,Fulham,15:00,2014-05-03,"Britannia Stadium, Stoke",27429.0,True,267940,10515,27500,0.3,-70
+362,Swansea,Southampton,15:00,2014-05-03,"Liberty Stadium, Swansea",20682.0,True,276205,10925,20937,0.0,-22
+363,West Ham,Spurs,12:45,2014-05-03,"Boleyn Ground, London",34977.0,True,19300,1600,35345,1.875,23
+364,Arsenal,West Brom,13:30,2014-05-04,"Emirates Stadium, London",60021.0,True,195272,8924,60704,1.875,105
+365,Chelsea,Norwich,16:00,2014-05-04,"Stamford Bridge, London",41602.0,True,198390,9968,40173,2.25,175
+366,Crystal Palace,Liverpool,20:00,2014-05-05,"Selhurst Park, London",25261.0,False,399416,16422,25486,0.0,126
+367,Man Utd,Hull,19:45,2014-05-06,"Old Trafford, Manchester",75341.0,False,158829,7484,74197,3.0,176
+368,Man City,Aston Villa,19:45,2014-05-07,"Etihad Stadium, Manchester",47023.0,False,139735,6108,52900,1.5000000000000002,129
+369,Sunderland,West Brom,19:45,2014-05-07,"Stadium of Light, Sunderland",45181.0,False,331871,13397,48707,1.875,-110
+370,Cardiff,Chelsea,15:00,2014-05-11,"Cardiff City Stadium, Cardiff",27716.0,True,240208,10213,33280,0.0,206
+371,Fulham,Crystal Palace,15:00,2014-05-11,"Craven Cottage, London",24447.0,True,15205,2677,24500,0.0,-9
+372,Hull,Everton,15:00,2014-05-11,"MKM Stadium, Hull",24848.0,True,206942,9322,25400,0.75,-6
+373,Liverpool,Newcastle,15:00,2014-05-11,"Anfield, Liverpool",44724.0,True,282623,11616,61276,1.125,88
+374,Man City,West Ham,15:00,2014-05-11,"Etihad Stadium, Manchester",47300.0,True,348903,14600,52900,1.5,102
+375,Norwich,Arsenal,15:00,2014-05-11,"Carrow Road, Norwich",26848.0,True,184969,8481,27359,0.75,131
+376,Southampton,Man Utd,15:00,2014-05-11,"St. Mary's Stadium, Southampton",31372.0,True,362447,14167,32384,3.0,231
+377,Sunderland,Swansea,15:00,2014-05-11,"Stadium of Light, Sunderland",45580.0,True,557078,22197,48707,0.75,-64
+378,Spurs,Aston Villa,15:00,2014-05-11,"White Hart Lane, London",35826.0,True,184420,8630,36284,1.5,50
+379,West Brom,Stoke,15:00,2014-05-11,"The Hawthorns, West Bromwich",26613.0,True,63577,2747,26445,1.5,-118

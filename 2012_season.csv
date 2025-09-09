@@ -1,0 +1,381 @@
+,Home Team,Away Team,KO Time,Match Date,Stadium,Attendance,Weekend,Distance between stadiums,Travel duration between stadiums,Capacity,AP Diff,5Y GD
+0,Arsenal,Sunderland,15:00,2012-08-18,"Emirates Stadium, London",60078.0,True,430086,18033,60704,1.2,107
+1,Fulham,Norwich,15:00,2012-08-18,"Craven Cottage, London",25062.0,True,207410,10463,24500,1.5,-35
+2,Newcastle,Spurs,17:30,2012-08-18,"St James' Park, Newcastle",52385.0,True,454171,17451,52258,0.0,30
+3,QPR,Swansea,15:00,2012-08-18,"Kiyan Prince Foundation Stadium, London",18072.0,True,296834,12005,18439,1.5,-30
+4,Reading,Stoke,15:00,2012-08-18,"Madejski Stadium, Reading",23973.0,True,252844,9664,24161,0.0,-75
+5,West Brom,Liverpool,15:00,2012-08-18,"The Hawthorns, West Bromwich",26039.0,True,150948,6329,26445,1.0,84
+6,West Ham,Aston Villa,15:00,2012-08-18,"Boleyn Ground, London",34172.0,True,214577,9280,35345,1.125,-45
+7,Man City,Southampton,16:00,2012-08-19,"Etihad Stadium, Manchester",46190.0,True,361995,15100,52900,0.0,119
+8,Wigan,Chelsea,13:30,2012-08-19,"DW Stadium, Wigan",19738.0,True,342047,13555,25138,1.7999999999999998,98
+9,Everton,Man Utd,20:00,2012-08-20,"Goodison Park, Liverpool",38415.0,False,54506,2979,39414,1.5,324
+10,Chelsea,Reading,19:45,2012-08-22,"Stamford Bridge, London",41733.0,False,62308,3451,40173,3.0,184
+11,Aston Villa,Everton,15:00,2012-08-25,"Villa Park, Birmingham",36565.0,True,158941,6768,42918,0.9000000000000001,79
+12,Chelsea,Newcastle,17:30,2012-08-25,"Stamford Bridge, London",41718.0,True,445343,19420,40173,1.125,174
+13,Man Utd,Fulham,15:00,2012-08-25,"Old Trafford, Manchester",75352.0,True,332306,13204,74197,1.5000000000000002,236
+14,Norwich,QPR,15:00,2012-08-25,"Carrow Road, Norwich",26317.0,True,203313,9296,27359,3.0,-37
+15,Southampton,Wigan,15:00,2012-08-25,"The Friends Provident St Mary's Stadium, Southampton",29604.0,True,368538,14562,32384,0.0,-111
+16,Swansea,West Ham,12:45,2012-08-25,"Swansea.com Stadium, Swansea",20424.0,True,368195,14522,21088,0.0,-64
+17,Spurs,West Brom,15:00,2012-08-25,"White Hart Lane, London",36166.0,True,195570,9051,36284,1.0,12
+18,Liverpool,Man City,16:00,2012-08-26,"Anfield, Liverpool",44942.0,True,57458,3131,61276,0.2999999999999998,256
+19,Stoke,Arsenal,13:30,2012-08-26,"Britannia Stadium, Stoke",27072.0,True,248697,10837,27500,1.125,120
+20,Man City,QPR,17:30,2012-09-01,"Etihad Stadium, Manchester",45579.0,True,328799,13098,52900,3.0,96
+21,Swansea,Sunderland,15:00,2012-09-01,"Swansea.com Stadium, Swansea",20350.0,True,559480,22421,21088,1.5,-70
+22,Spurs,Norwich,15:00,2012-09-01,"White Hart Lane, London",36142.0,True,177988,7166,36284,0.0,51
+23,West Brom,Everton,15:00,2012-09-01,"The Hawthorns, West Bromwich",25383.0,True,151621,6374,26445,1.0,14
+24,West Ham,Fulham,12:45,2012-09-01,"Boleyn Ground, London",33458.0,True,21778,4032,35345,1.5,-78
+25,Wigan,Stoke,15:00,2012-09-01,"DW Stadium, Wigan",16247.0,True,80385,3784,25138,0.375,-161
+26,Liverpool,Arsenal,13:30,2012-09-02,"Anfield, Liverpool",44932.0,True,336242,14273,61276,0.6,307
+27,Newcastle,Aston Villa,16:00,2012-09-02,"St James' Park, Newcastle",48245.0,True,330254,13215,52258,0.0,-23
+28,Southampton,Man Utd,16:00,2012-09-02,"The Friends Provident St Mary's Stadium, Southampton",31609.0,True,362447,14167,32384,0.0,257
+29,Arsenal,Southampton,15:00,2012-09-15,"Emirates Stadium, London",60097.0,True,146250,7673,60704,0.0,170
+30,Aston Villa,Swansea,15:00,2012-09-15,"Villa Park, Birmingham",34005.0,True,248382,10004,42918,1.5,5
+31,Fulham,West Brom,15:00,2012-09-15,"Craven Cottage, London",25691.0,True,208590,8365,24500,0.0,-74
+32,Man Utd,Wigan,15:00,2012-09-15,"Old Trafford, Manchester",75142.0,True,41001,2480,74197,2.4000000000000004,146
+33,Norwich,West Ham,12:45,2012-09-15,"Carrow Road, Norwich",26806.0,True,178761,7293,27359,0.0,-71
+34,QPR,Chelsea,15:00,2012-09-15,"Kiyan Prince Foundation Stadium, London",18271.0,True,5664,1126,18439,0.0,186
+35,Stoke,Man City,15:00,2012-09-15,"Britannia Stadium, Stoke",27101.0,True,76302,3787,27500,1.125,69
+36,Sunderland,Liverpool,17:30,2012-09-15,"Stadium of Light, Sunderland",41997.0,True,276229,11550,48707,1.2,74
+37,Reading,Spurs,16:00,2012-09-16,"Madejski Stadium, Reading",24160.0,True,101430,5189,24161,3.0,40
+38,Everton,Newcastle,20:00,2012-09-17,"Goodison Park, Liverpool",32510.0,False,276480,11517,39414,0.0,32
+39,Chelsea,Stoke,15:00,2012-09-22,"Stamford Bridge, London",41112.0,True,267749,10769,40173,2.25,159
+40,Southampton,Aston Villa,15:00,2012-09-22,"The Friends Provident St Mary's Stadium, Southampton",30713.0,True,229184,9267,32384,0.0,12
+41,Swansea,Everton,12:45,2012-09-22,"Swansea.com Stadium, Swansea",20464.0,True,278147,14487,21088,3.0,60
+42,West Brom,Reading,15:00,2012-09-22,"The Hawthorns, West Bromwich",23854.0,True,197911,7280,26445,0.0,-78
+43,West Ham,Sunderland,15:00,2012-09-22,"Boleyn Ground, London",33052.0,True,444951,17396,35345,0.375,-120
+44,Wigan,Fulham,15:00,2012-09-22,"DW Stadium, Wigan",19284.0,True,340580,13411,25138,1.5,-132
+45,Liverpool,Man Utd,13:30,2012-09-23,"Anfield, Liverpool",44263.0,True,53806,2958,61276,0.3,394
+46,Man City,Arsenal,16:00,2012-09-23,"Etihad Stadium, Manchester",47318.0,True,319143,13850,52900,0.5999999999999999,289
+47,Newcastle,Norwich,15:00,2012-09-23,"St James' Park, Newcastle",49402.0,True,415156,17718,52258,0.0,-49
+48,Spurs,QPR,16:00,2012-09-23,"White Hart Lane, London",36052.0,True,26766,2841,36284,0.0,42
+49,Arsenal,Chelsea,12:45,2012-09-29,"Emirates Stadium, London",60101.0,True,11797,2903,60704,0.3,379
+50,Everton,Southampton,15:00,2012-09-29,"Goodison Park, Liverpool",37922.0,True,379793,15545,39414,0.0,67
+51,Fulham,Man City,15:00,2012-09-29,"Craven Cottage, London",25698.0,True,336238,13730,24500,0.2999999999999998,98
+52,Man Utd,Spurs,17:30,2012-09-29,"Old Trafford, Manchester",75566.0,True,315029,13600,74197,2.1,322
+53,Norwich,Liverpool,15:00,2012-09-29,"Carrow Road, Norwich",26831.0,True,411386,15887,27359,1.5,123
+54,Reading,Newcastle,15:00,2012-09-29,"Madejski Stadium, Reading",24097.0,True,485908,19074,24161,0.0,-60
+55,Stoke,Swansea,15:00,2012-09-29,"Britannia Stadium, Stoke",27330.0,True,295623,11759,27500,0.0,-57
+56,Sunderland,Wigan,15:00,2012-09-29,"Stadium of Light, Sunderland",37742.0,True,245800,10216,48707,0.3,-174
+57,Aston Villa,West Brom,16:00,2012-09-30,"Villa Park, Birmingham",34489.0,True,5980,810,42918,0.5,-41
+58,QPR,West Ham,20:00,2012-10-01,"Kiyan Prince Foundation Stadium, London",17363.0,False,18841,3276,18439,0.0,-80
+59,Chelsea,Norwich,15:00,2012-10-06,"Stamford Bridge, London",41784.0,True,198390,9968,40173,1.5,195
+60,Man City,Sunderland,12:45,2012-10-06,"Etihad Stadium, Manchester",47036.0,True,218252,9238,52900,1.2,56
+61,Swansea,Reading,15:00,2012-10-06,"Swansea.com Stadium, Swansea",20336.0,True,240919,9154,21088,0.0,-32
+62,West Brom,QPR,15:00,2012-10-06,"The Hawthorns, West Bromwich",23987.0,True,201184,7697,26445,1.5,-76
+63,West Ham,Arsenal,17:30,2012-10-06,"Boleyn Ground, London",34974.0,True,8805,1885,35345,2.25,113
+64,Wigan,Everton,15:00,2012-10-06,"DW Stadium, Wigan",18759.0,True,30110,2232,25138,1.5,-44
+65,Liverpool,Stoke,15:00,2012-10-07,"Anfield, Liverpool",44531.0,True,93443,4336,61276,0.0,87
+66,Newcastle,Man Utd,16:00,2012-10-07,"St James' Park, Newcastle",52203.0,True,235149,10243,52258,1.125,222
+67,Southampton,Fulham,13:30,2012-10-07,"The Friends Provident St Mary's Stadium, Southampton",28004.0,True,123609,5856,32384,0.0,-21
+68,Spurs,Aston Villa,15:00,2012-10-07,"White Hart Lane, London",35802.0,True,184420,8630,36284,0.6000000000000001,77
+69,Fulham,Aston Villa,15:00,2012-10-20,"Craven Cottage, London",25693.0,True,201563,8487,24500,0.6000000000000001,-9
+70,Liverpool,Reading,15:00,2012-10-20,"Anfield, Liverpool",44874.0,True,342624,13104,61276,0.0,112
+71,Man Utd,Stoke,15:00,2012-10-20,"Old Trafford, Manchester",75585.0,True,72111,3577,74197,2.625,207
+72,Norwich,Arsenal,17:30,2012-10-20,"Carrow Road, Norwich",26825.0,True,184969,8481,27359,1.5,156
+73,Swansea,Wigan,15:00,2012-10-20,"Swansea.com Stadium, Swansea",19696.0,True,370974,14768,21088,1.5,-118
+74,Spurs,Chelsea,12:45,2012-10-20,"White Hart Lane, London",36060.0,True,33943,3850,36284,0.2999999999999998,274
+75,West Brom,Man City,15:00,2012-10-20,"The Hawthorns, West Bromwich",24891.0,True,132825,5747,26445,1.5,66
+76,West Ham,Southampton,15:00,2012-10-20,"Boleyn Ground, London",34925.0,True,193251,8467,35345,0.0,-57
+77,QPR,Everton,16:00,2012-10-21,"Kiyan Prince Foundation Stadium, London",17959.0,True,347171,13791,18439,1.5,44
+78,Sunderland,Newcastle,13:30,2012-10-21,"Stadium of Light, Sunderland",47456.0,True,23787,1604,48707,0.75,-98
+79,Arsenal,QPR,15:00,2012-10-27,"Emirates Stadium, London",60103.0,True,15177,2372,60704,0.0,147
+80,Aston Villa,Norwich,12:45,2012-10-27,"Villa Park, Birmingham",33184.0,True,259273,10073,42918,0.0,-2
+81,Man City,Swansea,17:30,2012-10-27,"Etihad Stadium, Manchester",46801.0,True,364222,14784,52900,0.0,112
+82,Reading,Fulham,15:00,2012-10-27,"Madejski Stadium, Reading",24093.0,True,61961,3191,24161,3.0,-46
+83,Stoke,Sunderland,15:00,2012-10-27,"Britannia Stadium, Stoke",27005.0,True,299823,12090,27500,0.375,-113
+84,Wigan,West Ham,15:00,2012-10-27,"DW Stadium, Wigan",19090.0,True,352943,14471,25138,0.375,-168
+85,Chelsea,Man Utd,16:00,2012-10-28,"Stamford Bridge, London",41644.0,True,335584,13425,40173,0.0,466
+86,Everton,Liverpool,13:30,2012-10-28,"Goodison Park, Liverpool",39613.0,True,1977,331,39414,1.7999999999999998,204
+87,Newcastle,West Brom,15:00,2012-10-28,"St James' Park, Newcastle",49731.0,True,341405,13636,52258,0.5,-88
+88,Southampton,Spurs,15:00,2012-10-28,"The Friends Provident St Mary's Stadium, Southampton",31944.0,True,163297,7834,32384,0.0,65
+89,Fulham,Everton,15:00,2012-11-03,"Craven Cottage, London",25699.0,True,355034,14357,24500,1.5000000000000002,46
+90,Man Utd,Arsenal,12:45,2012-11-03,"Old Trafford, Manchester",75492.0,True,314910,13514,74197,1.2,427
+91,Norwich,Stoke,15:00,2012-11-03,"Carrow Road, Norwich",26072.0,True,324016,12305,27359,1.5,-64
+92,Sunderland,Aston Villa,15:00,2012-11-03,"Stadium of Light, Sunderland",41515.0,True,320720,12976,48707,0.0,-51
+93,Swansea,Chelsea,15:00,2012-11-03,"Swansea.com Stadium, Swansea",20527.0,True,300553,12003,21088,1.5,202
+94,Spurs,Wigan,15:00,2012-11-03,"White Hart Lane, London",35534.0,True,323846,13941,36284,0.9,-46
+95,West Ham,Man City,17:30,2012-11-03,"Boleyn Ground, London",35005.0,True,349325,14540,35345,1.5,62
+96,Liverpool,Newcastle,16:00,2012-11-04,"Anfield, Liverpool",44803.0,True,282623,11616,61276,1.5,102
+97,QPR,Reading,13:30,2012-11-04,"Kiyan Prince Foundation Stadium, London",16797.0,True,60920,3191,18439,0.0,-48
+98,West Brom,Southampton,20:00,2012-11-05,"The Hawthorns, West Bromwich",25635.0,False,230802,9652,26445,0.0,-53
+99,Arsenal,Fulham,15:00,2012-11-10,"Emirates Stadium, London",60093.0,True,19110,3205,60704,0.9,149
+100,Aston Villa,Man Utd,17:30,2012-11-10,"Villa Park, Birmingham",40538.0,True,138732,5797,42918,1.5,269
+101,Everton,Sunderland,15:00,2012-11-10,"Goodison Park, Liverpool",35999.0,True,271759,11544,39414,2.1,4
+102,Reading,Norwich,15:00,2012-11-10,"Madejski Stadium, Reading",24080.0,True,250286,10421,24161,0.0,-39
+103,Southampton,Swansea,15:00,2012-11-10,"The Friends Provident St Mary's Stadium, Southampton",30501.0,True,274590,11037,32384,0.0,-7
+104,Stoke,QPR,15:00,2012-11-10,"Britannia Stadium, Stoke",27529.0,True,260200,10073,27500,3.0,-73
+105,Wigan,West Brom,15:00,2012-11-10,"DW Stadium, Wigan",17812.0,True,137316,5668,25138,1.0,-164
+106,Chelsea,Liverpool,16:00,2012-11-11,"Stamford Bridge, London",41627.0,True,355119,14351,40173,1.2,346
+107,Man City,Spurs,13:30,2012-11-11,"Etihad Stadium, Manchester",47208.0,True,319263,13936,52900,0.3,184
+108,Newcastle,West Ham,15:00,2012-11-11,"St James' Park, Newcastle",51855.0,True,454808,17526,52258,1.0,-92
+109,Arsenal,Spurs,12:45,2012-11-17,"Emirates Stadium, London",60111.0,True,7291,1455,60704,0.3,235
+110,Liverpool,Wigan,15:00,2012-11-17,"Anfield, Liverpool",44913.0,True,33504,2550,61276,0.2999999999999998,26
+111,Man City,Aston Villa,15:00,2012-11-17,"Etihad Stadium, Manchester",47072.0,True,139735,6108,52900,1.2,131
+112,Newcastle,Swansea,15:00,2012-11-17,"St James' Park, Newcastle",49403.0,True,566613,22436,52258,1.5,-42
+113,Norwich,Man Utd,17:30,2012-11-17,"Carrow Road, Norwich",26840.0,True,391851,14961,27359,3.0,243
+114,QPR,Southampton,15:00,2012-11-17,"Kiyan Prince Foundation Stadium, London",18174.0,True,123204,5861,18439,0.0,-23
+115,Reading,Everton,15:00,2012-11-17,"Madejski Stadium, Reading",24184.0,True,340888,13290,24161,0.0,42
+116,West Brom,Chelsea,15:00,2012-11-17,"The Hawthorns, West Bromwich",25933.0,True,210392,8283,26445,2.0,156
+117,Fulham,Sunderland,16:00,2012-11-18,"Craven Cottage, London",25646.0,True,440391,19203,24500,0.2999999999999998,-84
+118,West Ham,Stoke,20:00,2012-11-19,"Boleyn Ground, London",35005.0,False,280077,11541,35345,0.5,-107
+119,Aston Villa,Arsenal,17:30,2012-11-24,"Villa Park, Birmingham",34607.0,True,184272,8481,42918,0.9,182
+120,Everton,Norwich,15:00,2012-11-24,"Goodison Park, Liverpool",34502.0,True,411943,15886,39414,0.0,53
+121,Man Utd,QPR,15:00,2012-11-24,"Old Trafford, Manchester",75603.0,True,324565,12763,74197,3.0,234
+122,Stoke,Fulham,15:00,2012-11-24,"Britannia Stadium, Stoke",26921.0,True,267940,10515,27500,0.375,-71
+123,Sunderland,West Brom,12:45,2012-11-24,"Stadium of Light, Sunderland",36390.0,True,331871,13397,48707,1.5,-116
+124,Wigan,Reading,15:00,2012-11-24,"DW Stadium, Wigan",15436.0,True,329566,12552,25138,1.5,-136
+125,Chelsea,Man City,16:00,2012-11-25,"Stamford Bridge, London",41792.0,True,336997,13768,40173,0.6000000000000001,328
+126,Southampton,Newcastle,15:00,2012-11-25,"The Friends Provident St Mary's Stadium, Southampton",31410.0,True,527676,20922,32384,0.0,-35
+127,Swansea,Liverpool,13:30,2012-11-25,"Swansea.com Stadium, Swansea",20621.0,True,278233,14558,21088,1.5,130
+128,Spurs,West Ham,16:00,2012-11-25,"White Hart Lane, London",36043.0,True,19115,1588,36284,1.5,8
+129,Aston Villa,Reading,20:00,2012-11-27,"Villa Park, Birmingham",28692.0,False,189940,7263,42918,3.0,-13
+130,Sunderland,QPR,19:45,2012-11-27,"Stadium of Light, Sunderland",36513.0,False,436916,18039,48707,3.0,-86
+131,Chelsea,Fulham,19:45,2012-11-28,"Stamford Bridge, London",41707.0,False,3102,621,40173,1.5,188
+132,Everton,Arsenal,19:45,2012-11-28,"Goodison Park, Liverpool",37141.0,False,336941,14295,39414,2.4,237
+133,Man Utd,West Ham,20:00,2012-11-28,"Old Trafford, Manchester",75572.0,False,344669,14265,74197,2.25,200
+134,Southampton,Norwich,19:45,2012-11-28,"The Friends Provident St Mary's Stadium, Southampton",29325.0,False,312154,13067,32384,0.0,-14
+135,Stoke,Newcastle,19:45,2012-11-28,"Britannia Stadium, Stoke",26793.0,False,309357,12248,27500,0.0,-85
+136,Swansea,West Brom,19:45,2012-11-28,"Swansea.com Stadium, Swansea",20377.0,False,235010,9212,21088,3.0,-60
+137,Spurs,Liverpool,19:45,2012-11-28,"White Hart Lane, London",36162.0,False,337290,14472,36284,0.5999999999999999,202
+138,Wigan,Man City,20:00,2012-11-28,"DW Stadium, Wigan",19623.0,False,44414,2598,25138,1.5,8
+139,Arsenal,Swansea,15:00,2012-12-01,"Emirates Stadium, London",60098.0,True,311856,13855,60704,0.0,163
+140,Fulham,Spurs,15:00,2012-12-01,"Craven Cottage, London",25426.0,True,31812,3887,24500,1.5,44
+141,Liverpool,Southampton,15:00,2012-12-01,"Anfield, Liverpool",44525.0,True,379093,15523,61276,0.0,137
+142,Man City,Everton,15:00,2012-12-01,"Etihad Stadium, Manchester",47386.0,True,58339,3296,52900,1.7999999999999998,186
+143,QPR,Aston Villa,15:00,2012-12-01,"Kiyan Prince Foundation Stadium, London",17387.0,True,193700,7920,18439,0.0,-11
+144,Reading,Man Utd,17:30,2012-12-01,"Madejski Stadium, Reading",24095.0,True,320679,12320,24161,1.5,232
+145,West Brom,Stoke,15:00,2012-12-01,"The Hawthorns, West Bromwich",24739.0,True,63577,2747,26445,1.5,-103
+146,West Ham,Chelsea,12:45,2012-12-01,"Boleyn Ground, London",35005.0,True,19346,3636,35345,2.25,152
+147,Norwich,Sunderland,16:00,2012-12-02,"Carrow Road, Norwich",26228.0,True,404828,17563,27359,0.0,-77
+148,Newcastle,Wigan,20:00,2012-12-03,"St James' Park, Newcastle",43858.0,False,250581,10274,52258,0.0,-146
+149,Arsenal,West Brom,15:00,2012-12-08,"Emirates Stadium, London",60083.0,True,195272,8924,60704,1.5,117
+150,Aston Villa,Stoke,15:00,2012-12-08,"Villa Park, Birmingham",30110.0,True,70897,3141,42918,0.375,-38
+151,Southampton,Reading,15:00,2012-12-08,"The Friends Provident St Mary's Stadium, Southampton",29331.0,True,72808,3758,32384,0.0,-25
+152,Sunderland,Chelsea,15:00,2012-12-08,"Stadium of Light, Sunderland",39273.0,True,444093,19047,48707,2.4000000000000004,146
+153,Swansea,Norwich,15:00,2012-12-08,"Swansea.com Stadium, Swansea",20294.0,True,490722,18982,21088,3.0,-21
+154,Wigan,QPR,15:00,2012-12-08,"DW Stadium, Wigan",17163.0,True,332839,12969,25138,0.0,-134
+155,Everton,Spurs,15:00,2012-12-09,"Goodison Park, Liverpool",36494.0,True,337061,14380,39414,0.6000000000000001,132
+156,Man City,Man Utd,13:30,2012-12-09,"Etihad Stadium, Manchester",47166.0,True,6366,742,52900,0.3,376
+157,West Ham,Liverpool,16:00,2012-12-09,"Boleyn Ground, London",35005.0,True,367448,15123,35345,1.125,80
+158,Fulham,Newcastle,20:00,2012-12-10,"Craven Cottage, London",25270.0,False,449924,19361,24500,0.375,-56
+159,Sunderland,Reading,19:45,2012-12-11,"Stadium of Light, Sunderland",37723.0,False,479737,18591,48707,0.0,-88
+160,Liverpool,Aston Villa,15:00,2012-12-15,"Anfield, Liverpool",44607.0,True,156834,6530,61276,0.9,149
+161,Man Utd,Sunderland,15:00,2012-12-15,"Old Trafford, Manchester",75582.0,True,225096,9934,74197,2.4,194
+162,Newcastle,Man City,12:45,2012-12-15,"St James' Park, Newcastle",49579.0,True,229351,9553,52258,2.625,84
+163,Norwich,Wigan,15:00,2012-12-15,"Carrow Road, Norwich",26677.0,True,397941,15356,27359,0.0,-125
+164,QPR,Fulham,15:00,2012-12-15,"Kiyan Prince Foundation Stadium, London",18233.0,True,5037,1024,18439,3.0,-44
+165,Stoke,Everton,15:00,2012-12-15,"Britannia Stadium, Stoke",27008.0,True,95098,4414,27500,0.375,17
+166,Spurs,Swansea,13:30,2012-12-16,"White Hart Lane, London",35783.0,True,314797,13984,36284,1.5,58
+167,West Brom,West Ham,16:00,2012-12-16,"The Hawthorns, West Bromwich",24816.0,True,224632,9590,26445,0.75,-110
+168,Reading,Arsenal,20:00,2012-12-17,"Madejski Stadium, Reading",24125.0,False,73808,5203,24161,3.0,145
+169,Liverpool,Fulham,17:30,2012-12-22,"Anfield, Liverpool",44570.0,True,353638,13963,61276,0.5999999999999999,116
+170,Man City,Reading,15:00,2012-12-22,"Etihad Stadium, Manchester",47007.0,True,325526,12681,52900,0.0,94
+171,Newcastle,QPR,15:00,2012-12-22,"St James' Park, Newcastle",50180.0,True,446450,18278,52258,1.5,-58
+172,Southampton,Sunderland,15:00,2012-12-22,"The Friends Provident St Mary's Stadium, Southampton",31275.0,True,518143,20764,32384,0.0,-63
+173,Spurs,Stoke,15:00,2012-12-22,"White Hart Lane, London",35702.0,True,249920,10891,36284,0.375,15
+174,West Brom,Norwich,15:00,2012-12-22,"The Hawthorns, West Bromwich",25799.0,True,269874,10432,26445,0.0,-67
+175,West Ham,Everton,15:00,2012-12-22,"Boleyn Ground, London",35005.0,True,368121,15167,35345,1.5,10
+176,Wigan,Arsenal,12:45,2012-12-22,"DW Stadium, Wigan",21754.0,True,323184,13721,25138,1.2,59
+177,Chelsea,Aston Villa,16:00,2012-12-23,"Stamford Bridge, London",41363.0,True,202321,8525,40173,0.3,221
+178,Swansea,Man Utd,13:30,2012-12-23,"Swansea.com Stadium, Swansea",20650.0,True,364884,14373,21088,3.0,250
+179,Aston Villa,Spurs,17:30,2012-12-26,"Villa Park, Birmingham",36863.0,False,184391,8567,42918,0.6000000000000001,77
+180,Everton,Wigan,15:00,2012-12-26,"Goodison Park, Liverpool",38749.0,False,31523,2328,39414,1.5,-44
+181,Fulham,Southampton,15:00,2012-12-26,"Craven Cottage, London",25700.0,False,123834,6083,24500,0.0,-21
+182,Man Utd,Newcastle,15:00,2012-12-26,"Old Trafford, Manchester",75596.0,False,234629,10091,74197,1.125,222
+183,Norwich,Chelsea,15:00,2012-12-26,"Carrow Road, Norwich",26831.0,False,198552,10212,27359,1.5,195
+184,QPR,West Brom,15:00,2012-12-26,"Kiyan Prince Foundation Stadium, London",17782.0,False,200727,7798,18439,1.5,-76
+185,Reading,Swansea,15:00,2012-12-26,"Madejski Stadium, Reading",24050.0,False,238966,9199,24161,0.0,-32
+186,Stoke,Liverpool,19:45,2012-12-26,"Britannia Stadium, Stoke",27490.0,False,94425,4369,27500,0.0,87
+187,Sunderland,Man City,15:00,2012-12-26,"Stadium of Light, Sunderland",42190.0,False,219816,9314,48707,1.2,56
+188,Arsenal,Newcastle,17:30,2012-12-29,"Emirates Stadium, London",60087.0,True,439620,18191,60704,1.125,135
+189,Aston Villa,Wigan,15:00,2012-12-29,"Villa Park, Birmingham",33374.0,True,144823,6192,42918,0.9,-99
+190,Fulham,Swansea,15:00,2012-12-29,"Craven Cottage, London",25700.0,True,297463,12227,24500,3.0,-28
+191,Man Utd,West Brom,15:00,2012-12-29,"Old Trafford, Manchester",75595.0,True,129042,5462,74197,2.5,204
+192,Norwich,Man City,15:00,2012-12-29,"Carrow Road, Norwich",26827.0,True,302372,15383,27359,3.0,105
+193,Reading,West Ham,15:00,2012-12-29,"Madejski Stadium, Reading",24183.0,True,131070,5853,24161,1.5,-82
+194,Stoke,Southampton,15:00,2012-12-29,"Britannia Stadium, Stoke",26391.0,True,293396,12075,27500,0.0,-50
+195,Sunderland,Spurs,12:45,2012-12-29,"Stadium of Light, Sunderland",41168.0,True,444636,17212,48707,0.3,2
+196,Everton,Chelsea,13:30,2012-12-30,"Goodison Park, Liverpool",39485.0,True,355805,14128,39414,0.2999999999999998,276
+197,QPR,Liverpool,16:00,2012-12-30,"Kiyan Prince Foundation Stadium, London",18304.0,True,346498,13746,18439,0.0,114
+198,Man City,Stoke,15:00,2013-01-01,"Etihad Stadium, Manchester",47192.0,False,76345,3913,52900,1.125,69
+199,Southampton,Arsenal,17:30,2013-01-01,"The Friends Provident St Mary's Stadium, Southampton",31743.0,False,135457,7869,32384,0.0,170
+200,Swansea,Aston Villa,15:00,2013-01-01,"Swansea.com Stadium, Swansea",20406.0,False,249939,9895,21088,1.5,5
+201,Spurs,Reading,15:00,2013-01-01,"White Hart Lane, London",36180.0,False,78883,5170,36284,3.0,40
+202,West Brom,Fulham,12:45,2013-01-01,"The Hawthorns, West Bromwich",25436.0,False,208925,8139,26445,0.0,-74
+203,West Ham,Norwich,15:00,2013-01-01,"Boleyn Ground, London",35005.0,False,178620,7243,35345,0.0,-71
+204,Wigan,Man Utd,15:00,2013-01-01,"DW Stadium, Wigan",20342.0,False,40762,2425,25138,2.4000000000000004,146
+205,Chelsea,QPR,19:45,2013-01-02,"Stamford Bridge, London",41634.0,False,7117,1275,40173,0.0,186
+206,Liverpool,Sunderland,19:45,2013-01-02,"Anfield, Liverpool",44228.0,False,273089,11458,61276,1.2,74
+207,Newcastle,Everton,20:00,2013-01-02,"St James' Park, Newcastle",49391.0,False,275874,11425,52258,0.0,32
+208,Aston Villa,Southampton,15:00,2013-01-12,"Villa Park, Birmingham",32500.0,True,243274,9932,42918,0.0,12
+209,Everton,Swansea,15:00,2013-01-12,"Goodison Park, Liverpool",35782.0,True,279969,14461,39414,3.0,60
+210,Fulham,Wigan,15:00,2013-01-12,"Craven Cottage, London",25442.0,True,340916,13781,24500,1.5,-132
+211,Norwich,Newcastle,15:00,2013-01-12,"Carrow Road, Norwich",26752.0,True,414362,17720,27359,0.0,-49
+212,QPR,Spurs,12:45,2013-01-12,"Kiyan Prince Foundation Stadium, London",18018.0,True,23873,2953,18439,0.0,42
+213,Reading,West Brom,15:00,2013-01-12,"Madejski Stadium, Reading",23495.0,True,194443,7298,24161,0.0,-78
+214,Stoke,Chelsea,15:00,2013-01-12,"Britannia Stadium, Stoke",27348.0,True,269407,10658,27500,2.25,159
+215,Sunderland,West Ham,15:00,2013-01-12,"Stadium of Light, Sunderland",39918.0,True,445274,17287,48707,0.375,-120
+216,Arsenal,Man City,16:00,2013-01-13,"Emirates Stadium, London",60107.0,True,318869,13763,60704,0.5999999999999999,289
+217,Man Utd,Liverpool,13:30,2013-01-13,"Old Trafford, Manchester",75501.0,True,53923,2979,74197,0.3,394
+218,Chelsea,Southampton,19:45,2013-01-16,"Stamford Bridge, London",38484.0,False,124592,6121,40173,0.0,209
+219,Liverpool,Norwich,15:00,2013-01-19,"Anfield, Liverpool",44901.0,True,411243,15864,61276,1.5,123
+220,Man City,Fulham,15:00,2013-01-19,"Etihad Stadium, Manchester",47286.0,True,336540,13540,52900,0.2999999999999998,98
+221,Newcastle,Reading,15:00,2013-01-19,"St James' Park, Newcastle",49411.0,True,489271,18830,52258,0.0,-60
+222,Swansea,Stoke,15:00,2013-01-19,"Swansea.com Stadium, Swansea",19603.0,True,297049,11717,21088,0.0,-57
+223,West Brom,Aston Villa,17:30,2013-01-19,"The Hawthorns, West Bromwich",25583.0,True,5989,852,26445,0.5,-41
+224,West Ham,QPR,15:00,2013-01-19,"Boleyn Ground, London",34962.0,True,20884,3553,35345,0.0,-80
+225,Wigan,Sunderland,15:00,2013-01-19,"DW Stadium, Wigan",19219.0,True,245044,10254,25138,0.3,-174
+226,Chelsea,Arsenal,13:30,2013-01-20,"Stamford Bridge, London",41784.0,True,12697,2720,40173,0.3,379
+227,Spurs,Man Utd,16:00,2013-01-20,"White Hart Lane, London",35956.0,True,317755,13547,36284,2.1,322
+228,Southampton,Everton,20:00,2013-01-21,"The Friends Provident St Mary's Stadium, Southampton",28359.0,False,382656,15138,32384,0.0,67
+229,Arsenal,West Ham,19:45,2013-01-23,"Emirates Stadium, London",60081.0,False,8705,1980,60704,2.25,113
+230,Aston Villa,Newcastle,19:45,2013-01-29,"Villa Park, Birmingham",30334.0,False,330674,13393,42918,0.0,-23
+231,QPR,Man City,19:45,2013-01-29,"Kiyan Prince Foundation Stadium, London",17894.0,False,328375,13163,18439,3.0,96
+232,Stoke,Wigan,19:45,2013-01-29,"Britannia Stadium, Stoke",24421.0,False,80980,3838,27500,0.375,-161
+233,Sunderland,Swansea,19:45,2013-01-29,"Stadium of Light, Sunderland",35628.0,False,557078,22197,48707,1.5,-70
+234,Arsenal,Liverpool,19:45,2013-01-30,"Emirates Stadium, London",60089.0,False,336992,14345,60704,0.6,307
+235,Everton,West Brom,19:45,2013-01-30,"Goodison Park, Liverpool",31376.0,False,151074,6242,39414,1.0,14
+236,Fulham,West Ham,20:00,2013-01-30,"Craven Cottage, London",24791.0,False,22141,3793,24500,1.5,-78
+237,Man Utd,Southampton,20:00,2013-01-30,"Old Trafford, Manchester",75600.0,False,357761,14765,74197,0.0,257
+238,Norwich,Spurs,19:45,2013-01-30,"Carrow Road, Norwich",26818.0,False,178124,7218,27359,0.0,51
+239,Reading,Chelsea,20:00,2013-01-30,"Madejski Stadium, Reading",24097.0,False,63428,3334,24161,3.0,184
+240,Arsenal,Stoke,15:00,2013-02-02,"Emirates Stadium, London",59872.0,True,249622,10764,60704,1.125,120
+241,Everton,Aston Villa,15:00,2013-02-02,"Goodison Park, Liverpool",38121.0,True,157533,6552,39414,0.9000000000000001,79
+242,Fulham,Man Utd,17:30,2013-02-02,"Craven Cottage, London",25670.0,True,334826,13387,24500,1.5000000000000002,236
+243,Newcastle,Chelsea,15:00,2013-02-02,"St James' Park, Newcastle",52314.0,True,453627,19286,52258,1.125,174
+244,QPR,Norwich,12:45,2013-02-02,"Kiyan Prince Foundation Stadium, London",17543.0,True,199470,9529,18439,3.0,-37
+245,Reading,Sunderland,15:00,2013-02-02,"Madejski Stadium, Reading",23829.0,True,476375,18917,24161,0.0,-88
+246,West Ham,Swansea,15:00,2013-02-02,"Boleyn Ground, London",34962.0,True,366737,14635,35345,0.0,-64
+247,Wigan,Southampton,15:00,2013-02-02,"DW Stadium, Wigan",18598.0,True,366035,14971,25138,0.0,-111
+248,Man City,Liverpool,16:00,2013-02-03,"Etihad Stadium, Manchester",47301.0,True,57665,3251,52900,0.2999999999999998,256
+249,West Brom,Spurs,13:30,2013-02-03,"The Hawthorns, West Bromwich",24978.0,True,194992,8925,26445,1.0,12
+250,Chelsea,Wigan,15:00,2013-02-09,"Stamford Bridge, London",41562.0,True,341675,13820,40173,1.7999999999999998,98
+251,Norwich,Fulham,15:00,2013-02-09,"Carrow Road, Norwich",26816.0,True,207488,10214,27359,1.5,-35
+252,Southampton,Man City,17:30,2013-02-09,"The Friends Provident St Mary's Stadium, Southampton",31738.0,True,363860,14510,32384,0.0,119
+253,Stoke,Reading,15:00,2013-02-09,"Britannia Stadium, Stoke",26737.0,True,256926,9656,27500,0.0,-75
+254,Sunderland,Arsenal,15:00,2013-02-09,"Stadium of Light, Sunderland",46402.0,True,430609,18007,48707,1.2,107
+255,Swansea,QPR,15:00,2013-02-09,"Swansea.com Stadium, Swansea",20529.0,True,298620,11984,21088,1.5,-30
+256,Spurs,Newcastle,12:45,2013-02-09,"White Hart Lane, London",36244.0,True,453853,17476,36284,0.0,30
+257,Aston Villa,West Ham,13:30,2013-02-10,"Villa Park, Birmingham",30503.0,True,214031,9231,42918,1.125,-45
+258,Man Utd,Everton,16:00,2013-02-10,"Old Trafford, Manchester",75525.0,True,54596,3024,74197,1.5,324
+259,Liverpool,West Brom,20:00,2013-02-11,"Anfield, Liverpool",44752.0,False,150375,6220,61276,1.0,84
+260,Liverpool,Swansea,15:00,2013-02-17,"Anfield, Liverpool",44832.0,True,280088,14556,61276,1.5,130
+261,Arsenal,Aston Villa,15:00,2013-02-23,"Emirates Stadium, London",60079.0,True,184122,8503,60704,0.9,182
+262,Fulham,Stoke,12:45,2013-02-23,"Craven Cottage, London",25458.0,True,266991,10731,24500,0.375,-71
+263,Norwich,Everton,15:00,2013-02-23,"Carrow Road, Norwich",26828.0,True,412059,15932,27359,0.0,53
+264,QPR,Man Utd,15:00,2013-02-23,"Kiyan Prince Foundation Stadium, London",18337.0,True,326963,12820,18439,3.0,234
+265,Reading,Wigan,15:00,2013-02-23,"Madejski Stadium, Reading",22321.0,True,326770,12714,24161,1.5,-136
+266,West Brom,Sunderland,15:00,2013-02-23,"The Hawthorns, West Bromwich",25924.0,True,331740,13594,26445,1.5,-116
+267,Man City,Chelsea,13:30,2013-02-24,"Etihad Stadium, Manchester",47256.0,True,338007,13684,52900,0.6000000000000001,328
+268,Newcastle,Southampton,13:30,2013-02-24,"St James' Park, Newcastle",52259.0,True,542606,21499,52258,0.0,-35
+269,West Ham,Spurs,20:00,2013-02-25,"Boleyn Ground, London",35005.0,False,19300,1600,35345,1.5,8
+270,Chelsea,West Brom,15:00,2013-03-02,"Stamford Bridge, London",41548.0,True,209349,8403,40173,2.0,156
+271,Everton,Reading,15:00,2013-03-02,"Goodison Park, Liverpool",35244.0,True,343324,13126,39414,0.0,42
+272,Man Utd,Norwich,15:00,2013-03-02,"Old Trafford, Manchester",75586.0,True,389911,15106,74197,3.0,243
+273,Southampton,QPR,15:00,2013-03-02,"The Friends Provident St Mary's Stadium, Southampton",31728.0,True,123144,5981,32384,0.0,-23
+274,Stoke,West Ham,15:00,2013-03-02,"Britannia Stadium, Stoke",22690.0,True,278456,11588,27500,0.5,-107
+275,Sunderland,Fulham,15:00,2013-03-02,"Stadium of Light, Sunderland",39312.0,True,441090,18956,48707,0.2999999999999998,-84
+276,Swansea,Newcastle,15:00,2013-03-02,"Swansea.com Stadium, Swansea",20405.0,True,569014,22579,21088,1.5,-42
+277,Wigan,Liverpool,17:30,2013-03-02,"DW Stadium, Wigan",20804.0,True,35246,2415,25138,0.2999999999999998,26
+278,Spurs,Arsenal,16:00,2013-03-03,"White Hart Lane, London",36170.0,True,7261,1458,36284,0.3,235
+279,Aston Villa,Man City,20:00,2013-03-04,"Villa Park, Birmingham",33217.0,False,140145,6141,42918,1.2,131
+280,Norwich,Southampton,15:00,2013-03-09,"Carrow Road, Norwich",26783.0,True,311709,12999,27359,0.0,-14
+281,QPR,Sunderland,15:00,2013-03-09,"Kiyan Prince Foundation Stadium, London",18169.0,True,431869,18310,18439,3.0,-86
+282,Reading,Aston Villa,15:00,2013-03-09,"Madejski Stadium, Reading",24102.0,True,187416,7420,24161,3.0,-13
+283,West Brom,Swansea,15:00,2013-03-09,"The Hawthorns, West Bromwich",24832.0,True,233029,9336,26445,3.0,-60
+284,Liverpool,Spurs,16:00,2013-03-10,"Anfield, Liverpool",44752.0,True,336361,14358,61276,0.5999999999999999,202
+285,Newcastle,Stoke,15:00,2013-03-10,"St James' Park, Newcastle",50703.0,True,309522,12398,52258,0.0,-85
+286,Aston Villa,QPR,15:00,2013-03-16,"Villa Park, Birmingham",38594.0,True,193213,7681,42918,0.0,-11
+287,Everton,Man City,12:45,2013-03-16,"Goodison Park, Liverpool",36519.0,True,58157,3153,39414,1.7999999999999998,186
+288,Man Utd,Reading,17:30,2013-03-16,"Old Trafford, Manchester",75605.0,True,321292,12345,74197,1.5,232
+289,Southampton,Liverpool,15:00,2013-03-16,"The Friends Provident St Mary's Stadium, Southampton",32070.0,True,381982,15093,32384,0.0,137
+290,Stoke,West Brom,15:00,2013-03-16,"Britannia Stadium, Stoke",26317.0,True,64677,2772,27500,1.5,-103
+291,Swansea,Arsenal,15:00,2013-03-16,"Swansea.com Stadium, Swansea",20583.0,True,310934,13872,21088,0.0,163
+292,Chelsea,West Ham,16:00,2013-03-17,"Stamford Bridge, London",41639.0,True,19308,3318,40173,2.25,152
+293,Sunderland,Norwich,13:30,2013-03-17,"Stadium of Light, Sunderland",38625.0,True,405622,17478,48707,0.0,-77
+294,Spurs,Fulham,15:00,2013-03-17,"White Hart Lane, London",36004.0,True,30941,3758,36284,1.5,44
+295,Wigan,Newcastle,16:00,2013-03-17,"DW Stadium, Wigan",22297.0,True,249765,10227,25138,0.0,-146
+296,Arsenal,Reading,15:00,2013-03-30,"Emirates Stadium, London",60082.0,True,75942,5041,60704,3.0,145
+297,Everton,Stoke,17:30,2013-03-30,"Goodison Park, Liverpool",33977.0,True,94143,4358,39414,0.375,17
+298,Man City,Newcastle,15:00,2013-03-30,"Etihad Stadium, Manchester",47201.0,True,227786,9396,52900,2.625,84
+299,Southampton,Chelsea,15:00,2013-03-30,"The Friends Provident St Mary's Stadium, Southampton",31779.0,True,125076,6000,32384,0.0,209
+300,Sunderland,Man Utd,12:45,2013-03-30,"Stadium of Light, Sunderland",43760.0,True,225615,10004,48707,2.4,194
+301,Swansea,Spurs,15:00,2013-03-30,"Swansea.com Stadium, Swansea",20604.0,True,338555,13858,21088,1.5,58
+302,West Ham,West Brom,15:00,2013-03-30,"Boleyn Ground, London",34966.0,True,225728,9702,35345,0.75,-110
+303,Wigan,Norwich,15:00,2013-03-30,"DW Stadium, Wigan",17784.0,True,398185,15313,25138,0.0,-125
+304,Aston Villa,Liverpool,13:30,2013-03-31,"Villa Park, Birmingham",42037.0,True,158267,6723,42918,0.9,149
+305,Fulham,QPR,20:00,2013-04-01,"Craven Cottage, London",25117.0,False,5517,1094,24500,3.0,-44
+306,Norwich,Swansea,15:00,2013-04-06,"Carrow Road, Norwich",26372.0,True,490148,19110,27359,3.0,-21
+307,Reading,Southampton,12:45,2013-04-06,"Madejski Stadium, Reading",24108.0,True,73095,3733,24161,0.0,-25
+308,Stoke,Aston Villa,15:00,2013-04-06,"Britannia Stadium, Stoke",27544.0,True,71136,3082,27500,0.375,-38
+309,West Brom,Arsenal,15:00,2013-04-06,"The Hawthorns, West Bromwich",26144.0,True,194872,8840,26445,1.5,117
+310,Chelsea,Sunderland,15:00,2013-04-07,"Stamford Bridge, London",41500.0,True,435810,19263,40173,2.4000000000000004,146
+311,Liverpool,West Ham,13:30,2013-04-07,"Anfield, Liverpool",45007.0,True,366001,15023,61276,1.125,80
+312,Newcastle,Fulham,15:00,2013-04-07,"St James' Park, Newcastle",51847.0,True,450625,19195,52258,0.375,-56
+313,QPR,Wigan,16:10,2013-04-07,"Kiyan Prince Foundation Stadium, London",16658.0,True,333053,13215,18439,0.0,-134
+314,Spurs,Everton,14:05,2013-04-07,"White Hart Lane, London",36192.0,True,337964,14517,36284,0.6000000000000001,132
+315,Man Utd,Man City,20:00,2013-04-08,"Old Trafford, Manchester",75498.0,False,6011,638,74197,0.3,376
+316,Arsenal,Norwich,15:00,2013-04-13,"Emirates Stadium, London",60095.0,True,184837,8370,60704,1.5,156
+317,Aston Villa,Fulham,15:00,2013-04-13,"Villa Park, Birmingham",37011.0,True,200954,8123,42918,0.6000000000000001,-9
+318,Everton,QPR,15:00,2013-04-13,"Goodison Park, Liverpool",34876.0,True,346597,13543,39414,1.5,44
+319,Reading,Liverpool,15:00,2013-04-13,"Madejski Stadium, Reading",24139.0,True,340214,13245,24161,0.0,112
+320,Southampton,West Ham,15:00,2013-04-13,"The Friends Provident St Mary's Stadium, Southampton",31984.0,True,192937,8499,32384,0.0,-57
+321,Newcastle,Sunderland,12:00,2013-04-14,"St James' Park, Newcastle",52355.0,True,24858,1701,52258,0.75,-98
+322,Stoke,Man Utd,14:05,2013-04-14,"Britannia Stadium, Stoke",27191.0,True,74889,3443,27500,2.625,207
+323,Arsenal,Everton,19:45,2013-04-16,"Emirates Stadium, London",60071.0,False,337666,14390,60704,2.4,237
+324,Fulham,Chelsea,20:00,2013-04-17,"Craven Cottage, London",25002.0,False,3209,746,24500,1.5,188
+325,Man City,Wigan,19:45,2013-04-17,"Etihad Stadium, Manchester",47106.0,False,44743,2752,52900,1.5,8
+326,West Ham,Man Utd,19:45,2013-04-17,"Boleyn Ground, London",34692.0,False,347912,14197,35345,2.25,200
+327,Fulham,Arsenal,15:00,2013-04-20,"Craven Cottage, London",25700.0,True,16849,2874,24500,0.9,149
+328,Norwich,Reading,15:00,2013-04-20,"Carrow Road, Norwich",26460.0,True,249281,10353,27359,0.0,-39
+329,QPR,Stoke,15:00,2013-04-20,"Kiyan Prince Foundation Stadium, London",17391.0,True,259127,10164,18439,3.0,-73
+330,Sunderland,Everton,15:00,2013-04-20,"Stadium of Light, Sunderland",44614.0,True,271092,11367,48707,2.1,4
+331,Swansea,Southampton,15:00,2013-04-20,"Swansea.com Stadium, Swansea",20561.0,True,276205,10925,21088,0.0,-7
+332,West Brom,Newcastle,15:00,2013-04-20,"The Hawthorns, West Bromwich",25671.0,True,341274,13752,26445,0.5,-88
+333,West Ham,Wigan,15:00,2013-04-20,"Boleyn Ground, London",34544.0,True,354003,14591,35345,0.375,-168
+334,Liverpool,Chelsea,16:00,2013-04-21,"Anfield, Liverpool",45009.0,True,355105,14106,61276,1.2,346
+335,Spurs,Man City,13:30,2013-04-21,"White Hart Lane, London",36121.0,True,319168,13890,36284,0.3,184
+336,Man Utd,Aston Villa,20:00,2013-04-22,"Old Trafford, Manchester",75591.0,False,135501,5772,74197,1.5,269
+337,Everton,Fulham,15:00,2013-04-27,"Goodison Park, Liverpool",34563.0,True,354338,13985,39414,1.5000000000000002,46
+338,Man City,West Ham,12:45,2013-04-27,"Etihad Stadium, Manchester",47189.0,True,348903,14600,52900,1.5,62
+339,Newcastle,Liverpool,17:30,2013-04-27,"St James' Park, Newcastle",52351.0,True,281010,11608,52258,1.5,102
+340,Southampton,West Brom,15:00,2013-04-27,"The Friends Provident St Mary's Stadium, Southampton",31946.0,True,236211,9145,32384,0.0,-53
+341,Stoke,Norwich,15:00,2013-04-27,"Britannia Stadium, Stoke",27488.0,True,325545,12416,27500,1.5,-64
+342,Wigan,Spurs,15:00,2013-04-27,"DW Stadium, Wigan",22326.0,True,323303,13807,25138,0.9,-46
+343,Arsenal,Man Utd,16:00,2013-04-28,"Emirates Stadium, London",60112.0,True,317457,13420,60704,1.2,427
+344,Chelsea,Swansea,15:00,2013-04-28,"Stamford Bridge, London",41780.0,True,298222,12265,40173,1.5,202
+345,Reading,QPR,13:30,2013-04-28,"Madejski Stadium, Reading",23388.0,True,61495,3315,24161,0.0,-48
+346,Aston Villa,Sunderland,20:00,2013-04-29,"Villa Park, Birmingham",37428.0,False,321140,13236,42918,0.0,-51
+347,Fulham,Reading,15:00,2013-05-04,"Craven Cottage, London",24087.0,True,61550,3413,24500,3.0,-46
+348,Norwich,Aston Villa,15:00,2013-05-04,"Carrow Road, Norwich",26842.0,True,258515,10044,27359,0.0,-2
+349,QPR,Arsenal,17:30,2013-05-04,"Kiyan Prince Foundation Stadium, London",18178.0,True,13124,2065,18439,0.0,147
+350,Swansea,Man City,15:00,2013-05-04,"Swansea.com Stadium, Swansea",20242.0,True,366296,14716,21088,0.0,112
+351,Spurs,Southampton,15:00,2013-05-04,"White Hart Lane, London",36190.0,True,163094,7816,36284,0.0,65
+352,West Brom,Wigan,15:00,2013-05-04,"The Hawthorns, West Bromwich",25756.0,True,137503,5798,26445,1.0,-164
+353,West Ham,Newcastle,15:00,2013-05-04,"Boleyn Ground, London",34962.0,True,454485,17553,35345,1.0,-92
+354,Liverpool,Everton,13:30,2013-05-05,"Anfield, Liverpool",44991.0,True,2002,336,61276,1.7999999999999998,204
+355,Man Utd,Chelsea,16:00,2013-05-05,"Old Trafford, Manchester",75500.0,True,333773,13348,74197,0.0,466
+356,Sunderland,Stoke,20:00,2013-05-06,"Stadium of Light, Sunderland",38130.0,False,299988,12159,48707,0.375,-113
+357,Man City,West Brom,19:45,2013-05-07,"Etihad Stadium, Manchester",46158.0,False,133276,5797,52900,1.5,66
+358,Wigan,Swansea,19:45,2013-05-07,"DW Stadium, Wigan",18550.0,False,368263,14656,25138,1.5,-118
+359,Chelsea,Spurs,19:45,2013-05-08,"Stamford Bridge, London",41581.0,False,18446,3840,40173,0.2999999999999998,274
+360,Aston Villa,Chelsea,12:45,2013-05-11,"Villa Park, Birmingham",42084.0,True,202420,8266,42918,0.3,221
+361,Everton,West Ham,15:00,2013-05-12,"Goodison Park, Liverpool",39475.0,True,366701,15045,39414,1.5,10
+362,Fulham,Liverpool,15:00,2013-05-12,"Craven Cottage, London",25640.0,True,354361,14312,24500,0.5999999999999999,116
+363,Man Utd,Swansea,16:00,2013-05-12,"Old Trafford, Manchester",75572.0,True,359989,14449,74197,3.0,250
+364,Norwich,West Brom,15:00,2013-05-12,"Carrow Road, Norwich",26837.0,True,269666,10466,27359,0.0,-67
+365,QPR,Newcastle,15:00,2013-05-12,"Kiyan Prince Foundation Stadium, London",17278.0,True,441403,18467,18439,1.5,-58
+366,Stoke,Spurs,13:30,2013-05-12,"Britannia Stadium, Stoke",27531.0,True,248816,10923,27500,0.375,15
+367,Sunderland,Southampton,15:00,2013-05-12,"Stadium of Light, Sunderland",41988.0,True,533072,21260,48707,0.0,-63
+368,Arsenal,Wigan,19:45,2013-05-14,"Emirates Stadium, London",60068.0,False,323547,13814,60704,1.2,59
+369,Reading,Man City,20:00,2013-05-14,"Madejski Stadium, Reading",22859.0,False,322092,12663,24161,0.0,94
+370,Chelsea,Everton,16:00,2013-05-19,"Stamford Bridge, London",41794.0,True,355793,14396,40173,0.2999999999999998,276
+371,Liverpool,QPR,16:00,2013-05-19,"Anfield, Liverpool",44792.0,True,345898,13521,61276,0.0,114
+372,Man City,Norwich,16:00,2013-05-19,"Etihad Stadium, Manchester",47054.0,True,314280,15338,52900,3.0,105
+373,Newcastle,Arsenal,16:00,2013-05-19,"St James' Park, Newcastle",52354.0,True,440143,18247,52258,1.125,135
+374,Southampton,Stoke,16:00,2013-05-19,"The Friends Provident St Mary's Stadium, Southampton",31539.0,True,294612,11511,32384,0.0,-50
+375,Swansea,Fulham,16:00,2013-05-19,"Swansea.com Stadium, Swansea",20365.0,True,299086,11859,21088,3.0,-28
+376,Spurs,Sunderland,16:00,2013-05-19,"White Hart Lane, London",36063.0,True,444319,17318,36284,0.3,2
+377,West Brom,Man Utd,16:00,2013-05-19,"The Hawthorns, West Bromwich",26438.0,True,131412,5404,26445,2.5,204
+378,West Ham,Reading,16:00,2013-05-19,"Boleyn Ground, London",34973.0,True,130823,5821,35345,1.5,-82
+379,Wigan,Aston Villa,16:00,2013-05-19,"DW Stadium, Wigan",23001.0,True,143776,5979,25138,0.9,-99

@@ -1,0 +1,381 @@
+,Home Team,Away Team,KO Time,Match Date,Stadium,Attendance,Weekend,Distance between stadiums,Travel duration between stadiums,Capacity,AP Diff,5Y GD
+0,Arsenal,Wolves,16:30,2023-05-28,"Emirates Stadium, London",60095.0,True,213285,10011,60704,0.0,73
+1,Aston Villa,Brighton,16:30,2023-05-28,"Villa Park, Birmingham",42212.0,True,282783,10551,42918,1.0,-87
+2,Brentford,Man City,16:30,2023-05-28,"Gtech Community Stadium, Brentford",17120.0,True,330607,12960,17250,3.0,334
+3,Chelsea,Newcastle,16:30,2023-05-28,"Stamford Bridge, London",40130.0,True,445343,19420,40173,1.7999999999999998,60
+4,Crystal Palace,Nott'm Forest,16:30,2023-05-28,"Selhurst Park, London",25198.0,True,268312,12195,25486,0.0,-52
+5,Everton,Bournemouth,16:30,2023-05-28,"Goodison Park, Liverpool",39201.0,True,421060,16763,39414,0.5,-97
+6,Leeds,Spurs,16:30,2023-05-28,"Elland Road, Leeds",36871.0,True,322027,12783,37608,1.5,103
+7,Leicester,West Ham,16:30,2023-05-28,"King Power Stadium, Leicester",32183.0,True,188319,8516,32259,0.6000000000000001,-12
+8,Man Utd,Fulham,16:30,2023-05-28,"Old Trafford, Manchester",73465.0,True,332306,13204,74197,2.25,37
+9,Southampton,Liverpool,16:30,2023-05-28,"St. Mary's Stadium, Southampton",31129.0,True,381982,15093,32384,2.4000000000000004,166
+10,Man Utd,Chelsea,20:00,2023-05-25,"Old Trafford, Manchester",73561.0,False,333773,13348,74197,0.6,238
+11,Brighton,Man City,20:00,2023-05-24,"American Express Stadium, Falmer",31388.0,False,418464,16078,31876,2.4000000000000004,274
+12,Newcastle,Leicester,20:00,2023-05-22,"St. James' Park, Newcastle",52152.0,False,302856,12382,52258,0.6000000000000001,-68
+13,West Ham,Leeds,13:30,2023-05-21,"London Stadium, London",62478.0,True,322484,12902,62500,1.5,-41
+14,Brighton,Southampton,14:00,2023-05-21,"American Express Stadium, Falmer",31507.0,True,105720,5235,31876,0.6,-161
+15,Man City,Chelsea,16:00,2023-05-21,"Etihad Stadium, Manchester",53490.0,True,338007,13684,52900,1.2000000000000002,470
+16,Bournemouth,Man Utd,15:00,2023-05-20,"Vitality Stadium, Bournemouth",10240.0,True,402379,15227,11307,2.0,55
+17,Fulham,Crystal Palace,15:00,2023-05-20,"Craven Cottage, London",24356.0,True,15205,2677,24500,2.25,-125
+18,Liverpool,Aston Villa,15:00,2023-05-20,"Anfield, Liverpool",53306.0,True,156834,6530,61276,2.0,240
+19,Nott'm Forest,Arsenal,17:30,2023-05-20,"The City Ground, Nottingham",29514.0,True,200402,9369,30404,0.0,82
+20,Spurs,Brentford,12:30,2023-05-20,"Tottenham Hotspur Stadium, London",61514.0,True,27723,3066,62850,1.5,124
+21,Wolves,Everton,15:00,2023-05-20,"Molineux Stadium, Wolverhampton",31684.0,True,141680,6357,31750,0.375,-51
+22,Newcastle,Brighton,19:30,2023-05-18,"St. James' Park, Newcastle",52122.0,False,560597,21268,52258,0.8999999999999999,-136
+23,Leicester,Liverpool,20:00,2023-05-15,"King Power Stadium, Leicester",32225.0,False,197223,8783,32259,1.5000000000000002,259
+24,Brentford,West Ham,14:00,2023-05-14,"Gtech Community Stadium, Brentford",17075.0,True,26182,3912,17250,3.0,-20
+25,Everton,Man City,14:00,2023-05-14,"Goodison Park, Liverpool",39376.0,True,58157,3153,39414,2.7,300
+26,Arsenal,Brighton,16:30,2023-05-14,"Emirates Stadium, London",60139.0,True,125355,6793,60704,0.3,14
+27,Leeds,Newcastle,12:30,2023-05-13,"Elland Road, Leeds",36955.0,True,165802,6687,37608,0.75,-97
+28,Aston Villa,Spurs,15:00,2023-05-13,"Villa Park, Birmingham",42164.0,True,184391,8567,42918,2.0,113
+29,Chelsea,Nott'm Forest,15:00,2023-05-13,"Stamford Bridge, London",40030.0,True,224016,10124,40173,0.0,128
+30,Crystal Palace,Bournemouth,15:00,2023-05-13,"Selhurst Park, London",25034.0,True,187655,8567,25486,1.0,-107
+31,Man Utd,Wolves,15:00,2023-05-13,"Old Trafford, Manchester",73570.0,True,118794,5496,74197,0.375,101
+32,Southampton,Fulham,15:00,2023-05-13,"St. Mary's Stadium, Southampton",28978.0,True,123609,5856,32384,0.75,-166
+33,Fulham,Leicester,15:00,2023-05-08,"Craven Cottage, London",24442.0,False,181290,8481,24500,0.75,-73
+34,Brighton,Everton,17:30,2023-05-08,"American Express Stadium, Falmer",31567.0,False,437260,16705,31876,0.5999999999999999,-110
+35,Nott'm Forest,Southampton,20:00,2023-05-08,"The City Ground, Nottingham",29154.0,False,293204,12094,30404,0.0,-93
+36,Newcastle,Arsenal,16:30,2023-05-07,"St. James' Park, Newcastle",50267.0,True,440143,18247,52258,1.7999999999999998,14
+37,West Ham,Man Utd,19:00,2023-05-07,"London Stadium, London",62477.0,True,347912,14197,62500,1.2,98
+38,Bournemouth,Chelsea,15:00,2023-05-06,"Vitality Stadium, Bournemouth",10357.0,True,165008,7060,11307,0.5,73
+39,Liverpool,Brentford,17:30,2023-05-06,"Anfield, Liverpool",52838.0,True,346572,13171,61276,1.5,251
+40,Man City,Leeds,15:00,2023-05-06,"Etihad Stadium, Manchester",53406.0,True,63246,3338,52900,0.75,313
+41,Spurs,Crystal Palace,15:00,2023-05-06,"Tottenham Hotspur Stadium, London",61093.0,True,42402,4306,62850,1.7999999999999998,80
+42,Wolves,Aston Villa,15:00,2023-05-06,"Molineux Stadium, Wolverhampton",31641.0,True,34019,1883,31750,1.5,-28
+43,Brighton,Man Utd,20:00,2023-05-04,"American Express Stadium, Falmer",31577.0,False,417051,15735,31876,1.2000000000000002,42
+44,Liverpool,Fulham,20:00,2023-05-03,"Anfield, Liverpool",52602.0,False,353638,13963,61276,0.75,186
+45,Man City,West Ham,20:00,2023-05-03,"Etihad Stadium, Manchester",53305.0,False,348903,14600,52900,2.4,330
+46,Arsenal,Chelsea,20:00,2023-05-02,"Emirates Stadium, London",60144.0,False,11797,2903,60704,0.3,210
+47,Leicester,Everton,20:00,2023-05-01,"King Power Stadium, Leicester",32173.0,False,197896,8828,32259,0.5999999999999999,-42
+48,Bournemouth,Leeds,14:00,2023-04-30,"Vitality Stadium, Bournemouth",10434.0,True,426641,16592,11307,0.0,-84
+49,Fulham,Man City,14:00,2023-04-30,"Craven Cottage, London",24498.0,True,336238,13730,24500,3.0,269
+50,Man Utd,Aston Villa,14:00,2023-04-30,"Old Trafford, Manchester",73592.0,True,135501,5772,74197,1.0,91
+51,Newcastle,Southampton,14:00,2023-04-30,"St. James' Park, Newcastle",52234.0,True,542606,21499,52258,1.5,-161
+52,Liverpool,Spurs,16:30,2023-04-30,"Anfield, Liverpool",53275.0,True,336361,14358,61276,1.5,391
+53,Crystal Palace,West Ham,12:30,2023-04-29,"Selhurst Park, London",25148.0,True,22425,3456,25486,0.2999999999999998,-64
+54,Brentford,Nott'm Forest,15:00,2023-04-29,"Gtech Community Stadium, Brentford",17080.0,True,217626,9315,17250,0.0,-8
+55,Brighton,Wolves,15:00,2023-04-29,"American Express Stadium, Falmer",31584.0,True,301500,12274,31876,0.0,-77
+56,Everton,Newcastle,19:45,2023-04-27,"Goodison Park, Liverpool",39248.0,False,276480,11517,39414,0.0,-110
+57,Southampton,Bournemouth,19:45,2023-04-27,"St. Mary's Stadium, Southampton",30414.0,False,52488,2724,32384,0.5,-148
+58,Spurs,Man Utd,20:15,2023-04-27,"Tottenham Hotspur Stadium, London",61586.0,False,317755,13547,62850,0.8999999999999999,242
+59,Man City,Arsenal,20:00,2023-04-26,"Etihad Stadium, Manchester",53482.0,False,319143,13850,52900,3.0,424
+60,Nott'm Forest,Brighton,19:30,2023-04-26,"The City Ground, Nottingham",28808.0,False,305274,12309,30404,0.0,-68
+61,Chelsea,Brentford,19:45,2023-04-26,"Stamford Bridge, London",39929.0,False,9613,1271,40173,0.0,120
+62,West Ham,Liverpool,19:45,2023-04-26,"London Stadium, London",62473.0,False,367448,15123,62500,2.1,247
+63,Wolves,Crystal Palace,19:30,2023-04-25,"Molineux Stadium, Wolverhampton",30792.0,False,279785,11655,31750,0.375,-61
+64,Aston Villa,Fulham,19:45,2023-04-25,"Villa Park, Birmingham",41046.0,False,200954,8123,42918,3.0,-92
+65,Leeds,Leicester,20:00,2023-04-25,"Elland Road, Leeds",36666.0,False,161780,7080,37608,0.75,-29
+66,Bournemouth,West Ham,14:00,2023-04-23,"Vitality Stadium, Bournemouth",10465.0,True,232869,9559,11307,0.5,-67
+67,Newcastle,Spurs,14:00,2023-04-23,"St. James' Park, Newcastle",52252.0,True,454171,17451,52258,1.7999999999999998,64
+68,Fulham,Leeds,12:30,2023-04-22,"Craven Cottage, London",24356.0,True,332116,14371,24500,3.0,-102
+69,Brentford,Aston Villa,15:00,2023-04-22,"Gtech Community Stadium, Brentford",17098.0,True,195931,7717,17250,1.5,-27
+70,Crystal Palace,Everton,15:00,2023-04-22,"Selhurst Park, London",25202.0,True,400089,16467,25486,1.2,-94
+71,Leicester,Wolves,15:00,2023-04-22,"King Power Stadium, Leicester",32053.0,True,96444,4625,32259,0.375,-9
+72,Liverpool,Nott'm Forest,15:00,2023-04-22,"Anfield, Liverpool",,True,175302,7890,61276,0.0,259
+73,Arsenal,Southampton,20:00,2023-04-21,"Emirates Stadium, London",60175.0,False,146250,7673,60704,0.9,-11
+74,Leeds,Liverpool,20:00,2023-04-17,"Elland Road, Leeds",36657.0,False,118161,5675,37608,2.25,230
+75,West Ham,Arsenal,14:00,2023-04-16,"London Stadium, London",62475.0,True,8805,1885,62500,1.7999999999999998,70
+76,Nott'm Forest,Man Utd,16:30,2023-04-16,"The City Ground, Nottingham",29435.0,True,158802,7282,30404,0.0,110
+77,Chelsea,Brighton,15:00,2023-04-15,"Stamford Bridge, London",40126.0,True,96975,5165,40173,1.8000000000000005,60
+78,Spurs,Bournemouth,15:15,2023-04-15,"Tottenham Hotspur Stadium, London",61369.0,True,204361,9034,62850,1.5,77
+79,Man City,Leicester,17:30,2023-04-15,"Etihad Stadium, Manchester",53329.0,True,176677,8080,52900,1.7999999999999998,342
+80,Aston Villa,Newcastle,12:30,2023-04-15,"Villa Park, Birmingham",42055.0,True,330674,13393,42918,1.0,-87
+81,Everton,Fulham,15:00,2023-04-15,"Goodison Park, Liverpool",39241.0,True,354338,13985,39414,0.0,-115
+82,Southampton,Crystal Palace,15:00,2023-04-15,"St. Mary's Stadium, Southampton",30309.0,True,146168,7297,32384,0.3,-145
+83,Wolves,Brentford,15:00,2023-04-15,"Molineux Stadium, Wolverhampton",30769.0,True,227335,8571,31750,0.0,-17
+84,Leeds,Crystal Palace,14:00,2023-04-09,"Elland Road, Leeds",36427.0,True,345952,15576,37608,0.75,-81
+85,Liverpool,Arsenal,16:30,2023-04-09,"Anfield, Liverpool",53267.0,True,336242,14273,61276,1.7999999999999998,341
+86,Man Utd,Everton,12:30,2023-04-08,"Old Trafford, Manchester",73509.0,True,54596,3024,74197,0.6000000000000001,68
+87,Aston Villa,Nott'm Forest,15:00,2023-04-08,"Villa Park, Birmingham",42076.0,True,80848,3718,42918,0.0,-19
+88,Brentford,Newcastle,15:00,2023-04-08,"Gtech Community Stadium, Brentford",17107.0,True,446015,18571,17250,1.5,-76
+89,Fulham,West Ham,15:00,2023-04-08,"Craven Cottage, London",24491.0,True,22141,3793,24500,2.25,-85
+90,Leicester,Bournemouth,15:00,2023-04-08,"King Power Stadium, Leicester",32094.0,True,292750,11685,32259,0.0,-55
+91,Spurs,Brighton,15:00,2023-04-08,"Tottenham Hotspur Stadium, London",61405.0,True,134310,6015,62850,0.8999999999999999,64
+92,Wolves,Chelsea,15:00,2023-04-08,"Molineux Stadium, Wolverhampton",31614.0,True,235868,9506,31750,0.0,119
+93,Southampton,Man City,17:30,2023-04-08,"St. Mary's Stadium, Southampton",30963.0,True,363860,14510,32384,1.7999999999999998,249
+94,Man Utd,Brentford,20:00,2023-04-05,"Old Trafford, Manchester",73309.0,False,325239,12412,74197,3.0,102
+95,West Ham,Newcastle,20:00,2023-04-05,"London Stadium, London",62470.0,False,454485,17553,62500,0.5999999999999999,-80
+96,Bournemouth,Brighton,19:45,2023-04-04,"Vitality Stadium, Bournemouth",10266.0,False,154458,6761,11307,1.5,-123
+97,Leeds,Nott'm Forest,19:45,2023-04-04,"Elland Road, Leeds",36740.0,False,116666,5781,37608,0.0,-29
+98,Leicester,Aston Villa,19:45,2023-04-04,"King Power Stadium, Leicester",32087.0,False,67280,3118,32259,0.5,-19
+99,Chelsea,Liverpool,20:00,2023-04-04,"Stamford Bridge, London",40093.0,False,355119,14351,40173,0.6000000000000001,387
+100,Everton,Spurs,20:00,2023-04-03,"Goodison Park, Liverpool",39294.0,False,337061,14380,39414,1.2,90
+101,West Ham,Southampton,14:00,2023-04-02,"London Stadium, London",62465.0,True,193251,8467,62500,1.2,-105
+102,Newcastle,Man Utd,16:30,2023-04-02,"St. James' Park, Newcastle",52268.0,True,235149,10243,52258,1.5000000000000002,42
+103,Man City,Liverpool,12:30,2023-04-01,"Etihad Stadium, Manchester",52877.0,True,57665,3251,52900,0.6000000000000001,601
+104,Arsenal,Leeds,15:00,2023-04-01,"Emirates Stadium, London",60283.0,True,308789,13600,60704,2.25,53
+105,Bournemouth,Fulham,15:00,2023-04-01,"Vitality Stadium, Bournemouth",10305.0,True,163541,6916,11307,0.0,-128
+106,Brighton,Brentford,15:00,2023-04-01,"American Express Stadium, Falmer",31493.0,True,118670,4828,31876,3.0,-76
+107,Crystal Palace,Leicester,15:00,2023-04-01,"Selhurst Park, London",25143.0,True,226345,10591,25486,0.0,-52
+108,Nott'm Forest,Wolves,15:00,2023-04-01,"The City Ground, Nottingham",29368.0,True,97421,4917,30404,0.0,-9
+109,Chelsea,Aston Villa,17:30,2023-04-01,"Stamford Bridge, London",40082.0,True,202321,8525,40173,1.5,109
+110,Arsenal,Crystal Palace,14:00,2023-03-19,"Emirates Stadium, London",60247.0,True,20722,4101,60704,0.2999999999999998,30
+111,Aston Villa,Bournemouth,15:00,2023-03-18,"Villa Park, Birmingham",41021.0,True,284541,11150,42918,3.0,-74
+112,Brentford,Leicester,15:00,2023-03-18,"Gtech Community Stadium, Brentford",17006.0,True,175659,7711,17250,3.0,-8
+113,Southampton,Spurs,15:00,2023-03-18,"St. Mary's Stadium, Southampton",30157.0,True,163297,7834,32384,0.5999999999999999,39
+114,Wolves,Leeds,15:00,2023-03-18,"Molineux Stadium, Wolverhampton",31570.0,True,191398,8134,31750,0.75,-38
+115,Chelsea,Everton,17:30,2023-03-18,"Stamford Bridge, London",40025.0,True,355793,14396,40173,0.3,86
+116,Nott'm Forest,Newcastle,20:00,2023-03-17,"The City Ground, Nottingham",29362.0,False,256247,10989,30404,0.0,-68
+117,Brighton,Crystal Palace,19:30,2023-03-15,"American Express Stadium, Falmer",30933.0,False,73614,3996,31876,0.2999999999999998,-120
+118,Southampton,Brentford,19:30,2023-03-15,"St. Mary's Stadium, Southampton",30438.0,False,116543,5064,32384,0.0,-101
+119,Newcastle,Wolves,16:30,2023-03-12,"St. James' Park, Newcastle",52240.0,True,328238,13720,52258,0.375,-77
+120,Fulham,Arsenal,14:00,2023-03-12,"Craven Cottage, London",24426.0,True,16849,2874,24500,2.25,9
+121,Man Utd,Southampton,14:00,2023-03-12,"Old Trafford, Manchester",73439.0,True,357761,14765,74197,1.2000000000000002,17
+122,West Ham,Aston Villa,14:00,2023-03-12,"London Stadium, London",62472.0,True,214577,9280,62500,2.0,-31
+123,Bournemouth,Liverpool,12:30,2023-03-11,"Vitality Stadium, Bournemouth",10536.0,True,421914,16152,11307,3.0,204
+124,Everton,Brentford,15:00,2023-03-11,"Goodison Park, Liverpool",39036.0,True,347271,13193,39414,3.0,-50
+125,Leeds,Brighton,15:00,2023-03-11,"Elland Road, Leeds",36471.0,True,413600,16412,37608,1.5,-97
+126,Leicester,Chelsea,15:00,2023-03-11,"King Power Stadium, Leicester",32170.0,True,183069,8421,32259,0.2999999999999998,128
+127,Spurs,Nott'm Forest,15:00,2023-03-11,"Tottenham Hotspur Stadium, London",61460.0,True,200229,9442,62850,0.0,132
+128,Crystal Palace,Man City,17:30,2023-03-11,"Selhurst Park, London",25844.0,True,381293,15840,25486,0.9,290
+129,Brentford,Fulham,20:00,2023-03-06,"Gtech Community Stadium, Brentford",17025.0,False,7547,995,17250,0.0,-81
+130,Nott'm Forest,Everton,14:00,2023-03-05,"The City Ground, Nottingham",29353.0,True,179011,8253,30404,0.0,-42
+131,Liverpool,Man Utd,16:30,2023-03-05,"Anfield, Liverpool",53001.0,True,53806,2958,61276,1.2,369
+132,Man City,Newcastle,12:30,2023-03-04,"Etihad Stadium, Manchester",53419.0,True,227786,9396,52900,2.1,274
+133,Arsenal,Bournemouth,15:00,2023-03-04,"Emirates Stadium, London",60222.0,True,187517,8891,60704,1.5,27
+134,Aston Villa,Crystal Palace,15:00,2023-03-04,"Villa Park, Birmingham",41893.0,True,246337,10414,42918,0.5,-71
+135,Brighton,West Ham,15:00,2023-03-04,"American Express Stadium, Falmer",31523.0,True,126311,5720,31876,1.2000000000000002,-80
+136,Chelsea,Leeds,15:00,2023-03-04,"Stamford Bridge, London",39905.0,True,332874,14409,40173,2.25,99
+137,Wolves,Spurs,15:00,2023-03-04,"Molineux Stadium, Wolverhampton",31585.0,True,212543,9883,31750,0.375,123
+138,Southampton,Leicester,17:30,2023-03-04,"St. Mary's Stadium, Southampton",30139.0,True,235864,9611,32384,0.9,-93
+139,Liverpool,Wolves,20:00,2023-03-01,"Anfield, Liverpool",53259.0,False,140127,6255,61276,3.0,250
+140,Arsenal,Everton,19:45,2023-03-01,"Emirates Stadium, London",60213.0,False,337666,14390,60704,0.3,40
+141,Spurs,Chelsea,13:30,2023-02-26,"Tottenham Hotspur Stadium, London",61613.0,True,33943,3850,62850,1.5000000000000002,260
+142,Everton,Aston Villa,15:00,2023-02-25,"Goodison Park, Liverpool",39309.0,True,157533,6552,39414,2.0,-61
+143,Leeds,Southampton,15:00,2023-02-25,"Elland Road, Leeds",36641.0,True,401530,16197,37608,0.75,-122
+144,Leicester,Arsenal,15:00,2023-02-25,"King Power Stadium, Leicester",32227.0,True,158560,7766,32259,0.3,82
+145,West Ham,Nott'm Forest,15:00,2023-02-25,"London Stadium, London",62469.0,True,227444,9708,62500,0.0,-12
+146,Bournemouth,Man City,17:30,2023-02-25,"Vitality Stadium, Bournemouth",10481.0,True,403791,15570,11307,3.0,287
+147,Crystal Palace,Liverpool,19:45,2023-02-25,"Selhurst Park, London",25842.0,True,399416,16422,25486,3.0,207
+148,Fulham,Wolves,20:00,2023-02-24,"Craven Cottage, London",24399.0,False,219275,9927,24500,2.25,-82
+149,Man Utd,Leicester,14:00,2023-02-19,"Old Trafford, Manchester",73578.0,True,172443,7744,74197,0.9,110
+150,Spurs,West Ham,16:30,2023-02-19,"Tottenham Hotspur Stadium, London",61476.0,True,19115,1588,62850,0.5999999999999999,120
+151,Aston Villa,Arsenal,12:30,2023-02-18,"Villa Park, Birmingham",42066.0,True,184272,8481,42918,0.0,63
+152,Brentford,Crystal Palace,15:00,2023-02-18,"Gtech Community Stadium, Brentford",17122.0,True,21530,3366,17250,0.0,-60
+153,Brighton,Fulham,15:00,2023-02-18,"American Express Stadium, Falmer",31619.0,True,96097,4885,31876,0.75,-141
+154,Chelsea,Southampton,15:00,2023-02-18,"Stamford Bridge, London",40152.0,True,124592,6121,40173,1.5,35
+155,Everton,Leeds,15:00,2023-02-18,"Goodison Park, Liverpool",39232.0,True,118782,5580,39414,0.75,-71
+156,Nott'm Forest,Man City,15:00,2023-02-18,"The City Ground, Nottingham",29365.0,True,128537,7515,30404,0.0,342
+157,Wolves,Bournemouth,15:00,2023-02-18,"Molineux Stadium, Wolverhampton",31222.0,True,297546,12093,31750,2.25,-64
+158,Newcastle,Liverpool,17:30,2023-02-18,"St. James' Park, Newcastle",52758.0,True,281010,11608,52258,2.1,191
+159,Arsenal,Man City,19:30,2023-02-15,"Emirates Stadium, London",60276.0,False,318869,13763,60704,3.0,424
+160,Liverpool,Everton,20:00,2023-02-13,"Anfield, Liverpool",53027.0,False,2002,336,61276,0.8999999999999999,217
+161,Leeds,Man Utd,14:00,2023-02-12,"Elland Road, Leeds",36919.0,True,70309,4108,37608,2.25,81
+162,Man City,Aston Villa,16:30,2023-02-12,"Etihad Stadium, Manchester",53392.0,True,139735,6108,52900,3.0,323
+163,West Ham,Chelsea,12:30,2023-02-11,"London Stadium, London",62471.0,True,19346,3636,62500,0.0,116
+164,Arsenal,Brentford,15:00,2023-02-11,"Emirates Stadium, London",60254.0,True,24782,2937,60704,0.0,74
+165,Crystal Palace,Brighton,15:00,2023-02-11,"Selhurst Park, London",24827.0,True,73752,3934,25486,0.2999999999999998,-120
+166,Fulham,Nott'm Forest,15:00,2023-02-11,"Craven Cottage, London",24244.0,True,223258,10086,24500,0.0,-73
+167,Leicester,Spurs,15:00,2023-02-11,"King Power Stadium, Leicester",32184.0,True,158679,7852,32259,1.2000000000000002,132
+168,Southampton,Wolves,15:00,2023-02-11,"St. Mary's Stadium, Southampton",29751.0,True,246896,10707,32384,1.5,-102
+169,Bournemouth,Newcastle,17:30,2023-02-11,"Vitality Stadium, Bournemouth",10419.0,True,567608,21982,11307,1.0,-123
+170,Man Utd,Leeds,20:00,2023-02-08,"Old Trafford, Manchester",73456.0,False,70089,4034,74197,2.25,81
+171,Nott'm Forest,Leeds,14:00,2023-02-05,"The City Ground, Nottingham",29363.0,True,115280,5599,30404,0.0,-29
+172,Spurs,Man City,16:30,2023-02-05,"Tottenham Hotspur Stadium, London",61747.0,True,319168,13890,62850,0.3,474
+173,Everton,Arsenal,12:30,2023-02-04,"Goodison Park, Liverpool",39314.0,True,336941,14295,39414,0.3,40
+174,Aston Villa,Leicester,15:00,2023-02-04,"Villa Park, Birmingham",42055.0,True,68935,3158,42918,0.5,-19
+175,Brentford,Southampton,15:00,2023-02-04,"Gtech Community Stadium, Brentford",17051.0,True,118202,5312,17250,0.0,-101
+176,Brighton,Bournemouth,15:00,2023-02-04,"American Express Stadium, Falmer",31600.0,True,156154,6921,31876,1.5,-123
+177,Man Utd,Crystal Palace,15:00,2023-02-04,"Old Trafford, Manchester",73420.0,True,377690,15496,74197,0.5999999999999999,58
+178,Wolves,Liverpool,15:00,2023-02-04,"Molineux Stadium, Wolverhampton",31664.0,True,141006,6312,31750,3.0,250
+179,Newcastle,West Ham,17:30,2023-02-04,"St. James' Park, Newcastle",52256.0,True,454808,17526,52258,0.5999999999999999,-80
+180,Chelsea,Fulham,20:00,2023-02-03,"Stamford Bridge, London",40041.0,False,3102,621,40173,3.0,55
+181,Fulham,Spurs,20:15,2023-01-23,"Craven Cottage, London",24190.0,False,31812,3887,24500,2.25,59
+182,Leeds,Brentford,14:00,2023-01-22,"Elland Road, Leeds",36260.0,True,324704,13191,37608,1.5,-37
+183,Man City,Wolves,14:00,2023-01-22,"Etihad Stadium, Manchester",53282.0,True,123028,5832,52900,1.125,333
+184,Arsenal,Man Utd,16:30,2023-01-22,"Emirates Stadium, London",60325.0,True,317457,13420,60704,0.3,192
+185,Liverpool,Chelsea,12:30,2023-01-21,"Anfield, Liverpool",53126.0,True,355105,14106,61276,0.6000000000000001,387
+186,Bournemouth,Nott'm Forest,15:00,2023-01-21,"Vitality Stadium, Bournemouth",10248.0,True,317782,12306,11307,0.0,-55
+187,Leicester,Brighton,15:00,2023-01-21,"King Power Stadium, Leicester",32056.0,True,263432,10706,32259,1.5,-68
+188,Southampton,Aston Villa,15:00,2023-01-21,"St. Mary's Stadium, Southampton",30158.0,True,229184,9267,32384,1.0,-112
+189,West Ham,Everton,15:00,2023-01-21,"London Stadium, London",62470.0,True,368121,15167,62500,0.3,-54
+190,Crystal Palace,Newcastle,17:30,2023-01-21,"Selhurst Park, London",25350.0,True,499231,20272,25486,0.3,-120
+191,Man City,Spurs,20:00,2023-01-19,"Etihad Stadium, Manchester",53088.0,False,319263,13936,52900,0.3,474
+192,Crystal Palace,Man Utd,20:00,2023-01-18,"Selhurst Park, London",23343.0,False,379880,15497,25486,0.5999999999999999,58
+193,Chelsea,Crystal Palace,14:00,2023-01-15,"Stamford Bridge, London",40075.0,True,13906,2453,40173,2.4000000000000004,76
+194,Newcastle,Fulham,14:00,2023-01-15,"St. James' Park, Newcastle",52247.0,True,450625,19195,52258,1.5,-141
+195,Spurs,Arsenal,16:30,2023-01-15,"Tottenham Hotspur Stadium, London",61870.0,True,7261,1458,62850,0.0,214
+196,Brighton,Liverpool,15:00,2023-01-14,"American Express Stadium, Falmer",31645.0,True,436586,16660,31876,1.7999999999999998,191
+197,Everton,Southampton,15:00,2023-01-14,"Goodison Park, Liverpool",39305.0,True,379793,15545,39414,0.0,-135
+198,Nott'm Forest,Leicester,15:00,2023-01-14,"The City Ground, Nottingham",29301.0,True,53454,2978,30404,0.0,0
+199,Brentford,Bournemouth,17:30,2023-01-14,"Gtech Community Stadium, Brentford",17031.0,True,159469,6530,17250,0.0,-63
+200,Man Utd,Man City,12:30,2023-01-14,"Old Trafford, Manchester",75546.0,True,6011,638,74197,0.3,452
+201,Wolves,West Ham,15:00,2023-01-14,"Molineux Stadium, Wolverhampton",31511.0,True,242183,10548,31750,0.75,-21
+202,Aston Villa,Leeds,20:00,2023-01-13,"Villa Park, Birmingham",42008.0,False,189706,8003,42918,0.75,-48
+203,Fulham,Chelsea,20:00,2023-01-12,"Craven Cottage, London",24460.0,False,3209,746,24500,3.0,55
+204,Chelsea,Man City,20:00,2023-01-05,"Stamford Bridge, London",39998.0,False,336997,13768,40173,1.2000000000000002,470
+205,Southampton,Nott'm Forest,19:30,2023-01-04,"St. Mary's Stadium, Southampton",30150.0,False,277851,11247,32384,0.0,-93
+206,Leeds,West Ham,19:45,2023-01-04,"Elland Road, Leeds",36173.0,False,322665,12858,37608,1.5,-41
+207,Aston Villa,Wolves,20:00,2023-01-04,"Villa Park, Birmingham",39978.0,False,35449,2104,42918,1.5,-28
+208,Crystal Palace,Spurs,20:00,2023-01-04,"Selhurst Park, London",25132.0,False,43059,4547,25486,1.7999999999999998,80
+209,Arsenal,Newcastle,19:45,2023-01-03,"Emirates Stadium, London",60319.0,False,439620,18191,60704,1.7999999999999998,14
+210,Everton,Brighton,19:45,2023-01-03,"Goodison Park, Liverpool",,False,436167,16414,39414,0.5999999999999999,-110
+211,Leicester,Fulham,19:45,2023-01-03,"King Power Stadium, Leicester",30813.0,False,181603,8278,32259,0.75,-73
+212,Man Utd,Bournemouth,20:00,2023-01-03,"Old Trafford, Manchester",73322.0,False,399028,15982,74197,2.0,55
+213,Brentford,Liverpool,17:30,2023-01-02,"Gtech Community Stadium, Brentford",17163.0,False,348730,13542,17250,1.5,251
+214,Spurs,Aston Villa,14:00,2023-01-01,"Tottenham Hotspur Stadium, London",61651.0,True,184420,8630,62850,2.0,113
+215,Nott'm Forest,Chelsea,16:30,2023-01-01,"The City Ground, Nottingham",29229.0,True,224912,10024,30404,0.0,128
+216,Bournemouth,Crystal Palace,15:00,2022-12-31,"Vitality Stadium, Bournemouth",9972.0,True,186100,8356,11307,1.0,-107
+217,Fulham,Southampton,15:00,2022-12-31,"Craven Cottage, London",24344.0,True,123834,6083,24500,0.75,-166
+218,Man City,Everton,15:00,2022-12-31,"Etihad Stadium, Manchester",53444.0,True,58339,3296,52900,2.7,300
+219,Brighton,Arsenal,17:30,2022-12-31,"American Express Stadium, Falmer",31647.0,True,133875,7107,31876,0.3,14
+220,Wolves,Man Utd,12:30,2022-12-31,"Molineux Stadium, Wolverhampton",31658.0,True,121471,5386,31750,0.375,101
+221,Newcastle,Leeds,15:00,2022-12-31,"St. James' Park, Newcastle",52211.0,True,165810,6746,52258,0.75,-97
+222,West Ham,Brentford,19:45,2022-12-30,"London Stadium, London",62467.0,False,45031,4066,62500,3.0,-20
+223,Liverpool,Leicester,20:00,2022-12-30,"Anfield, Liverpool",53343.0,False,193775,8502,61276,1.5000000000000002,259
+224,Leeds,Man City,20:00,2022-12-28,"Elland Road, Leeds",36889.0,False,64510,3418,37608,0.75,313
+225,Chelsea,Bournemouth,17:30,2022-12-27,"Stamford Bridge, London",40046.0,False,165859,7339,40173,0.5,73
+226,Man Utd,Nott'm Forest,20:00,2022-12-27,"Old Trafford, Manchester",73608.0,False,153970,7132,74197,0.0,110
+227,Brentford,Spurs,12:30,2022-12-26,"Gtech Community Stadium, Brentford",17137.0,False,27903,3097,17250,1.5,124
+228,Crystal Palace,Fulham,15:00,2022-12-26,"Selhurst Park, London",25176.0,False,15751,2733,25486,2.25,-125
+229,Everton,Wolves,15:00,2022-12-26,"Goodison Park, Liverpool",39252.0,False,140826,6277,39414,0.375,-51
+230,Leicester,Newcastle,15:00,2022-12-26,"King Power Stadium, Leicester",32185.0,False,302933,12556,32259,0.6000000000000001,-68
+231,Southampton,Brighton,15:00,2022-12-26,"St. Mary's Stadium, Southampton",31010.0,False,105740,5251,32384,0.6,-161
+232,Aston Villa,Liverpool,17:30,2022-12-26,"Villa Park, Birmingham",42085.0,False,158267,6723,42918,2.0,240
+233,Arsenal,West Ham,20:00,2022-12-26,"Emirates Stadium, London",60125.0,False,8705,1980,60704,1.7999999999999998,70
+234,Brighton,Aston Villa,14:00,2022-11-13,"American Express Stadium, Falmer",31581.0,True,283788,10835,31876,1.0,-87
+235,Fulham,Man Utd,16:30,2022-11-13,"Craven Cottage, London",24246.0,True,334826,13387,24500,2.25,37
+236,Bournemouth,Everton,15:00,2022-11-12,"Vitality Stadium, Bournemouth",10382.0,True,422587,16197,11307,0.5,-97
+237,Liverpool,Southampton,15:00,2022-11-12,"Anfield, Liverpool",53331.0,True,379093,15523,61276,2.4000000000000004,166
+238,Newcastle,Chelsea,17:30,2022-11-12,"St. James' Park, Newcastle",52264.0,True,453627,19286,52258,1.7999999999999998,60
+239,Wolves,Arsenal,19:45,2022-11-12,"Molineux Stadium, Wolverhampton",34624.0,True,212424,9798,31750,0.0,73
+240,Man City,Brentford,12:30,2022-11-12,"Etihad Stadium, Manchester",52786.0,True,329473,12748,52900,3.0,334
+241,Nott'm Forest,Crystal Palace,15:00,2022-11-12,"The City Ground, Nottingham",29045.0,True,268829,12172,30404,0.0,-52
+242,Spurs,Leeds,15:00,2022-11-12,"Tottenham Hotspur Stadium, London",61667.0,True,321851,12824,62850,1.5,103
+243,West Ham,Leicester,15:00,2022-11-12,"London Stadium, London",62459.0,True,188419,8487,62500,0.6000000000000001,-12
+244,Chelsea,Arsenal,12:00,2022-11-06,"Stamford Bridge, London",40142.0,True,12697,2720,40173,0.3,210
+245,Aston Villa,Man Utd,14:00,2022-11-06,"Villa Park, Birmingham",42058.0,True,138732,5797,42918,1.0,91
+246,Southampton,Newcastle,14:00,2022-11-06,"St. Mary's Stadium, Southampton",30402.0,True,527676,20922,32384,1.5,-161
+247,West Ham,Crystal Palace,14:00,2022-11-06,"London Stadium, London",62451.0,True,23457,3247,62500,0.2999999999999998,-64
+248,Spurs,Liverpool,16:30,2022-11-06,"Tottenham Hotspur Stadium, London",62008.0,True,337290,14472,62850,1.5,391
+249,Leeds,Bournemouth,15:00,2022-11-05,"Elland Road, Leeds",36304.0,True,442797,17414,37608,0.0,-84
+250,Man City,Fulham,15:00,2022-11-05,"Etihad Stadium, Manchester",52395.0,True,336540,13540,52900,3.0,269
+251,Nott'm Forest,Brentford,15:00,2022-11-05,"The City Ground, Nottingham",28869.0,True,216378,9088,30404,0.0,-8
+252,Wolves,Brighton,15:00,2022-11-05,"Molineux Stadium, Wolverhampton",30732.0,True,316231,11792,31750,0.0,-77
+253,Everton,Leicester,17:30,2022-11-05,"Goodison Park, Liverpool",39206.0,True,194474,8524,39414,0.5999999999999999,-42
+254,Arsenal,Nott'm Forest,14:00,2022-10-30,"Emirates Stadium, London",60263.0,True,199931,9315,60704,0.0,82
+255,Man Utd,West Ham,16:15,2022-10-30,"Old Trafford, Manchester",73682.0,True,344669,14265,74197,1.2,98
+256,Bournemouth,Spurs,15:00,2022-10-29,"Vitality Stadium, Bournemouth",10430.0,True,203229,8894,11307,1.5,77
+257,Brentford,Wolves,15:00,2022-10-29,"Gtech Community Stadium, Brentford",17051.0,True,213643,9156,17250,0.0,-17
+258,Fulham,Everton,17:30,2022-10-29,"Craven Cottage, London",23534.0,True,355034,14357,24500,0.0,-115
+259,Liverpool,Leeds,19:45,2022-10-29,"Anfield, Liverpool",53274.0,True,118083,5558,61276,2.25,230
+260,Leicester,Man City,12:30,2022-10-29,"King Power Stadium, Leicester",32223.0,True,179100,8201,32259,1.7999999999999998,342
+261,Brighton,Chelsea,15:00,2022-10-29,"American Express Stadium, Falmer",31746.0,True,97201,5245,31876,1.8000000000000005,60
+262,Crystal Palace,Southampton,15:00,2022-10-29,"Selhurst Park, London",25130.0,True,146388,7349,25486,0.3,-145
+263,Newcastle,Aston Villa,15:00,2022-10-29,"St. James' Park, Newcastle",52233.0,True,330254,13215,52258,1.0,-87
+264,West Ham,Bournemouth,20:00,2022-10-24,"London Stadium, London",62447.0,False,234518,9684,62500,0.5,-67
+265,Aston Villa,Brentford,14:00,2022-10-23,"Villa Park, Birmingham",41693.0,True,193887,7330,42918,1.5,-27
+266,Leeds,Fulham,14:00,2022-10-23,"Elland Road, Leeds",36447.0,True,331771,13983,37608,3.0,-102
+267,Southampton,Arsenal,14:00,2022-10-23,"St. Mary's Stadium, Southampton",31145.0,True,135457,7869,32384,0.9,-11
+268,Wolves,Leicester,14:00,2022-10-23,"Molineux Stadium, Wolverhampton",31425.0,True,97086,4474,31750,0.375,-9
+269,Spurs,Newcastle,16:30,2022-10-23,"Tottenham Hotspur Stadium, London",61726.0,True,453853,17476,62850,1.7999999999999998,64
+270,Nott'm Forest,Liverpool,12:30,2022-10-22,"The City Ground, Nottingham",29245.0,True,178337,8208,30404,0.0,259
+271,Everton,Crystal Palace,15:00,2022-10-22,"Goodison Park, Liverpool",38939.0,True,399721,16277,39414,1.2,-94
+272,Man City,Brighton,15:00,2022-10-22,"Etihad Stadium, Manchester",53223.0,True,418369,15969,52900,2.4000000000000004,274
+273,Chelsea,Man Utd,17:30,2022-10-22,"Stamford Bridge, London",39503.0,True,335584,13425,40173,0.6,238
+274,Fulham,Aston Villa,19:30,2022-10-20,"Craven Cottage, London",23508.0,False,201563,8487,24500,3.0,-92
+275,Leicester,Leeds,20:15,2022-10-20,"King Power Stadium, Leicester",30814.0,False,161966,7166,32259,0.75,-29
+276,Bournemouth,Southampton,19:30,2022-10-19,"Vitality Stadium, Bournemouth",10405.0,False,50882,2519,11307,0.5,-148
+277,Brentford,Chelsea,19:30,2022-10-19,"Gtech Community Stadium, Brentford",17118.0,False,9014,1138,17250,0.0,120
+278,Liverpool,West Ham,19:30,2022-10-19,"Anfield, Liverpool",53346.0,False,366001,15023,61276,2.1,247
+279,Man Utd,Spurs,20:15,2022-10-19,"Old Trafford, Manchester",73677.0,False,315029,13600,74197,0.8999999999999999,242
+280,Newcastle,Everton,19:30,2022-10-19,"St. James' Park, Newcastle",52247.0,False,275874,11425,52258,0.0,-110
+281,Brighton,Nott'm Forest,19:30,2022-10-18,"American Express Stadium, Falmer",31463.0,False,305483,12434,31876,0.0,-68
+282,Crystal Palace,Wolves,20:15,2022-10-18,"Selhurst Park, London",25125.0,False,264329,12036,25486,0.375,-61
+283,Aston Villa,Chelsea,14:00,2022-10-16,"Villa Park, Birmingham",41754.0,True,202420,8266,42918,1.5,109
+284,Leeds,Arsenal,14:00,2022-10-16,"Elland Road, Leeds",36700.0,True,308728,13471,37608,2.25,53
+285,Man Utd,Newcastle,14:00,2022-10-16,"Old Trafford, Manchester",73726.0,True,234629,10091,74197,1.5000000000000002,42
+286,Southampton,West Ham,14:00,2022-10-16,"St. Mary's Stadium, Southampton",29159.0,True,192937,8499,32384,1.2,-105
+287,Liverpool,Man City,16:30,2022-10-16,"Anfield, Liverpool",53286.0,True,57458,3131,61276,0.6000000000000001,601
+288,Leicester,Crystal Palace,12:30,2022-10-15,"King Power Stadium, Leicester",31298.0,True,226986,10569,32259,0.0,-52
+289,Fulham,Bournemouth,15:00,2022-10-15,"Craven Cottage, London",22913.0,True,165101,7300,24500,0.0,-128
+290,Wolves,Nott'm Forest,15:00,2022-10-15,"Molineux Stadium, Wolverhampton",31554.0,True,97628,4862,31750,0.0,-9
+291,Spurs,Everton,17:30,2022-10-15,"Tottenham Hotspur Stadium, London",61812.0,True,337964,14517,62850,1.2,90
+292,Brentford,Brighton,20:00,2022-10-14,"Gtech Community Stadium, Brentford",17016.0,False,120553,4978,17250,3.0,-76
+293,Nott'm Forest,Aston Villa,20:00,2022-10-10,"The City Ground, Nottingham",29208.0,False,80853,3810,30404,0.0,-19
+294,Crystal Palace,Leeds,14:00,2022-10-09,"Selhurst Park, London",25042.0,True,367230,15620,25486,0.75,-81
+295,West Ham,Fulham,14:00,2022-10-09,"London Stadium, London",62454.0,True,21778,4032,62500,2.25,-85
+296,Arsenal,Liverpool,16:30,2022-10-09,"Emirates Stadium, London",59968.0,True,336992,14345,60704,1.7999999999999998,341
+297,Everton,Man Utd,19:00,2022-10-09,"Goodison Park, Liverpool",39258.0,True,54506,2979,39414,0.6000000000000001,68
+298,Bournemouth,Leicester,15:00,2022-10-08,"Vitality Stadium, Bournemouth",10272.0,True,275795,10671,11307,0.0,-55
+299,Brighton,Spurs,17:30,2022-10-08,"American Express Stadium, Falmer",31498.0,True,134216,6018,31876,0.8999999999999999,64
+300,Chelsea,Wolves,15:00,2022-10-08,"Stamford Bridge, London",39940.0,True,220033,9965,40173,0.0,119
+301,Man City,Southampton,15:00,2022-10-08,"Etihad Stadium, Manchester",53365.0,True,361995,15100,52900,1.7999999999999998,249
+302,Newcastle,Brentford,15:00,2022-10-08,"St. James' Park, Newcastle",52067.0,True,465780,18493,52258,1.5,-76
+303,Leicester,Nott'm Forest,20:00,2022-10-03,"King Power Stadium, Leicester",32202.0,False,53107,2880,32259,0.0,0
+304,Man City,Man Utd,14:00,2022-10-02,"Etihad Stadium, Manchester",53475.0,True,6366,742,52900,0.3,452
+305,Leeds,Aston Villa,16:30,2022-10-02,"Elland Road, Leeds",36582.0,True,189178,7913,37608,0.75,-48
+306,Arsenal,Spurs,12:30,2022-10-01,"Emirates Stadium, London",60278.0,True,7291,1455,60704,0.0,214
+307,Bournemouth,Brentford,15:00,2022-10-01,"Vitality Stadium, Bournemouth",10126.0,True,156475,6124,11307,0.0,-63
+308,Crystal Palace,Chelsea,15:00,2022-10-01,"Selhurst Park, London",25198.0,True,14262,2582,25486,2.4000000000000004,76
+309,Fulham,Newcastle,15:00,2022-10-01,"Craven Cottage, London",22913.0,True,449924,19361,24500,1.5,-141
+310,Liverpool,Brighton,15:00,2022-10-01,"Anfield, Liverpool",53320.0,True,435468,16392,61276,1.7999999999999998,191
+311,Southampton,Everton,15:00,2022-10-01,"St. Mary's Stadium, Southampton",30510.0,True,382656,15138,32384,0.0,-135
+312,West Ham,Wolves,17:30,2022-10-01,"London Stadium, London",62444.0,True,243741,10788,62500,0.75,-21
+313,Brentford,Arsenal,12:00,2022-09-18,"Gtech Community Stadium, Brentford",17122.0,True,19374,2941,17250,0.0,74
+314,Everton,West Ham,14:15,2022-09-18,"Goodison Park, Liverpool",39298.0,True,366701,15045,39414,0.3,-54
+315,Wolves,Man City,12:30,2022-09-17,"Molineux Stadium, Wolverhampton",31578.0,True,122884,5730,31750,1.125,333
+316,Newcastle,Bournemouth,15:00,2022-09-17,"St. James' Park, Newcastle",52238.0,True,583873,22717,52258,1.0,-123
+317,Spurs,Leicester,17:30,2022-09-17,"Tottenham Hotspur Stadium, London",61450.0,True,158261,7837,62850,1.2000000000000002,132
+318,Aston Villa,Southampton,20:00,2022-09-16,"Villa Park, Birmingham",40758.0,False,243274,9932,42918,1.0,-112
+319,Nott'm Forest,Fulham,20:00,2022-09-16,"The City Ground, Nottingham",28654.0,False,223445,9880,30404,0.0,-73
+320,Brighton,Leicester,14:00,2022-09-04,"American Express Stadium, Falmer",31185.0,True,263516,10829,31876,1.5,-68
+321,Man Utd,Arsenal,16:30,2022-09-04,"Old Trafford, Manchester",73431.0,True,314910,13514,74197,0.3,192
+322,Everton,Liverpool,12:30,2022-09-03,"Goodison Park, Liverpool",39240.0,True,1977,331,39414,0.8999999999999999,217
+323,Brentford,Leeds,15:00,2022-09-03,"Gtech Community Stadium, Brentford",,True,326485,13601,17250,1.5,-37
+324,Chelsea,West Ham,15:00,2022-09-03,"Stamford Bridge, London",39923.0,True,19308,3318,40173,0.0,116
+325,Newcastle,Crystal Palace,15:00,2022-09-03,"St. James' Park, Newcastle",51863.0,True,478095,20244,52258,0.3,-120
+326,Nott'm Forest,Bournemouth,15:00,2022-09-03,"The City Ground, Nottingham",28720.0,True,334471,13312,30404,0.0,-55
+327,Spurs,Fulham,15:00,2022-09-03,"Tottenham Hotspur Stadium, London",61641.0,True,30941,3758,62850,2.25,59
+328,Wolves,Southampton,15:00,2022-09-03,"Molineux Stadium, Wolverhampton",30546.0,True,256279,10875,31750,1.5,-102
+329,Aston Villa,Man City,17:30,2022-09-03,"Villa Park, Birmingham",41830.0,True,140145,6141,42918,3.0,323
+330,Leicester,Man Utd,20:00,2022-09-01,"King Power Stadium, Leicester",32226.0,False,177687,7858,32259,0.9,110
+331,Arsenal,Aston Villa,19:30,2022-08-31,"Emirates Stadium, London",60012.0,False,184122,8503,60704,0.0,63
+332,Bournemouth,Wolves,19:30,2022-08-31,"Vitality Stadium, Bournemouth",10113.0,False,286828,11767,11307,2.25,-64
+333,Man City,Nott'm Forest,19:30,2022-08-31,"Etihad Stadium, Manchester",53409.0,False,158204,7468,52900,0.0,342
+334,West Ham,Spurs,19:45,2022-08-31,"London Stadium, London",62450.0,False,19300,1600,62500,0.5999999999999999,120
+335,Liverpool,Newcastle,20:00,2022-08-31,"Anfield, Liverpool",53316.0,False,282623,11616,61276,2.1,191
+336,Crystal Palace,Brentford,19:30,2022-08-30,"Selhurst Park, London",25043.0,False,22446,3513,25486,0.0,-60
+337,Fulham,Brighton,19:30,2022-08-30,"Craven Cottage, London",22224.0,False,95951,4922,24500,0.75,-141
+338,Southampton,Chelsea,19:45,2022-08-30,"St. Mary's Stadium, Southampton",,False,125076,6000,32384,1.5,35
+339,Leeds,Everton,20:00,2022-08-30,"Elland Road, Leeds",36338.0,False,118835,5720,37608,0.75,-71
+340,Aston Villa,West Ham,14:00,2022-08-28,"Villa Park, Birmingham",41796.0,True,214031,9231,42918,2.0,-31
+341,Wolves,Newcastle,14:00,2022-08-28,"Molineux Stadium, Wolverhampton",31311.0,True,328956,13895,31750,0.375,-77
+342,Nott'm Forest,Spurs,16:30,2022-08-28,"The City Ground, Nottingham",29296.0,True,200522,9454,30404,0.0,132
+343,Southampton,Man Utd,12:30,2022-08-27,"St. Mary's Stadium, Southampton",31196.0,True,362447,14167,32384,1.2000000000000002,17
+344,Brentford,Everton,15:00,2022-08-27,"Gtech Community Stadium, Brentford",17009.0,True,349403,13587,17250,3.0,-50
+345,Brighton,Leeds,15:00,2022-08-27,"American Express Stadium, Falmer",30953.0,True,414341,16719,31876,1.5,-97
+346,Chelsea,Leicester,15:00,2022-08-27,"Stamford Bridge, London",39953.0,True,182049,8519,40173,0.2999999999999998,128
+347,Liverpool,Bournemouth,15:00,2022-08-27,"Anfield, Liverpool",53328.0,True,420361,16741,61276,3.0,204
+348,Man City,Crystal Palace,15:00,2022-08-27,"Etihad Stadium, Manchester",53112.0,True,381923,15832,52900,0.9,290
+349,Arsenal,Fulham,17:30,2022-08-27,"Emirates Stadium, London",60164.0,True,19110,3205,60704,2.25,9
+350,Man Utd,Liverpool,20:00,2022-08-22,"Old Trafford, Manchester",,False,53923,2979,74197,1.2,369
+351,Leeds,Chelsea,14:00,2022-08-21,"Elland Road, Leeds",36372.0,True,333238,14126,37608,2.25,99
+352,West Ham,Brighton,14:00,2022-08-21,"London Stadium, London",62449.0,True,117979,5391,62500,1.2000000000000002,-80
+353,Newcastle,Man City,16:30,2022-08-21,"St. James' Park, Newcastle",52258.0,True,229351,9553,52258,2.1,274
+354,Spurs,Wolves,12:30,2022-08-20,"Tottenham Hotspur Stadium, London",61298.0,True,213584,10137,62850,0.375,123
+355,Crystal Palace,Aston Villa,15:00,2022-08-20,"Selhurst Park, London",22012.0,True,246617,10597,25486,0.5,-71
+356,Everton,Nott'm Forest,15:00,2022-08-20,"Goodison Park, Liverpool",39271.0,True,176002,7912,39414,0.0,-42
+357,Fulham,Brentford,15:00,2022-08-20,"Craven Cottage, London",21798.0,True,8855,1233,24500,0.0,-81
+358,Leicester,Southampton,15:00,2022-08-20,"King Power Stadium, Leicester",30850.0,True,251483,10467,32259,0.9,-93
+359,Bournemouth,Arsenal,17:30,2022-08-20,"Vitality Stadium, Bournemouth",10423.0,True,175389,8928,11307,1.5,27
+360,Liverpool,Crystal Palace,20:00,2022-08-15,"Anfield, Liverpool",52970.0,False,399022,16255,61276,3.0,207
+361,Nott'm Forest,West Ham,14:00,2022-08-14,"The City Ground, Nottingham",29281.0,True,227322,9820,30404,0.0,-12
+362,Chelsea,Spurs,16:30,2022-08-14,"Stamford Bridge, London",39946.0,True,18446,3840,40173,1.5000000000000002,260
+363,Aston Villa,Everton,12:30,2022-08-13,"Villa Park, Birmingham",41883.0,True,158941,6768,42918,2.0,-61
+364,Arsenal,Leicester,15:00,2022-08-13,"Emirates Stadium, London",60033.0,True,157963,7710,60704,0.3,82
+365,Brighton,Newcastle,15:00,2022-08-13,"American Express Stadium, Falmer",31552.0,True,559168,21242,31876,0.8999999999999999,-136
+366,Man City,Bournemouth,15:00,2022-08-13,"Etihad Stadium, Manchester",53453.0,True,403262,16318,52900,3.0,287
+367,Southampton,Leeds,15:00,2022-08-13,"St. Mary's Stadium, Southampton",30815.0,True,386709,15532,32384,0.75,-122
+368,Wolves,Fulham,15:00,2022-08-13,"Molineux Stadium, Wolverhampton",31178.0,True,234401,9363,31750,2.25,-82
+369,Brentford,Man Utd,17:30,2022-08-13,"Gtech Community Stadium, Brentford",17051.0,True,329194,12617,17250,3.0,102
+370,Leicester,Brentford,,2022-08-07,"King Power Stadium, Leicester",31794.0,True,174536,7485,32259,3.0,-8
+371,Man Utd,Brighton,14:00,2022-08-07,"Old Trafford, Manchester",73711.0,True,414135,15633,74197,1.2000000000000002,42
+372,West Ham,Man City,16:30,2022-08-07,"London Stadium, London",62443.0,True,349325,14540,62500,2.4,330
+373,Fulham,Liverpool,12:30,2022-08-06,"Craven Cottage, London",25000.0,True,354361,14312,24500,0.75,186
+374,Bournemouth,Aston Villa,15:00,2022-08-06,"Vitality Stadium, Bournemouth",10000.0,True,269116,10327,11307,3.0,-74
+375,Leeds,Wolves,15:00,2022-08-06,"Elland Road, Leeds",36347.0,True,191365,8183,37608,0.75,-38
+376,Newcastle,Nott'm Forest,,2022-08-06,"St. James' Park, Newcastle",52245.0,True,257742,11083,52258,0.0,-68
+377,Spurs,Southampton,,2022-08-06,"Tottenham Hotspur Stadium, London",61732.0,True,163094,7816,62850,0.5999999999999999,39
+378,Everton,Chelsea,,2022-08-06,"Goodison Park, Liverpool",39254.0,True,355805,14128,39414,0.3,86
+379,Crystal Palace,Arsenal,20:00,2022-08-05,"Selhurst Park, London",25286.0,False,20588,4110,25486,0.2999999999999998,30

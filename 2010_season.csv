@@ -1,0 +1,381 @@
+,Home Team,Away Team,KO Time,Match Date,Stadium,Attendance,Weekend,Distance between stadiums,Travel duration between stadiums,Capacity,AP Diff,5Y GD
+0,Aston Villa,West Ham,15:00,2010-08-14,"Villa Park, Birmingham",36604.0,True,214031,9231,42918,0.0,-29
+1,Blackburn,Everton,15:00,2010-08-14,"Ewood Park, Blackburn",25869.0,True,61654,3217,31367,1.2,27
+2,Bolton,Fulham,15:00,2010-08-14,"Macron Stadium, Bolton",20352.0,True,358432,13625,28723,0.6000000000000001,-108
+3,Chelsea,West Brom,17:30,2010-08-14,"Stamford Bridge, London",41589.0,True,209349,8403,40173,3.0,186
+4,Sunderland,Birmingham,15:00,2010-08-14,"Stadium of Light, Sunderland",38390.0,True,323922,13296,48707,0.5,-141
+5,Spurs,Man City,12:45,2010-08-14,"White Hart Lane, London",35928.0,True,319168,13890,36284,2.4000000000000004,57
+6,Wigan,Blackpool,15:00,2010-08-14,"DW Stadium, Wigan",16152.0,True,59216,2779,25138,0.0,-99
+7,Wolves,Stoke,15:00,2010-08-14,"Molineux Stadium, Wolverhampton",27850.0,True,53636,2730,31750,0.0,-55
+8,Liverpool,Arsenal,16:00,2010-08-15,"Anfield, Liverpool",44722.0,True,336242,14273,61276,0.6000000000000001,358
+9,Man Utd,Newcastle,20:00,2010-08-16,"Old Trafford, Manchester",75221.0,False,234629,10091,74197,2.25,211
+10,Arsenal,Blackpool,15:00,2010-08-21,"Emirates Stadium, London",60032.0,True,380573,15607,60704,0.0,181
+11,Birmingham,Blackburn,15:00,2010-08-21,"St Andrews, Birmingham",21394.0,True,180745,7400,30079,0.0,-72
+12,Everton,Wolves,15:00,2010-08-21,"Goodison Park, Liverpool",37767.0,True,140826,6277,39414,0.0,28
+13,Stoke,Spurs,15:00,2010-08-21,"Britannia Stadium, Stoke",27243.0,True,248816,10923,27500,0.0,18
+14,West Brom,Sunderland,15:00,2010-08-21,"The Hawthorns, West Bromwich",23624.0,True,331740,13594,26445,0.75,-152
+15,West Ham,Bolton,15:00,2010-08-21,"Boleyn Ground, London",32533.0,True,370018,14681,35345,2.1,-109
+16,Wigan,Chelsea,17:15,2010-08-21,"DW Stadium, Wigan",14476.0,True,342047,13555,25138,2.1,145
+17,Fulham,Man Utd,16:00,2010-08-22,"Craven Cottage, London",25643.0,True,334826,13387,24500,1.7999999999999998,198
+18,Newcastle,Aston Villa,13:30,2010-08-22,"Sports Direct Arena, Newcastle",43546.0,True,330254,13215,52258,0.0,-15
+19,Man City,Liverpool,20:00,2010-08-23,"Etihad Stadium, Manchester",47087.0,False,57665,3251,52900,1.5,185
+20,Blackburn,Arsenal,12:45,2010-08-28,"Ewood Park, Blackburn",25059.0,True,357657,14817,31367,1.5000000000000002,156
+21,Blackpool,Fulham,15:00,2010-08-28,"Bloomfield Road, Blackpool",15529.0,True,397860,15244,16220,0.0,-56
+22,Chelsea,Stoke,15:00,2010-08-28,"Stamford Bridge, London",40931.0,True,267749,10769,40173,3.0,213
+23,Man Utd,West Ham,17:30,2010-08-28,"Old Trafford, Manchester",75061.0,True,344669,14265,74197,1.2000000000000002,197
+24,Spurs,Wigan,15:00,2010-08-28,"White Hart Lane, London",35101.0,True,323846,13941,36284,1.2,-50
+25,Wolves,Newcastle,15:00,2010-08-28,"Molineux Stadium, Wolverhampton",27745.0,True,328956,13895,31750,0.0,-67
+26,Aston Villa,Everton,16:00,2010-08-29,"Villa Park, Birmingham",34725.0,True,158941,6768,42918,0.8999999999999999,80
+27,Bolton,Birmingham,13:30,2010-08-29,"Macron Stadium, Bolton",18139.0,True,164829,6513,28723,1.0,-99
+28,Liverpool,West Brom,15:00,2010-08-29,"Anfield, Liverpool",41194.0,True,150375,6220,61276,3.0,119
+29,Sunderland,Man City,15:00,2010-08-29,"Stadium of Light, Sunderland",38610.0,True,219816,9314,48707,2.625,-86
+30,Arsenal,Bolton,15:00,2010-09-11,"Emirates Stadium, London",59876.0,True,339562,13903,60704,1.5000000000000002,129
+31,Everton,Man Utd,12:45,2010-09-11,"Goodison Park, Liverpool",36556.0,True,54506,2979,39414,1.7999999999999998,306
+32,Fulham,Wolves,15:00,2010-09-11,"Craven Cottage, London",25280.0,True,219275,9927,24500,1.5,-80
+33,Man City,Blackburn,15:00,2010-09-11,"Etihad Stadium, Manchester",44246.0,True,43511,2705,52900,0.3,-17
+34,Newcastle,Blackpool,15:00,2010-09-11,"Sports Direct Arena, Newcastle",49597.0,True,241196,9634,52258,0.0,-43
+35,West Brom,Spurs,15:00,2010-09-11,"The Hawthorns, West Bromwich",23642.0,True,194992,8925,26445,0.0,-9
+36,West Ham,Chelsea,15:00,2010-09-11,"Boleyn Ground, London",33014.0,True,19346,3636,35345,2.4,187
+37,Wigan,Sunderland,15:00,2010-09-11,"DW Stadium, Wigan",15844.0,True,245044,10254,25138,1.5,-193
+38,Birmingham,Liverpool,16:00,2010-09-12,"St Andrews, Birmingham",27333.0,True,160641,6989,30079,0.0,130
+39,Stoke,Aston Villa,20:00,2010-09-13,"Britannia Stadium, Stoke",25899.0,False,71136,3082,27500,0.0,-3
+40,Aston Villa,Bolton,15:00,2010-09-18,"Villa Park, Birmingham",34655.0,True,160837,6281,42918,0.8999999999999999,-24
+41,Blackburn,Fulham,15:00,2010-09-18,"Ewood Park, Blackburn",23759.0,True,375053,14508,31367,0.9,-81
+42,Everton,Newcastle,15:00,2010-09-18,"Goodison Park, Liverpool",38019.0,True,276480,11517,39414,0.375,9
+43,Stoke,West Ham,12:45,2010-09-18,"Britannia Stadium, Stoke",27028.0,True,278456,11588,27500,0.0,-88
+44,Sunderland,Arsenal,17:30,2010-09-18,"Stadium of Light, Sunderland",38950.0,True,430609,18007,48707,1.5,87
+45,Spurs,Wolves,15:00,2010-09-18,"White Hart Lane, London",35940.0,True,213584,10137,36284,3.0,25
+46,West Brom,Birmingham,15:00,2010-09-18,"The Hawthorns, West Bromwich",23062.0,True,8878,1375,26445,1.5,-105
+47,Chelsea,Blackpool,16:00,2010-09-19,"Stamford Bridge, London",41761.0,True,398700,15613,40173,0.0,244
+48,Man Utd,Liverpool,13:30,2010-09-19,"Old Trafford, Manchester",75213.0,True,53923,2979,74197,0.8999999999999999,431
+49,Wigan,Man City,15:00,2010-09-19,"DW Stadium, Wigan",15525.0,True,44414,2598,25138,0.9,-91
+50,Arsenal,West Brom,15:00,2010-09-25,"Emirates Stadium, London",60025.0,True,195272,8924,60704,1.5,123
+51,Birmingham,Wigan,15:00,2010-09-25,"St Andrews, Birmingham",22186.0,True,147196,6458,30079,1.5,-146
+52,Blackpool,Blackburn,15:00,2010-09-25,"Bloomfield Road, Blackpool",15901.0,True,49489,2168,16220,0.0,-25
+53,Fulham,Everton,15:00,2010-09-25,"Craven Cottage, London",25598.0,True,355034,14357,24500,0.6000000000000001,-4
+54,Liverpool,Sunderland,15:00,2010-09-25,"Anfield, Liverpool",43626.0,True,273089,11458,61276,2.25,83
+55,Man City,Chelsea,12:45,2010-09-25,"Etihad Stadium, Manchester",47203.0,True,338007,13684,52900,1.7999999999999998,252
+56,West Ham,Spurs,15:00,2010-09-25,"Boleyn Ground, London",34190.0,True,19300,1600,35345,1.7999999999999998,-8
+57,Bolton,Man Utd,12:00,2010-09-26,"Macron Stadium, Bolton",23926.0,True,29061,1537,28723,2.4000000000000004,202
+58,Newcastle,Stoke,16:10,2010-09-26,"Sports Direct Arena, Newcastle",41915.0,True,309522,12398,52258,0.0,-74
+59,Wolves,Aston Villa,14:05,2010-09-26,"Molineux Stadium, Wolverhampton",27511.0,True,34019,1883,31750,0.0,4
+60,Birmingham,Everton,15:00,2010-10-02,"St Andrews, Birmingham",23138.0,True,161314,7034,30079,1.0,5
+61,Stoke,Blackburn,15:00,2010-10-02,"Britannia Stadium, Stoke",25515.0,True,114530,4780,27500,0.75,-56
+62,Sunderland,Man Utd,15:00,2010-10-02,"Stadium of Light, Sunderland",41709.0,True,225615,10004,48707,2.25,160
+63,Spurs,Aston Villa,15:00,2010-10-02,"White Hart Lane, London",35871.0,True,184420,8630,36284,0.0,77
+64,West Brom,Bolton,15:00,2010-10-02,"The Hawthorns, West Bromwich",22846.0,True,153518,5887,26445,0.75,-110
+65,West Ham,Fulham,15:00,2010-10-02,"Boleyn Ground, London",34589.0,True,21778,4032,35345,1.5,-113
+66,Wigan,Wolves,12:45,2010-10-02,"DW Stadium, Wigan",14042.0,True,127068,5703,25138,0.0,-123
+67,Chelsea,Arsenal,16:00,2010-10-03,"Stamford Bridge, London",41828.0,True,12697,2720,40173,1.2,425
+68,Liverpool,Blackpool,15:00,2010-10-03,"Anfield, Liverpool",43156.0,True,87911,4291,61276,0.0,177
+69,Man City,Newcastle,13:30,2010-10-03,"Etihad Stadium, Manchester",46067.0,True,227786,9396,52900,1.5,-35
+70,Arsenal,Birmingham,15:00,2010-10-16,"Emirates Stadium, London",60070.0,True,187324,8823,60704,1.5,134
+71,Aston Villa,Chelsea,17:30,2010-10-16,"Villa Park, Birmingham",40122.0,True,202420,8266,42918,0.6000000000000001,272
+72,Bolton,Stoke,15:00,2010-10-16,"Macron Stadium, Bolton",22975.0,True,98237,3998,28723,0.75,-83
+73,Fulham,Spurs,15:00,2010-10-16,"Craven Cottage, London",25615.0,True,31812,3887,24500,0.2999999999999998,-7
+74,Man Utd,West Brom,15:00,2010-10-16,"Old Trafford, Manchester",75272.0,True,129042,5462,74197,3.0,196
+75,Newcastle,Wigan,15:00,2010-10-16,"Sports Direct Arena, Newcastle",44415.0,True,250581,10274,52258,0.375,-142
+76,Wolves,West Ham,15:00,2010-10-16,"Molineux Stadium, Wolverhampton",28582.0,True,242183,10548,31750,0.0,-81
+77,Blackpool,Man City,16:00,2010-10-17,"Bloomfield Road, Blackpool",16116.0,True,86502,3705,16220,0.0,8
+78,Everton,Liverpool,13:30,2010-10-17,"Goodison Park, Liverpool",39673.0,True,1977,331,39414,1.7999999999999998,229
+79,Blackburn,Sunderland,20:00,2010-10-18,"Ewood Park, Blackburn",21894.0,False,200706,9645,31367,0.75,-119
+80,Birmingham,Blackpool,15:00,2010-10-23,"St Andrews, Birmingham",26850.0,True,204221,8251,30079,0.0,-47
+81,Chelsea,Wolves,15:00,2010-10-23,"Stamford Bridge, London",41752.0,True,220033,9965,40173,3.0,220
+82,Sunderland,Aston Villa,15:00,2010-10-23,"Stadium of Light, Sunderland",41506.0,True,320720,12976,48707,1.5,-66
+83,Spurs,Everton,12:45,2010-10-23,"White Hart Lane, London",35967.0,True,337964,14517,36284,0.3,101
+84,West Brom,Fulham,15:00,2010-10-23,"The Hawthorns, West Bromwich",25625.0,True,208925,8139,26445,0.75,-114
+85,West Ham,Newcastle,17:30,2010-10-23,"Boleyn Ground, London",34486.0,True,454485,17553,35345,0.75,-100
+86,Wigan,Bolton,15:00,2010-10-23,"DW Stadium, Wigan",17100.0,True,12256,1274,25138,0.3,-151
+87,Liverpool,Blackburn,15:00,2010-10-24,"Anfield, Liverpool",43328.0,True,64436,3440,61276,1.5,152
+88,Man City,Arsenal,16:00,2010-10-24,"Etihad Stadium, Manchester",47393.0,True,319143,13850,52900,0.8999999999999999,189
+89,Stoke,Man Utd,13:30,2010-10-24,"Britannia Stadium, Stoke",27372.0,True,74889,3443,27500,3.0,223
+90,Arsenal,West Ham,15:00,2010-10-30,"Emirates Stadium, London",60086.0,True,8705,1980,60704,0.3,124
+91,Blackburn,Chelsea,15:00,2010-10-30,"Ewood Park, Blackburn",25836.0,True,376520,14651,31367,1.7999999999999998,219
+92,Everton,Stoke,15:00,2010-10-30,"Goodison Park, Liverpool",35513.0,True,94143,4358,39414,1.5,21
+93,Fulham,Wigan,15:00,2010-10-30,"Craven Cottage, London",25448.0,True,340916,13781,24500,0.2999999999999998,-155
+94,Man Utd,Spurs,17:30,2010-10-30,"Old Trafford, Manchester",75223.0,True,315029,13600,74197,2.1,303
+95,Wolves,Man City,15:00,2010-10-30,"Molineux Stadium, Wolverhampton",25971.0,True,122884,5730,31750,3.0,-16
+96,Aston Villa,Birmingham,12:00,2010-10-31,"Villa Park, Birmingham",40688.0,True,5961,727,42918,3.0,-19
+97,Bolton,Liverpool,16:00,2010-10-31,"Macron Stadium, Bolton",25171.0,True,64263,3064,28723,2.1,125
+98,Newcastle,Sunderland,13:30,2010-10-31,"Sports Direct Arena, Newcastle",51988.0,True,24858,1701,52258,1.0,-137
+99,Blackpool,West Brom,20:00,2010-11-01,"Bloomfield Road, Blackpool",15210.0,False,194597,7502,16220,0.0,-58
+100,Birmingham,West Ham,15:00,2010-11-06,"St Andrews, Birmingham",26474.0,True,216405,9498,30079,1.5,-104
+101,Blackburn,Wigan,15:00,2010-11-06,"Ewood Park, Blackburn",24413.0,True,36361,2067,31367,1.2,-124
+102,Blackpool,Everton,15:00,2010-11-06,"Bloomfield Road, Blackpool",16094.0,True,84461,3954,16220,0.0,52
+103,Bolton,Spurs,12:45,2010-11-06,"Macron Stadium, Bolton",20255.0,True,341155,14020,28723,0.3,-3
+104,Fulham,Aston Villa,15:00,2010-11-06,"Craven Cottage, London",23654.0,True,201563,8487,24500,0.2999999999999998,-28
+105,Man Utd,Wolves,15:00,2010-11-06,"Old Trafford, Manchester",75285.0,True,118794,5496,74197,3.0,230
+106,Sunderland,Stoke,15:00,2010-11-06,"Stadium of Light, Sunderland",36541.0,True,299988,12159,48707,0.75,-125
+107,Arsenal,Newcastle,13:30,2010-11-07,"Emirates Stadium, London",60059.0,True,439620,18191,60704,1.125,138
+108,Liverpool,Chelsea,16:00,2010-11-07,"Anfield, Liverpool",44238.0,True,355105,14106,61276,0.5999999999999999,421
+109,West Brom,Man City,15:00,2010-11-07,"The Hawthorns, West Bromwich",23013.0,True,132825,5747,26445,0.75,-50
+110,Stoke,Birmingham,19:45,2010-11-09,"Britannia Stadium, Stoke",26381.0,False,74338,3403,27500,1.5,-78
+111,Spurs,Sunderland,20:00,2010-11-09,"White Hart Lane, London",35843.0,False,444319,17318,36284,0.0,-45
+112,Aston Villa,Blackpool,19:45,2010-11-10,"Villa Park, Birmingham",34330.0,False,201848,7985,42918,0.0,28
+113,Chelsea,Fulham,19:45,2010-11-10,"Stamford Bridge, London",41593.0,False,3102,621,40173,1.5,188
+114,Everton,Bolton,20:00,2010-11-10,"Goodison Park, Liverpool",31808.0,False,65332,3104,39414,1.5000000000000002,0
+115,Man City,Man Utd,20:00,2010-11-10,"Etihad Stadium, Manchester",47210.0,False,6366,742,52900,0.8999999999999999,262
+116,Newcastle,Blackburn,19:45,2010-11-10,"Sports Direct Arena, Newcastle",41053.0,False,205410,9508,52258,1.5,-68
+117,West Ham,West Brom,19:45,2010-11-10,"Boleyn Ground, London",33023.0,False,225728,9702,35345,0.75,-115
+118,Wigan,Liverpool,19:45,2010-11-10,"DW Stadium, Wigan",16754.0,False,35246,2415,25138,1.7999999999999998,78
+119,Wolves,Arsenal,19:45,2010-11-10,"Molineux Stadium, Wolverhampton",27329.0,False,212424,9798,31750,3.0,157
+120,Aston Villa,Man Utd,12:45,2010-11-13,"Villa Park, Birmingham",40073.0,True,138732,5797,42918,1.7999999999999998,282
+121,Man City,Birmingham,15:00,2010-11-13,"Etihad Stadium, Manchester",44321.0,True,142937,6428,52900,1.5,-39
+122,Newcastle,Fulham,15:00,2010-11-13,"Sports Direct Arena, Newcastle",44686.0,True,450625,19195,52258,1.125,-99
+123,Stoke,Liverpool,17:30,2010-11-13,"Britannia Stadium, Stoke",27286.0,True,94425,4369,27500,0.75,146
+124,Spurs,Blackburn,15:00,2010-11-13,"White Hart Lane, London",35700.0,True,357395,14883,36284,0.6000000000000001,24
+125,West Ham,Blackpool,15:00,2010-11-13,"Boleyn Ground, London",31194.0,True,411028,16385,35345,0.0,-57
+126,Wigan,West Brom,15:00,2010-11-13,"DW Stadium, Wigan",16085.0,True,137316,5668,25138,0.0,-157
+127,Wolves,Bolton,15:00,2010-11-13,"Molineux Stadium, Wolverhampton",27508.0,True,143576,5870,31750,0.0,-76
+128,Chelsea,Sunderland,16:10,2010-11-14,"Stamford Bridge, London",41072.0,True,435810,19263,40173,3.0,150
+129,Everton,Arsenal,14:00,2010-11-14,"Goodison Park, Liverpool",36279.0,True,336941,14295,39414,0.9,233
+130,Arsenal,Spurs,12:45,2010-11-20,"Emirates Stadium, London",60102.0,True,7291,1455,60704,0.8999999999999999,230
+131,Birmingham,Chelsea,15:00,2010-11-20,"St Andrews, Birmingham",24357.0,True,190016,8426,30079,2.0,197
+132,Blackpool,Wolves,15:00,2010-11-20,"Bloomfield Road, Blackpool",15922.0,True,184349,7536,16220,0.0,-24
+133,Bolton,Newcastle,15:00,2010-11-20,"Macron Stadium, Bolton",22203.0,True,247889,9734,28723,0.375,-95
+134,Liverpool,West Ham,17:30,2010-11-20,"Anfield, Liverpool",43024.0,True,366001,15023,61276,2.1,120
+135,Man Utd,Wigan,15:00,2010-11-20,"Old Trafford, Manchester",74181.0,True,41001,2480,74197,3.0,155
+136,West Brom,Stoke,15:00,2010-11-20,"The Hawthorns, West Bromwich",24164.0,True,63577,2747,26445,3.0,-89
+137,Blackburn,Aston Villa,13:30,2010-11-21,"Ewood Park, Blackburn",21848.0,True,178249,7075,31367,0.8999999999999999,3
+138,Fulham,Man City,16:00,2010-11-21,"Craven Cottage, London",25694.0,True,336238,13730,24500,0.3,-48
+139,Sunderland,Everton,20:00,2010-11-22,"Stadium of Light, Sunderland",37331.0,False,271092,11367,48707,2.25,-42
+140,Aston Villa,Arsenal,12:45,2010-11-27,"Villa Park, Birmingham",38544.0,True,184272,8481,42918,0.8999999999999999,209
+141,Bolton,Blackpool,15:00,2010-11-27,"Macron Stadium, Bolton",25851.0,True,56015,2216,28723,0.0,-52
+142,Everton,West Brom,15:00,2010-11-27,"Goodison Park, Liverpool",35237.0,True,151074,6242,39414,0.75,-6
+143,Fulham,Birmingham,15:00,2010-11-27,"Craven Cottage, London",24391.0,True,188355,8584,24500,0.0,-103
+144,Man Utd,Blackburn,15:00,2010-11-27,"Old Trafford, Manchester",74850.0,True,56787,2619,74197,1.2,229
+145,Stoke,Man City,15:00,2010-11-27,"Britannia Stadium, Stoke",27405.0,True,76302,3787,27500,0.75,-23
+146,West Ham,Wigan,15:00,2010-11-27,"Boleyn Ground, London",34178.0,True,354003,14591,35345,0.3,-156
+147,Wolves,Sunderland,15:00,2010-11-27,"Molineux Stadium, Wolverhampton",25112.0,True,319423,13737,31750,0.0,-118
+148,Newcastle,Chelsea,13:30,2010-11-28,"Sports Direct Arena, Newcastle",46469.0,True,453627,19286,52258,1.5,201
+149,Spurs,Liverpool,16:00,2010-11-28,"White Hart Lane, London",35962.0,True,337290,14472,36284,1.2,226
+150,Arsenal,Fulham,15:00,2010-12-04,"Emirates Stadium, London",60049.0,True,19110,3205,60704,1.5000000000000002,125
+151,Birmingham,Spurs,15:00,2010-12-04,"St Andrews, Birmingham",25770.0,True,186764,8833,30079,0.5,2
+152,Blackburn,Wolves,15:00,2010-12-04,"Ewood Park, Blackburn",22314.0,True,161541,6800,31367,1.5,-49
+153,Chelsea,Everton,15:00,2010-12-04,"Stamford Bridge, London",41642.0,True,355793,14396,40173,0.6,296
+154,Man City,Bolton,15:00,2010-12-04,"Etihad Stadium, Manchester",46860.0,True,32157,1785,52900,0.3,-44
+155,Wigan,Stoke,15:00,2010-12-04,"DW Stadium, Wigan",15100.0,True,80385,3784,25138,0.75,-130
+156,Sunderland,West Ham,16:00,2010-12-05,"Stadium of Light, Sunderland",36940.0,True,445274,17287,48707,1.5,-151
+157,West Brom,Newcastle,13:30,2010-12-05,"The Hawthorns, West Bromwich",23486.0,True,341274,13752,26445,3.0,-101
+158,Liverpool,Aston Villa,20:00,2010-12-06,"Anfield, Liverpool",39079.0,False,156834,6530,61276,1.5,205
+159,Aston Villa,West Brom,15:00,2010-12-11,"Villa Park, Birmingham",37015.0,True,5980,810,42918,2.25,-30
+160,Everton,Wigan,15:00,2010-12-11,"Goodison Park, Liverpool",32853.0,True,31523,2328,39414,1.2,-47
+161,Fulham,Sunderland,15:00,2010-12-11,"Craven Cottage, London",24462.0,True,440391,19203,24500,0.375,-150
+162,Newcastle,Liverpool,17:30,2010-12-11,"Sports Direct Arena, Newcastle",50137.0,True,281010,11608,52258,2.25,134
+163,Stoke,Blackpool,15:00,2010-12-11,"Britannia Stadium, Stoke",26879.0,True,138005,5631,27500,0.0,-31
+164,West Ham,Man City,15:00,2010-12-11,"Boleyn Ground, London",32813.0,True,349325,14540,35345,1.2,-49
+165,Bolton,Blackburn,13:30,2010-12-12,"Macron Stadium, Bolton",24471.0,True,30384,1292,28723,1.2,-77
+166,Spurs,Chelsea,16:00,2010-12-12,"White Hart Lane, London",35787.0,True,33943,3850,36284,0.5999999999999999,293
+167,Wolves,Birmingham,13:30,2010-12-12,"Molineux Stadium, Wolverhampton",25150.0,True,37221,2204,31750,3.0,-71
+168,Man Utd,Arsenal,20:00,2010-12-13,"Old Trafford, Manchester",75227.0,False,314910,13514,74197,0.3,435
+169,Blackburn,West Ham,15:00,2010-12-18,"Ewood Park, Blackburn",21934.0,True,387416,15568,31367,1.5,-82
+170,Sunderland,Bolton,12:45,2010-12-18,"Stadium of Light, Sunderland",35101.0,True,242983,9653,48707,0.0,-146
+171,Man City,Everton,20:00,2010-12-20,"Etihad Stadium, Manchester",45028.0,False,58339,3296,52900,0.8999999999999999,60
+172,Aston Villa,Spurs,17:30,2010-12-26,"Villa Park, Birmingham",39411.0,True,184391,8567,42918,0.0,77
+173,Blackburn,Stoke,15:00,2010-12-26,"Ewood Park, Blackburn",25440.0,True,114858,4881,31367,0.75,-56
+174,Bolton,West Brom,15:00,2010-12-26,"Macron Stadium, Bolton",23413.0,True,155168,5882,28723,0.75,-110
+175,Fulham,West Ham,12:00,2010-12-26,"Craven Cottage, London",25332.0,True,22141,3793,24500,1.5,-113
+176,Man Utd,Sunderland,15:00,2010-12-26,"Old Trafford, Manchester",75269.0,True,225096,9934,74197,2.25,160
+177,Newcastle,Man City,15:00,2010-12-26,"Sports Direct Arena, Newcastle",51635.0,True,229351,9553,52258,1.5,-35
+178,Wolves,Wigan,15:00,2010-12-26,"Molineux Stadium, Wolverhampton",26901.0,True,127562,5781,31750,0.0,-123
+179,Arsenal,Chelsea,20:00,2010-12-27,"Emirates Stadium, London",60112.0,False,11797,2903,60704,1.2,425
+180,Birmingham,Man Utd,20:00,2010-12-28,"St Andrews, Birmingham",28242.0,False,141105,6064,30079,2.0,207
+181,Man City,Aston Villa,15:00,2010-12-28,"Etihad Stadium, Manchester",46716.0,False,139735,6108,52900,1.2,36
+182,Stoke,Fulham,15:00,2010-12-28,"Britannia Stadium, Stoke",26954.0,False,267940,10515,27500,0.75,-87
+183,Sunderland,Blackpool,15:00,2010-12-28,"Stadium of Light, Sunderland",42892.0,False,236414,9576,48707,0.0,-94
+184,Spurs,Newcastle,15:00,2010-12-28,"White Hart Lane, London",35927.0,False,453853,17476,36284,1.5,6
+185,West Brom,Blackburn,15:00,2010-12-28,"The Hawthorns, West Bromwich",24440.0,False,171052,6740,26445,0.0,-83
+186,West Ham,Everton,17:30,2010-12-28,"Boleyn Ground, London",33422.0,False,368121,15167,35345,0.9,-5
+187,Chelsea,Bolton,19:45,2010-12-29,"Stamford Bridge, London",40982.0,False,357689,13909,40173,2.4,192
+188,Liverpool,Wolves,20:00,2010-12-29,"Anfield, Liverpool",41614.0,False,140127,6255,61276,1.5,153
+189,Wigan,Arsenal,19:45,2010-12-29,"DW Stadium, Wigan",17014.0,False,323184,13721,25138,2.1,82
+190,Birmingham,Arsenal,17:30,2011-01-01,"St Andrews, Birmingham",24341.0,True,186645,8747,30079,1.5,134
+191,Liverpool,Bolton,15:00,2011-01-01,"Anfield, Liverpool",35400.0,True,64632,3082,61276,2.1,125
+192,Man City,Blackpool,15:00,2011-01-01,"Etihad Stadium, Manchester",47296.0,True,86160,3814,52900,0.0,8
+193,Stoke,Everton,15:00,2011-01-01,"Britannia Stadium, Stoke",27418.0,True,95098,4414,27500,1.5,21
+194,Sunderland,Blackburn,15:00,2011-01-01,"Stadium of Light, Sunderland",36242.0,True,200628,9450,48707,0.75,-119
+195,Spurs,Fulham,15:00,2011-01-01,"White Hart Lane, London",35603.0,True,30941,3758,36284,0.2999999999999998,-7
+196,West Brom,Man Utd,12:45,2011-01-01,"The Hawthorns, West Bromwich",25499.0,True,131412,5404,26445,3.0,196
+197,West Ham,Wolves,15:00,2011-01-01,"Boleyn Ground, London",33500.0,True,243741,10788,35345,0.0,-81
+198,Chelsea,Aston Villa,13:30,2011-01-02,"Stamford Bridge, London",41222.0,True,202321,8525,40173,0.6000000000000001,272
+199,Wigan,Newcastle,16:00,2011-01-02,"DW Stadium, Wigan",15277.0,True,249765,10227,25138,0.375,-142
+200,Blackpool,Birmingham,20:00,2011-01-04,"Bloomfield Road, Blackpool",14550.0,False,204258,8133,16220,0.0,-47
+201,Fulham,West Brom,20:00,2011-01-04,"Craven Cottage, London",23654.0,False,208590,8365,24500,0.75,-114
+202,Man Utd,Stoke,20:00,2011-01-04,"Old Trafford, Manchester",73401.0,False,72111,3577,74197,3.0,223
+203,Arsenal,Man City,19:45,2011-01-05,"Emirates Stadium, London",60085.0,False,318869,13763,60704,0.8999999999999999,189
+204,Aston Villa,Sunderland,19:45,2011-01-05,"Villa Park, Birmingham",32627.0,False,321140,13236,42918,1.5,-66
+205,Blackburn,Liverpool,20:00,2011-01-05,"Ewood Park, Blackburn",24522.0,False,66790,3400,31367,1.5,152
+206,Bolton,Wigan,20:00,2011-01-05,"Macron Stadium, Bolton",18852.0,False,11769,1314,28723,0.3,-151
+207,Everton,Spurs,20:00,2011-01-05,"Goodison Park, Liverpool",34124.0,False,337061,14380,39414,0.3,101
+208,Newcastle,West Ham,19:45,2011-01-05,"Sports Direct Arena, Newcastle",42387.0,False,454808,17526,52258,0.75,-100
+209,Wolves,Chelsea,19:45,2011-01-05,"Molineux Stadium, Wolverhampton",26432.0,False,235868,9506,31750,3.0,220
+210,Blackpool,Liverpool,20:00,2011-01-12,"Bloomfield Road, Blackpool",16089.0,False,89597,4137,16220,0.0,177
+211,Chelsea,Blackburn,15:00,2011-01-15,"Stamford Bridge, London",40846.0,True,375224,14762,40173,1.7999999999999998,219
+212,Man City,Wolves,15:00,2011-01-15,"Etihad Stadium, Manchester",46672.0,True,123028,5832,52900,3.0,-16
+213,Stoke,Bolton,15:00,2011-01-15,"Britannia Stadium, Stoke",26809.0,True,96995,3927,27500,0.75,-83
+214,West Brom,Blackpool,15:00,2011-01-15,"The Hawthorns, West Bromwich",25316.0,True,194528,7591,26445,0.0,-58
+215,West Ham,Arsenal,17:30,2011-01-15,"Boleyn Ground, London",32682.0,True,8805,1885,35345,0.3,124
+216,Wigan,Fulham,15:00,2011-01-15,"DW Stadium, Wigan",18820.0,True,340580,13411,25138,0.2999999999999998,-155
+217,Birmingham,Aston Villa,12:00,2011-01-16,"St Andrews, Birmingham",22287.0,True,5505,673,30079,3.0,-19
+218,Liverpool,Everton,14:05,2011-01-16,"Anfield, Liverpool",44795.0,True,2002,336,61276,1.7999999999999998,229
+219,Sunderland,Newcastle,12:00,2011-01-16,"Stadium of Light, Sunderland",47864.0,True,23787,1604,48707,1.0,-137
+220,Spurs,Man Utd,16:10,2011-01-16,"White Hart Lane, London",35828.0,True,317755,13547,36284,2.1,303
+221,Arsenal,Wigan,15:00,2011-01-22,"Emirates Stadium, London",59552.0,True,323547,13814,60704,2.1,82
+222,Aston Villa,Man City,17:30,2011-01-22,"Villa Park, Birmingham",37315.0,True,140145,6141,42918,1.2,36
+223,Blackpool,Sunderland,15:00,2011-01-22,"Bloomfield Road, Blackpool",16037.0,True,235822,9653,16220,0.0,-94
+224,Everton,West Ham,15:00,2011-01-22,"Goodison Park, Liverpool",34179.0,True,366701,15045,39414,0.9,-5
+225,Fulham,Stoke,15:00,2011-01-22,"Craven Cottage, London",23766.0,True,266991,10731,24500,0.75,-87
+226,Man Utd,Birmingham,15:00,2011-01-22,"Old Trafford, Manchester",75326.0,True,138704,6093,74197,2.0,207
+227,Newcastle,Spurs,15:00,2011-01-22,"Sports Direct Arena, Newcastle",51010.0,True,454171,17451,52258,1.5,6
+228,Wolves,Liverpool,12:45,2011-01-22,"Molineux Stadium, Wolverhampton",28869.0,True,141006,6312,31750,1.5,153
+229,Blackburn,West Brom,16:00,2011-01-23,"Ewood Park, Blackburn",24057.0,True,171789,6765,31367,0.0,-83
+230,Bolton,Chelsea,20:00,2011-01-24,"Macron Stadium, Bolton",22837.0,False,359899,13768,28723,2.4,192
+231,Blackpool,Man Utd,19:30,2011-01-25,"Bloomfield Road, Blackpool",15574.0,False,82851,3531,16220,0.0,254
+232,Wigan,Aston Villa,19:45,2011-01-25,"DW Stadium, Wigan",16442.0,False,143776,5979,25138,0.3,-71
+233,Liverpool,Fulham,20:00,2011-01-26,"Anfield, Liverpool",40466.0,False,353638,13963,61276,0.5999999999999999,121
+234,Arsenal,Everton,19:45,2011-02-01,"Emirates Stadium, London",60014.0,False,337666,14390,60704,0.9,233
+235,Man Utd,Aston Villa,20:00,2011-02-01,"Old Trafford, Manchester",75256.0,False,135501,5772,74197,1.7999999999999998,282
+236,Sunderland,Chelsea,19:45,2011-02-01,"Stadium of Light, Sunderland",37855.0,False,444093,19047,48707,3.0,150
+237,West Brom,Wigan,20:00,2011-02-01,"The Hawthorns, West Bromwich",25358.0,False,137503,5798,26445,0.0,-157
+238,Birmingham,Man City,19:45,2011-02-02,"St Andrews, Birmingham",24379.0,False,142518,6407,30079,1.5,-39
+239,Blackburn,Spurs,20:00,2011-02-02,"Ewood Park, Blackburn",23253.0,False,357776,14903,31367,0.6000000000000001,24
+240,Blackpool,West Ham,20:00,2011-02-02,"Bloomfield Road, Blackpool",15095.0,False,410224,16304,16220,0.0,-57
+241,Bolton,Wolves,20:00,2011-02-02,"Macron Stadium, Bolton",18944.0,False,144920,5917,28723,0.0,-76
+242,Fulham,Newcastle,20:00,2011-02-02,"Craven Cottage, London",25620.0,False,449924,19361,24500,1.125,-99
+243,Liverpool,Stoke,20:00,2011-02-02,"Anfield, Liverpool",40254.0,False,93443,4336,61276,0.75,146
+244,Aston Villa,Fulham,15:00,2011-02-05,"Villa Park, Birmingham",35899.0,True,200954,8123,42918,0.2999999999999998,-28
+245,Everton,Blackpool,15:00,2011-02-05,"Goodison Park, Liverpool",38202.0,True,85930,4069,39414,0.0,52
+246,Man City,West Brom,15:00,2011-02-05,"Etihad Stadium, Manchester",46846.0,True,133276,5797,52900,0.75,-50
+247,Newcastle,Arsenal,15:00,2011-02-05,"Sports Direct Arena, Newcastle",51561.0,True,440143,18247,52258,1.125,138
+248,Stoke,Sunderland,12:45,2011-02-05,"Britannia Stadium, Stoke",26008.0,True,299823,12090,27500,0.75,-125
+249,Spurs,Bolton,15:00,2011-02-05,"White Hart Lane, London",36197.0,True,339860,14030,36284,0.3,-3
+250,Wigan,Blackburn,15:00,2011-02-05,"DW Stadium, Wigan",18567.0,True,35740,1928,25138,1.2,-124
+251,Wolves,Man Utd,17:30,2011-02-05,"Molineux Stadium, Wolverhampton",28811.0,True,121471,5386,31750,3.0,230
+252,Chelsea,Liverpool,16:00,2011-02-06,"Stamford Bridge, London",41829.0,True,355119,14351,40173,0.5999999999999999,421
+253,West Ham,Birmingham,13:30,2011-02-06,"Boleyn Ground, London",32927.0,True,217779,9601,35345,1.5,-104
+254,Arsenal,Wolves,15:00,2011-02-12,"Emirates Stadium, London",60050.0,True,213285,10011,60704,3.0,157
+255,Birmingham,Stoke,15:00,2011-02-12,"St Andrews, Birmingham",23660.0,True,73270,3408,30079,1.5,-78
+256,Blackburn,Newcastle,15:00,2011-02-12,"Ewood Park, Blackburn",26781.0,True,205427,9618,31367,1.5,-68
+257,Blackpool,Aston Villa,15:00,2011-02-12,"Bloomfield Road, Blackpool",16000.0,True,201056,7812,16220,0.0,28
+258,Liverpool,Wigan,15:00,2011-02-12,"Anfield, Liverpool",44609.0,True,33504,2550,61276,1.7999999999999998,78
+259,Man Utd,Man City,12:45,2011-02-12,"Old Trafford, Manchester",75322.0,True,6011,638,74197,0.8999999999999999,262
+260,Sunderland,Spurs,17:30,2011-02-12,"Stadium of Light, Sunderland",40986.0,True,444636,17212,48707,0.0,-45
+261,West Brom,West Ham,15:00,2011-02-12,"The Hawthorns, West Bromwich",23916.0,True,224632,9590,26445,0.75,-115
+262,Bolton,Everton,16:00,2011-02-13,"Macron Stadium, Bolton",22986.0,True,40334,3271,28723,1.5000000000000002,0
+263,Fulham,Chelsea,20:00,2011-02-14,"Craven Cottage, London",25685.0,False,3209,746,24500,1.5,188
+264,Birmingham,Newcastle,19:45,2011-02-15,"St Andrews, Birmingham",28270.0,False,333047,13660,30079,1.5,-90
+265,West Brom,Wolves,12:00,2011-02-20,"The Hawthorns, West Bromwich",26170.0,True,28129,1710,26445,0.0,-82
+266,Blackpool,Spurs,20:00,2011-02-22,"Bloomfield Road, Blackpool",16069.0,False,380583,15640,16220,0.0,49
+267,Arsenal,Stoke,19:45,2011-02-23,"Emirates Stadium, London",60041.0,False,249622,10764,60704,1.5,150
+268,Aston Villa,Blackburn,15:00,2011-02-26,"Villa Park, Birmingham",34309.0,True,178372,7134,42918,0.8999999999999999,3
+269,Everton,Sunderland,15:00,2011-02-26,"Goodison Park, Liverpool",37776.0,True,271759,11544,39414,2.25,-42
+270,Newcastle,Bolton,15:00,2011-02-26,"Sports Direct Arena, Newcastle",48062.0,True,247764,9711,52258,0.375,-95
+271,Wigan,Man Utd,15:00,2011-02-26,"DW Stadium, Wigan",18140.0,True,40762,2425,25138,3.0,155
+272,Wolves,Blackpool,15:00,2011-02-26,"Molineux Stadium, Wolverhampton",29086.0,True,184587,7574,31750,0.0,-24
+273,Man City,Fulham,15:00,2011-02-27,"Etihad Stadium, Manchester",43077.0,True,336540,13540,52900,0.3,-48
+274,West Ham,Liverpool,13:30,2011-02-27,"Boleyn Ground, London",34941.0,True,367448,15123,35345,2.1,120
+275,Stoke,West Brom,20:00,2011-02-28,"Britannia Stadium, Stoke",25019.0,False,64677,2772,27500,3.0,-89
+276,Chelsea,Man Utd,19:45,2011-03-01,"Stamford Bridge, London",41825.0,False,335584,13425,40173,0.3,498
+277,Arsenal,Sunderland,15:00,2011-03-05,"Emirates Stadium, London",60081.0,True,430086,18033,60704,1.5,87
+278,Birmingham,West Brom,12:45,2011-03-05,"St Andrews, Birmingham",27013.0,True,11029,1309,30079,1.5,-105
+279,Bolton,Aston Villa,15:00,2011-03-05,"Macron Stadium, Bolton",22533.0,True,161627,6192,28723,0.8999999999999999,-24
+280,Fulham,Blackburn,15:00,2011-03-05,"Craven Cottage, London",25687.0,True,374466,14723,24500,0.9,-81
+281,Man City,Wigan,17:30,2011-03-05,"Etihad Stadium, Manchester",44864.0,True,44743,2752,52900,0.9,-91
+282,Newcastle,Everton,15:00,2011-03-05,"Sports Direct Arena, Newcastle",50128.0,True,275874,11425,52258,0.375,9
+283,West Ham,Stoke,15:00,2011-03-05,"Boleyn Ground, London",33066.0,True,280077,11541,35345,0.0,-88
+284,Liverpool,Man Utd,13:30,2011-03-06,"Anfield, Liverpool",44753.0,True,53806,2958,61276,0.8999999999999999,431
+285,Wolves,Spurs,16:00,2011-03-06,"Molineux Stadium, Wolverhampton",28669.0,True,212543,9883,31750,3.0,25
+286,Blackpool,Chelsea,20:00,2011-03-07,"Bloomfield Road, Blackpool",15584.0,False,399327,15388,16220,0.0,244
+287,Everton,Birmingham,20:00,2011-03-09,"Goodison Park, Liverpool",33974.0,False,160735,6873,39414,1.0,5
+288,Aston Villa,Wolves,15:00,2011-03-19,"Villa Park, Birmingham",38965.0,True,35449,2104,42918,0.0,4
+289,Blackburn,Blackpool,15:00,2011-03-19,"Ewood Park, Blackburn",27209.0,True,49561,2202,31367,0.0,-25
+290,Everton,Fulham,17:30,2011-03-19,"Goodison Park, Liverpool",33239.0,True,354338,13985,39414,0.6000000000000001,-4
+291,Man Utd,Bolton,15:00,2011-03-19,"Old Trafford, Manchester",75486.0,True,28415,1513,74197,2.4000000000000004,202
+292,Stoke,Newcastle,15:00,2011-03-19,"Britannia Stadium, Stoke",27505.0,True,309357,12248,27500,0.0,-74
+293,Spurs,West Ham,12:45,2011-03-19,"White Hart Lane, London",36010.0,True,19115,1588,36284,1.7999999999999998,-8
+294,West Brom,Arsenal,15:00,2011-03-19,"The Hawthorns, West Bromwich",25729.0,True,194872,8840,26445,1.5,123
+295,Wigan,Birmingham,15:00,2011-03-19,"DW Stadium, Wigan",16421.0,True,146978,6300,25138,1.5,-146
+296,Chelsea,Man City,16:00,2011-03-20,"Stamford Bridge, London",41741.0,True,336997,13768,40173,1.7999999999999998,252
+297,Sunderland,Liverpool,13:30,2011-03-20,"Stadium of Light, Sunderland",47207.0,True,276229,11550,48707,2.25,83
+298,Arsenal,Blackburn,17:30,2011-04-02,"Emirates Stadium, London",60087.0,True,357097,14756,60704,1.5000000000000002,156
+299,Birmingham,Bolton,15:00,2011-04-02,"St Andrews, Birmingham",26142.0,True,163211,6547,30079,1.0,-99
+300,Everton,Aston Villa,15:00,2011-04-02,"Goodison Park, Liverpool",37619.0,True,157533,6552,39414,0.8999999999999999,80
+301,Newcastle,Wolves,15:00,2011-04-02,"Sports Direct Arena, Newcastle",49939.0,True,328238,13720,52258,0.0,-67
+302,Stoke,Chelsea,15:00,2011-04-02,"Britannia Stadium, Stoke",27508.0,True,269407,10658,27500,3.0,213
+303,West Brom,Liverpool,15:00,2011-04-02,"The Hawthorns, West Bromwich",26196.0,True,150948,6329,26445,3.0,119
+304,West Ham,Man Utd,12:45,2011-04-02,"Boleyn Ground, London",34546.0,True,347912,14197,35345,1.2000000000000002,197
+305,Wigan,Spurs,15:00,2011-04-02,"DW Stadium, Wigan",18578.0,True,323303,13807,25138,1.2,-50
+306,Fulham,Blackpool,13:30,2011-04-03,"Craven Cottage, London",25692.0,True,397941,15574,24500,0.0,-56
+307,Man City,Sunderland,16:00,2011-04-03,"Etihad Stadium, Manchester",44197.0,True,218252,9238,52900,2.625,-86
+308,Blackburn,Birmingham,15:00,2011-04-09,"Ewood Park, Blackburn",28426.0,True,181451,7396,31367,0.0,-72
+309,Bolton,West Ham,15:00,2011-04-09,"Macron Stadium, Bolton",25857.0,True,370795,14685,28723,2.1,-109
+310,Chelsea,Wigan,15:00,2011-04-09,"Stamford Bridge, London",40734.0,True,341675,13820,40173,2.1,145
+311,Man Utd,Fulham,15:00,2011-04-09,"Old Trafford, Manchester",75339.0,True,332306,13204,74197,1.7999999999999998,198
+312,Sunderland,West Brom,15:00,2011-04-09,"Stadium of Light, Sunderland",41586.0,True,331871,13397,48707,0.75,-152
+313,Spurs,Stoke,15:00,2011-04-09,"White Hart Lane, London",32702.0,True,249920,10891,36284,0.0,18
+314,Wolves,Everton,12:45,2011-04-09,"Molineux Stadium, Wolverhampton",28352.0,True,141680,6357,31750,0.0,28
+315,Aston Villa,Newcastle,16:00,2011-04-10,"Villa Park, Birmingham",37090.0,True,330674,13393,42918,0.0,-15
+316,Blackpool,Arsenal,13:30,2011-04-10,"Bloomfield Road, Blackpool",16030.0,True,380464,15554,16220,0.0,181
+317,Liverpool,Man City,20:00,2011-04-11,"Anfield, Liverpool",44776.0,False,57458,3131,61276,1.5,185
+318,Birmingham,Sunderland,15:00,2011-04-16,"St Andrews, Birmingham",28108.0,True,323513,13502,30079,0.5,-141
+319,Blackpool,Wigan,15:00,2011-04-16,"Bloomfield Road, Blackpool",16030.0,True,59169,2803,16220,0.0,-99
+320,Everton,Blackburn,15:00,2011-04-16,"Goodison Park, Liverpool",35857.0,True,62455,3218,39414,1.2,27
+321,West Brom,Chelsea,15:00,2011-04-16,"The Hawthorns, West Bromwich",25163.0,True,210392,8283,26445,3.0,186
+322,Aston Villa,West Ham,15:00,2010-08-14,"Villa Park, Birmingham",36604.0,True,214031,9231,42918,0.0,-29
+323,Arsenal,Liverpool,16:00,2011-04-17,"Emirates Stadium, London",60029.0,True,336992,14345,60704,0.6000000000000001,358
+324,Newcastle,Man Utd,19:45,2011-04-19,"Sports Direct Arena, Newcastle",49025.0,False,235149,10243,52258,2.25,211
+325,Chelsea,Birmingham,19:45,2011-04-20,"Stamford Bridge, London",40848.0,False,189113,8622,40173,2.0,197
+326,Spurs,Arsenal,19:45,2011-04-20,"White Hart Lane, London",36138.0,False,7261,1458,36284,0.8999999999999999,230
+327,Aston Villa,Stoke,15:00,2011-04-23,"Villa Park, Birmingham",35235.0,True,70897,3141,42918,0.0,-3
+328,Blackpool,Newcastle,15:00,2011-04-23,"Bloomfield Road, Blackpool",16003.0,True,240543,9625,16220,0.0,-43
+329,Chelsea,West Ham,17:30,2011-04-23,"Stamford Bridge, London",41656.0,True,19308,3318,40173,2.4,187
+330,Liverpool,Birmingham,15:00,2011-04-23,"Anfield, Liverpool",44734.0,True,160036,6851,61276,0.0,130
+331,Man Utd,Everton,12:45,2011-04-23,"Old Trafford, Manchester",75300.0,True,54596,3024,74197,1.7999999999999998,306
+332,Sunderland,Wigan,15:00,2011-04-23,"Stadium of Light, Sunderland",39650.0,True,245800,10216,48707,1.5,-193
+333,Spurs,West Brom,15:00,2011-04-23,"White Hart Lane, London",36160.0,True,195570,9051,36284,0.0,-9
+334,Wolves,Fulham,15:00,2011-04-23,"Molineux Stadium, Wolverhampton",28825.0,True,234401,9363,31750,1.5,-80
+335,Bolton,Arsenal,16:00,2011-04-24,"Macron Stadium, Bolton",26881.0,True,341035,13934,28723,1.5000000000000002,129
+336,Blackburn,Man City,20:00,2011-04-25,"Ewood Park, Blackburn",23529.0,False,43175,2686,31367,0.3,-17
+337,Stoke,Wolves,19:45,2011-04-26,"Britannia Stadium, Stoke",27030.0,False,54429,2807,27500,0.0,-55
+338,Fulham,Bolton,20:00,2011-04-27,"Craven Cottage, London",23222.0,False,356931,13870,24500,0.6000000000000001,-108
+339,Blackburn,Bolton,15:00,2011-04-30,"Ewood Park, Blackburn",28985.0,True,31507,1429,31367,1.2,-77
+340,Blackpool,Stoke,15:00,2011-04-30,"Bloomfield Road, Blackpool",16003.0,True,137665,5617,16220,0.0,-31
+341,Chelsea,Spurs,17:30,2011-04-30,"Stamford Bridge, London",41681.0,True,18446,3840,40173,0.5999999999999999,293
+342,Sunderland,Fulham,15:00,2011-04-30,"Stadium of Light, Sunderland",39576.0,True,441090,18956,48707,0.375,-150
+343,West Brom,Aston Villa,15:00,2011-04-30,"The Hawthorns, West Bromwich",25889.0,True,5989,852,26445,2.25,-30
+344,Wigan,Everton,15:00,2011-04-30,"DW Stadium, Wigan",17051.0,True,30110,2232,25138,1.2,-47
+345,Arsenal,Man Utd,14:05,2011-05-01,"Emirates Stadium, London",60107.0,True,317457,13420,60704,0.3,435
+346,Birmingham,Wolves,12:00,2011-05-01,"St Andrews, Birmingham",26072.0,True,37822,2370,30079,3.0,-71
+347,Liverpool,Newcastle,12:00,2011-05-01,"Anfield, Liverpool",44923.0,True,282623,11616,61276,2.25,134
+348,Man City,West Ham,16:10,2011-05-01,"Etihad Stadium, Manchester",44511.0,True,348903,14600,52900,1.2,-49
+349,Aston Villa,Wigan,15:00,2011-05-07,"Villa Park, Birmingham",36293.0,True,144823,6192,42918,0.3,-71
+350,Bolton,Sunderland,15:00,2011-05-07,"Macron Stadium, Bolton",22597.0,True,238355,9576,28723,0.0,-146
+351,Everton,Man City,15:00,2011-05-07,"Goodison Park, Liverpool",37351.0,True,58157,3153,39414,0.8999999999999999,60
+352,Newcastle,Birmingham,15:00,2011-05-07,"Sports Direct Arena, Newcastle",47409.0,True,333456,13536,52258,1.5,-90
+353,Spurs,Blackpool,17:30,2011-05-07,"White Hart Lane, London",35585.0,True,380871,15734,36284,0.0,49
+354,West Ham,Blackburn,15:00,2011-05-07,"Boleyn Ground, London",33789.0,True,387553,15533,35345,1.5,-82
+355,Man Utd,Chelsea,16:10,2011-05-08,"Old Trafford, Manchester",75445.0,True,333773,13348,74197,0.3,498
+356,Stoke,Arsenal,14:05,2011-05-08,"Britannia Stadium, Stoke",27478.0,True,248697,10837,27500,1.5,150
+357,Wolves,West Brom,12:00,2011-05-08,"Molineux Stadium, Wolverhampton",28510.0,True,27560,1572,31750,0.0,-82
+358,Fulham,Liverpool,20:00,2011-05-09,"Craven Cottage, London",25693.0,False,354361,14312,24500,0.5999999999999999,121
+359,Man City,Spurs,19:45,2011-05-10,"Etihad Stadium, Manchester",47029.0,False,319263,13936,52900,2.4000000000000004,57
+360,Blackburn,Man Utd,12:45,2011-05-14,"Ewood Park, Blackburn",29867.0,True,58007,2721,31367,1.2,229
+361,Blackpool,Bolton,12:45,2011-05-14,"Bloomfield Road, Blackpool",15979.0,True,56351,2239,16220,0.0,-52
+362,Sunderland,Wolves,12:45,2011-05-14,"Stadium of Light, Sunderland",41273.0,True,318704,13481,48707,0.0,-118
+363,West Brom,Everton,12:45,2011-05-14,"The Hawthorns, West Bromwich",25838.0,True,151621,6374,26445,0.75,-6
+364,Arsenal,Aston Villa,16:00,2011-05-15,"Emirates Stadium, London",60023.0,True,184122,8503,60704,0.8999999999999999,209
+365,Birmingham,Fulham,16:00,2011-05-15,"St Andrews, Birmingham",27759.0,True,188549,8282,30079,0.0,-103
+366,Chelsea,Newcastle,13:30,2011-05-15,"Stamford Bridge, London",41739.0,True,445343,19420,40173,1.5,201
+367,Liverpool,Spurs,16:00,2011-05-15,"Anfield, Liverpool",44893.0,True,336361,14358,61276,1.2,226
+368,Wigan,West Ham,16:00,2011-05-15,"DW Stadium, Wigan",22043.0,True,352943,14471,25138,0.3,-156
+369,Man City,Stoke,19:45,2011-05-17,"Etihad Stadium, Manchester",45103.0,False,76345,3913,52900,0.75,-23
+370,Aston Villa,Liverpool,16:00,2011-05-22,"Villa Park, Birmingham",42785.0,True,158267,6723,42918,1.5,205
+371,Bolton,Man City,16:00,2011-05-22,"Macron Stadium, Bolton",26285.0,True,32712,1710,28723,0.3,-44
+372,Everton,Chelsea,16:00,2011-05-22,"Goodison Park, Liverpool",38712.0,True,355805,14128,39414,0.6,296
+373,Fulham,Arsenal,16:00,2011-05-22,"Craven Cottage, London",25674.0,True,16849,2874,24500,1.5000000000000002,125
+374,Man Utd,Blackpool,16:00,2011-05-22,"Old Trafford, Manchester",75400.0,True,82418,3542,74197,0.0,254
+375,Newcastle,West Brom,16:00,2011-05-22,"Sports Direct Arena, Newcastle",51678.0,True,341405,13636,52258,3.0,-101
+376,Stoke,Wigan,16:00,2011-05-22,"Britannia Stadium, Stoke",27566.0,True,80980,3838,27500,0.75,-130
+377,Spurs,Birmingham,16:00,2011-05-22,"White Hart Lane, London",36119.0,True,187622,8950,36284,0.5,2
+378,West Ham,Sunderland,16:00,2011-05-22,"Boleyn Ground, London",32792.0,True,444951,17396,35345,1.5,-151
+379,Wolves,Blackburn,16:00,2011-05-22,"Molineux Stadium, Wolverhampton",29009.0,True,161111,6723,31750,1.5,-49

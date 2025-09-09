@@ -1,0 +1,381 @@
+,Home Team,Away Team,KO Time,Match Date,Stadium,Attendance,Weekend,Distance between stadiums,Travel duration between stadiums,Capacity,AP Diff,5Y GD
+0,Arsenal,Man City,16:00,2018-08-12,"Emirates Stadium, London",59934.0,True,318869,13763,60704,0.6000000000000001,407
+1,Bournemouth,Cardiff,15:00,2018-08-11,"Vitality Stadium, Bournemouth",10353.0,True,256631,10301,11307,0.0,-92
+2,Fulham,Crystal Palace,15:00,2018-08-11,"Craven Cottage, London",24821.0,True,15205,2677,24500,1.5,-99
+3,Huddersfield,Chelsea,15:00,2018-08-11,"John Smith's Stadium, Huddersfield",24121.0,True,326118,14554,24500,1.5,137
+4,Liverpool,West Ham,13:30,2018-08-12,"Anfield, Liverpool",53235.0,True,366001,15023,61276,0.8999999999999999,113
+5,Man Utd,Leicester,20:00,2018-08-10,"Old Trafford, Manchester",74439.0,False,172443,7744,74197,1.125,125
+6,Newcastle,Spurs,12:30,2018-08-11,"St. James' Park, Newcastle",51749.0,True,454171,17451,52258,0.0,73
+7,Southampton,Burnley,13:30,2018-08-12,"St. Mary's Stadium, Southampton",30784.0,True,412624,16098,32384,0.5,-23
+8,Watford,Brighton,15:00,2018-08-11,"Vicarage Road, Watford",20051.0,True,131205,5505,22200,1.5,-78
+9,Wolves,Everton,17:30,2018-08-11,"Molineux Stadium, Wolverhampton",31231.0,True,141680,6357,31750,0.0,28
+10,Brighton,Man Utd,16:00,2018-08-19,"American Express Stadium, Falmer",30592.0,True,417051,15735,31876,0.0,105
+11,Burnley,Watford,13:30,2018-08-19,"Turf Moor, Burnley",18822.0,True,349381,13855,21744,1.5,-102
+12,Cardiff,Newcastle,12:30,2018-08-18,"Cardiff City Stadium, Cardiff",30720.0,True,508669,20789,33280,3.0,-110
+13,Chelsea,Arsenal,17:30,2018-08-18,"Stamford Bridge, London",40491.0,True,12697,2720,40173,1.2,314
+14,Crystal Palace,Liverpool,20:00,2018-08-20,"Selhurst Park, London",25750.0,False,399416,16422,25486,0.3,96
+15,Everton,Southampton,15:00,2018-08-18,"Goodison Park, Liverpool",38601.0,True,379793,15545,39414,0.0,49
+16,Leicester,Wolves,15:00,2018-08-18,"King Power Stadium, Leicester",32043.0,True,96444,4625,32259,0.0,0
+17,Man City,Huddersfield,13:30,2018-08-19,"Etihad Stadium, Manchester",54021.0,True,43128,3005,52900,1.5,230
+18,Spurs,Fulham,15:00,2018-08-18,"Wembley Stadium, London",58297.0,True,30941,3758,90000,3.0,96
+19,West Ham,Bournemouth,15:00,2018-08-18,"London Stadium, London",56888.0,True,234518,9684,62500,0.0,-87
+20,Arsenal,West Ham,15:00,2018-08-25,"Emirates Stadium, London",59830.0,True,8705,1980,60704,1.7999999999999998,110
+21,Bournemouth,Everton,15:00,2018-08-25,"Vitality Stadium, Bournemouth",10654.0,True,422587,16197,11307,0.5,-22
+22,Fulham,Burnley,16:00,2018-08-26,"Craven Cottage, London",23438.0,True,385003,15317,24500,0.0,-89
+23,Huddersfield,Cardiff,15:00,2018-08-25,"John Smith's Stadium, Huddersfield",21193.0,True,356306,15021,24500,0.0,-72
+24,Liverpool,Brighton,17:30,2018-08-25,"Anfield, Liverpool",53294.0,True,435468,16392,61276,3.0,130
+25,Man Utd,Spurs,20:00,2018-08-27,"Old Trafford, Manchester",74400.0,False,315029,13600,74197,0.0,266
+26,Newcastle,Chelsea,16:00,2018-08-26,"St. James' Park, Newcastle",51791.0,True,453627,19286,52258,0.375,99
+27,Southampton,Leicester,15:00,2018-08-25,"St. Mary's Stadium, Southampton",29925.0,True,235864,9611,32384,0.375,21
+28,Watford,Crystal Palace,13:30,2018-08-26,"Vicarage Road, Watford",20014.0,True,94759,5368,22200,1.0,-112
+29,Wolves,Man City,12:30,2018-08-25,"Molineux Stadium, Wolverhampton",31322.0,True,122884,5730,31750,0.0,260
+30,Brighton,Fulham,15:00,2018-09-01,"American Express Stadium, Falmer",30526.0,True,96097,4885,31876,0.0,-65
+31,Burnley,Man Utd,16:00,2018-09-02,"Turf Moor, Burnley",21525.0,True,57292,2944,21744,1.5,81
+32,Cardiff,Arsenal,13:30,2018-09-02,"Cardiff City Stadium, Cardiff",32316.0,True,250589,12082,33280,3.0,105
+33,Chelsea,Bournemouth,15:00,2018-09-01,"Stamford Bridge, London",40178.0,True,165859,7339,40173,1.0,117
+34,Crystal Palace,Southampton,15:00,2018-09-01,"Selhurst Park, London",25495.0,True,146388,7349,25486,1.2000000000000002,-33
+35,Everton,Huddersfield,15:00,2018-09-01,"Goodison Park, Liverpool",38767.0,True,98665,5247,39414,3.0,-2
+36,Leicester,Liverpool,12:30,2018-09-01,"King Power Stadium, Leicester",32149.0,True,197223,8783,32259,1.125,150
+37,Man City,Newcastle,17:30,2018-09-01,"Etihad Stadium, Manchester",53946.0,True,227786,9396,52900,2.625,192
+38,Watford,Spurs,16:00,2018-09-02,"Vicarage Road, Watford",20141.0,True,32452,2538,22200,2.5,83
+39,West Ham,Wolves,15:00,2018-09-01,"London Stadium, London",56947.0,True,243741,10788,62500,0.0,-37
+40,Bournemouth,Leicester,15:00,2018-09-15,"Vitality Stadium, Bournemouth",10543.0,True,275795,10671,11307,0.4999999999999999,-50
+41,Chelsea,Cardiff,15:00,2018-09-15,"Stamford Bridge, London",40499.0,True,240331,10470,40173,3.0,125
+42,Everton,West Ham,16:00,2018-09-16,"Goodison Park, Liverpool",39161.0,True,366701,15045,39414,1.2,-9
+43,Huddersfield,Crystal Palace,15:00,2018-09-15,"John Smith's Stadium, Huddersfield",23696.0,True,363350,16414,24500,0.0,-84
+44,Man City,Fulham,15:00,2018-09-15,"Etihad Stadium, Manchester",53307.0,True,336540,13540,52900,3.0,215
+45,Newcastle,Arsenal,15:00,2018-09-15,"St. James' Park, Newcastle",52165.0,True,440143,18247,52258,2.25,79
+46,Southampton,Brighton,20:00,2018-09-17,"St. Mary's Stadium, Southampton",28811.0,False,105740,5251,32384,0.0,1
+47,Spurs,Liverpool,12:30,2018-09-15,"Wembley Stadium, London",80188.0,True,337290,14472,90000,1.2,291
+48,Watford,Man Utd,17:30,2018-09-15,"Vicarage Road, Watford",20537.0,True,297373,11840,22200,2.0,67
+49,Wolves,Burnley,13:30,2018-09-16,"Molineux Stadium, Wolverhampton",30406.0,True,171648,7317,31750,0.0,-44
+50,Arsenal,Everton,16:00,2018-09-23,"Emirates Stadium, London",59964.0,True,337666,14390,60704,1.2,175
+51,Brighton,Spurs,17:30,2018-09-22,"American Express Stadium, Falmer",30531.0,True,134216,6018,31876,1.5,121
+52,Burnley,Bournemouth,15:00,2018-09-22,"Turf Moor, Burnley",18636.0,True,453385,17809,21744,0.0,-94
+53,Cardiff,Man City,15:00,2018-09-22,"Cardiff City Stadium, Cardiff",32321.0,True,305952,12926,33280,0.0,218
+54,Crystal Palace,Newcastle,15:00,2018-09-22,"Selhurst Park, London",25679.0,True,499231,20272,25486,1.125,-122
+55,Fulham,Watford,12:30,2018-09-22,"Craven Cottage, London",23418.0,True,48582,3334,24500,0.0,-103
+56,Leicester,Huddersfield,15:00,2018-09-22,"King Power Stadium, Leicester",31676.0,True,154642,7608,32259,1.5,-30
+57,Liverpool,Southampton,15:00,2018-09-22,"Anfield, Liverpool",50965.0,True,379093,15523,61276,0.9,171
+58,Man Utd,Wolves,15:00,2018-09-22,"Old Trafford, Manchester",74489.0,True,118794,5496,74197,0.0,125
+59,West Ham,Chelsea,13:30,2018-09-23,"London Stadium, London",56875.0,True,19346,3636,62500,0.9,130
+60,Arsenal,Watford,15:00,2018-09-29,"Emirates Stadium, London",60019.0,True,29804,2601,60704,1.0,89
+61,Bournemouth,Crystal Palace,20:00,2018-10-01,"Vitality Stadium, Bournemouth",10199.0,False,186100,8356,11307,0.0,-104
+62,Cardiff,Burnley,16:00,2018-09-30,"Cardiff City Stadium, Cardiff",30411.0,True,354716,14514,33280,0.0,-86
+63,Chelsea,Liverpool,17:30,2018-09-29,"Stamford Bridge, London",40625.0,True,355119,14351,40173,0.6000000000000001,317
+64,Everton,Fulham,15:00,2018-09-29,"Goodison Park, Liverpool",38788.0,True,354338,13985,39414,3.0,-17
+65,Huddersfield,Spurs,15:00,2018-09-29,"John Smith's Stadium, Huddersfield",23885.0,True,339425,13621,24500,3.0,111
+66,Man City,Brighton,15:00,2018-09-29,"Etihad Stadium, Manchester",54152.0,True,418369,15969,52900,3.0,240
+67,Newcastle,Leicester,15:00,2018-09-29,"St. James' Park, Newcastle",51523.0,True,302856,12382,52258,1.0,-68
+68,West Ham,Man Utd,12:30,2018-09-29,"London Stadium, London",56938.0,True,347912,14197,62500,1.2,88
+69,Wolves,Southampton,15:00,2018-09-29,"Molineux Stadium, Wolverhampton",31147.0,True,256279,10875,31750,0.0,21
+70,Brighton,West Ham,20:00,2018-10-05,"American Express Stadium, Falmer",30544.0,False,126311,5720,31876,3.0,-57
+71,Burnley,Huddersfield,15:00,2018-10-06,"Turf Moor, Burnley",20533.0,True,41114,3682,21744,0.0,-74
+72,Crystal Palace,Wolves,15:00,2018-10-06,"Selhurst Park, London",25715.0,True,264329,12036,25486,0.0,-54
+73,Fulham,Arsenal,12:00,2018-10-07,"Craven Cottage, London",25401.0,True,16849,2874,24500,3.0,102
+74,Leicester,Everton,15:00,2018-10-06,"King Power Stadium, Leicester",32007.0,True,197896,8828,32259,0.0,28
+75,Liverpool,Man City,16:30,2018-10-07,"Anfield, Liverpool",52117.0,True,57458,3131,61276,0.8999999999999999,410
+76,Man Utd,Newcastle,17:30,2018-10-06,"Old Trafford, Manchester",74519.0,True,234629,10091,74197,0.75,57
+77,Southampton,Chelsea,14:15,2018-10-07,"St. Mary's Stadium, Southampton",27077.0,True,125076,6000,32384,1.7999999999999998,188
+78,Spurs,Cardiff,15:00,2018-10-06,"Wembley Stadium, London",43268.0,True,256906,12189,90000,3.0,99
+79,Watford,Bournemouth,15:00,2018-10-06,"Vicarage Road, Watford",20139.0,True,170121,7057,22200,0.4999999999999999,-108
+80,Arsenal,Leicester,20:00,2018-10-22,"Emirates Stadium, London",59886.0,False,157963,7710,60704,1.5,147
+81,Bournemouth,Southampton,15:00,2018-10-20,"Vitality Stadium, Bournemouth",10986.0,True,50882,2519,11307,1.0,-29
+82,Cardiff,Fulham,15:00,2018-10-20,"Cardiff City Stadium, Cardiff",29681.0,True,238741,10069,33280,3.0,-87
+83,Chelsea,Man Utd,12:30,2018-10-20,"Stamford Bridge, London",40721.0,True,335584,13425,40173,0.6000000000000001,292
+84,Everton,Crystal Palace,16:00,2018-10-21,"Goodison Park, Liverpool",38668.0,True,399721,16277,39414,0.2999999999999998,-26
+85,Huddersfield,Liverpool,17:30,2018-10-20,"John Smith's Stadium, Huddersfield",24263.0,True,99799,5356,24500,3.0,120
+86,Man City,Burnley,15:00,2018-10-20,"Etihad Stadium, Manchester",54094.0,True,46434,2734,52900,1.0,216
+87,Newcastle,Brighton,15:00,2018-10-20,"St. James' Park, Newcastle",50329.0,True,560597,21268,52258,1.5,-88
+88,West Ham,Spurs,15:00,2018-10-20,"London Stadium, London",56921.0,True,19300,1600,62500,0.0,104
+89,Wolves,Watford,15:00,2018-10-20,"Molineux Stadium, Wolverhampton",31144.0,True,192538,8311,31750,0.0,-58
+90,Brighton,Wolves,15:00,2018-10-27,"American Express Stadium, Falmer",30654.0,True,301500,12274,31876,0.0,-20
+91,Burnley,Chelsea,13:30,2018-10-28,"Turf Moor, Burnley",21430.0,True,388130,15175,21744,1.0,123
+92,Crystal Palace,Arsenal,13:30,2018-10-28,"Selhurst Park, London",25718.0,True,20588,4110,25486,2.1,93
+93,Fulham,Bournemouth,15:00,2018-10-27,"Craven Cottage, London",25071.0,True,165101,7300,24500,0.0,-95
+94,Leicester,West Ham,17:30,2018-10-27,"King Power Stadium, Leicester",31848.0,True,188319,8516,32259,0.75,-37
+95,Liverpool,Cardiff,15:00,2018-10-27,"Anfield, Liverpool",53373.0,True,323430,13412,61276,3.0,108
+96,Man Utd,Everton,16:00,2018-10-28,"Old Trafford, Manchester",74525.0,True,54596,3024,74197,0.5999999999999999,153
+97,Southampton,Newcastle,15:00,2018-10-27,"St. Mary's Stadium, Southampton",30736.0,True,527676,20922,32384,1.125,-47
+98,Spurs,Man City,20:00,2018-10-29,"Wembley Stadium, London",56854.0,False,319168,13890,90000,0.8999999999999999,401
+99,Watford,Huddersfield,15:00,2018-10-27,"Vicarage Road, Watford",20457.0,True,281382,12463,22200,3.0,-88
+100,Arsenal,Liverpool,17:30,2018-11-03,"Emirates Stadium, London",59993.0,True,336992,14345,60704,0.6000000000000001,297
+101,Bournemouth,Man Utd,12:30,2018-11-03,"Vitality Stadium, Bournemouth",10792.0,True,402379,15227,11307,1.5,75
+102,Cardiff,Leicester,15:00,2018-11-03,"Cardiff City Stadium, Cardiff",30877.0,True,240039,10277,33280,0.0,-42
+103,Chelsea,Crystal Palace,16:00,2018-11-04,"Stamford Bridge, London",40407.0,True,13906,2453,40173,0.6000000000000001,113
+104,Everton,Brighton,15:00,2018-11-03,"Goodison Park, Liverpool",38966.0,True,436167,16414,39414,1.5,8
+105,Huddersfield,Fulham,20:00,2018-11-05,"John Smith's Stadium, Huddersfield",17082.0,False,324651,14411,24500,0.0,-75
+106,Man City,Southampton,15:00,2018-11-04,"Etihad Stadium, Manchester",53916.0,True,361995,15100,52900,1.7999999999999998,281
+107,Newcastle,Watford,15:00,2018-11-03,"St. James' Park, Newcastle",49157.0,True,429919,17287,52258,3.0,-126
+108,West Ham,Burnley,15:00,2018-11-03,"London Stadium, London",56862.0,True,398089,16127,62500,1.5,-81
+109,Wolves,Spurs,19:45,2018-11-03,"Molineux Stadium, Wolverhampton",31185.0,True,212543,9883,31750,0.0,141
+110,Arsenal,Wolves,16:30,2018-11-11,"Emirates Stadium, London",60030.0,True,213285,10011,60704,0.0,147
+111,Cardiff,Brighton,12:30,2018-11-10,"Cardiff City Stadium, Cardiff",29402.0,True,320369,12521,33280,0.0,-62
+112,Chelsea,Everton,14:15,2018-11-11,"Stamford Bridge, London",40345.0,True,355793,14396,40173,1.2,195
+113,Crystal Palace,Spurs,17:30,2018-11-10,"Selhurst Park, London",25685.0,True,43059,4547,25486,2.1,87
+114,Huddersfield,West Ham,15:00,2018-11-10,"John Smith's Stadium, Huddersfield",24069.0,True,340062,13696,24500,3.0,-67
+115,Leicester,Burnley,15:00,2018-11-10,"King Power Stadium, Leicester",32184.0,True,227864,9788,32259,0.5,-44
+116,Liverpool,Fulham,12:00,2018-11-11,"Anfield, Liverpool",53128.0,True,353638,13963,61276,3.0,105
+117,Man City,Man Utd,16:30,2018-11-11,"Etihad Stadium, Manchester",54316.0,True,6366,742,52900,0.5999999999999999,385
+118,Newcastle,Bournemouth,15:00,2018-11-10,"St. James' Park, Newcastle",49266.0,True,583873,22717,52258,0.75,-118
+119,Southampton,Watford,15:00,2018-11-10,"St. Mary's Stadium, Southampton",28153.0,True,128681,5919,32384,0.5,-37
+120,Bournemouth,Arsenal,13:30,2018-11-25,"Vitality Stadium, Bournemouth",10792.0,True,175389,8928,11307,1.5,97
+121,Brighton,Leicester,15:00,2018-11-24,"American Express Stadium, Falmer",30553.0,True,263516,10829,31876,3.0,-20
+122,Burnley,Newcastle,20:30,2018-11-26,"Turf Moor, Burnley",20628.0,False,185887,9025,21744,0.75,-112
+123,Everton,Cardiff,15:00,2018-11-24,"Goodison Park, Liverpool",39139.0,True,324130,13434,39414,1.5,-14
+124,Fulham,Southampton,15:00,2018-11-24,"Craven Cottage, London",24603.0,True,123834,6083,24500,3.0,-24
+125,Man Utd,Crystal Palace,15:00,2018-11-24,"Old Trafford, Manchester",74516.0,True,377690,15496,74197,2.7,71
+126,Spurs,Chelsea,17:30,2018-11-24,"Wembley Stadium, London",55465.0,True,33943,3850,90000,0.3,308
+127,Watford,Liverpool,15:00,2018-11-24,"Vicarage Road, Watford",20540.0,True,316909,12766,22200,1.5,92
+128,West Ham,Man City,15:00,2018-11-24,"London Stadium, London",56886.0,True,349325,14540,62500,1.5000000000000002,223
+129,Wolves,Huddersfield,16:00,2018-11-25,"Molineux Stadium, Wolverhampton",30130.0,True,171281,7800,31750,0.0,-30
+130,Arsenal,Spurs,14:05,2018-12-02,"Emirates Stadium, London",59973.0,True,7291,1455,60704,0.0,288
+131,Cardiff,Wolves,20:00,2018-11-30,"Cardiff City Stadium, Cardiff",30213.0,False,185350,8984,33280,0.0,-42
+132,Chelsea,Fulham,12:00,2018-12-02,"Stamford Bridge, London",40551.0,True,3102,621,40173,3.0,122
+133,Crystal Palace,Burnley,15:00,2018-12-01,"Selhurst Park, London",25098.0,True,430058,17427,25486,0.5,-98
+134,Huddersfield,Brighton,15:00,2018-12-01,"John Smith's Stadium, Huddersfield",22973.0,True,406480,16839,24500,1.5,-50
+135,Leicester,Watford,15:00,2018-12-01,"King Power Stadium, Leicester",31353.0,True,138675,6279,32259,1.0,-58
+136,Liverpool,Everton,16:15,2018-12-02,"Anfield, Liverpool",51756.0,True,2002,336,61276,1.2000000000000002,178
+137,Man City,Bournemouth,15:00,2018-12-01,"Etihad Stadium, Manchester",54409.0,True,403262,16318,52900,3.0,210
+138,Newcastle,West Ham,15:00,2018-12-01,"St. James' Park, Newcastle",51853.0,True,454808,17526,52258,1.125,-105
+139,Southampton,Man Utd,17:30,2018-12-01,"St. Mary's Stadium, Southampton",30187.0,True,362447,14167,32384,0.6000000000000001,146
+140,Bournemouth,Huddersfield,19:45,2018-12-04,"Vitality Stadium, Bournemouth",9980.0,False,419317,17034,11307,0.0,-80
+141,Brighton,Crystal Palace,19:45,2018-12-04,"American Express Stadium, Falmer",29663.0,False,73614,3996,31876,1.5,-74
+142,Burnley,Liverpool,19:45,2018-12-05,"Turf Moor, Burnley",21741.0,False,86148,4192,21744,1.5,106
+143,Fulham,Leicester,19:45,2018-12-05,"Craven Cottage, London",22881.0,False,181290,8481,24500,0.0,-45
+144,Man Utd,Arsenal,20:00,2018-12-05,"Old Trafford, Manchester",74507.0,False,314910,13514,74197,0.9,272
+145,Watford,Man City,20:00,2018-12-04,"Vicarage Road, Watford",20389.0,False,298786,12183,22200,3.0,202
+146,West Ham,Cardiff,19:45,2018-12-04,"London Stadium, London",56811.0,False,308846,12840,62500,3.0,-79
+147,Wolves,Chelsea,19:45,2018-12-05,"Molineux Stadium, Wolverhampton",31300.0,False,235868,9506,31750,0.0,167
+148,Everton,Newcastle,19:45,2018-12-05,"Goodison Park, Liverpool",39350.0,False,276480,11517,39414,2.25,-40
+149,Spurs,Southampton,20:00,2018-12-05,"Wembley Stadium, London",33012.0,False,163094,7816,90000,1.7999999999999998,162
+150,Arsenal,Huddersfield,15:00,2018-12-08,"Emirates Stadium, London",59893.0,True,301465,14042,60704,3.0,117
+151,Bournemouth,Liverpool,12:30,2018-12-08,"Vitality Stadium, Bournemouth",10752.0,True,421914,16152,11307,1.5,100
+152,Burnley,Brighton,15:00,2018-12-08,"Turf Moor, Burnley",18497.0,True,468492,17460,21744,0.0,-64
+153,Cardiff,Southampton,15:00,2018-12-08,"Cardiff City Stadium, Cardiff",30067.0,True,215860,9135,33280,0.0,-21
+154,Chelsea,Man City,17:30,2018-12-08,"Stamford Bridge, London",40571.0,True,336997,13768,40173,0.0,427
+155,Everton,Watford,20:00,2018-12-10,"Goodison Park, Liverpool",38400.0,False,317056,12808,39414,0.0,-30
+156,Leicester,Spurs,19:45,2018-12-08,"King Power Stadium, Leicester",31957.0,True,158679,7852,32259,0.75,141
+157,Man Utd,Fulham,15:00,2018-12-08,"Old Trafford, Manchester",74523.0,True,332306,13204,74197,1.5,80
+158,Newcastle,Wolves,16:00,2018-12-09,"St. James' Park, Newcastle",50223.0,True,328238,13720,52258,0.0,-68
+159,West Ham,Crystal Palace,15:00,2018-12-08,"London Stadium, London",56995.0,True,23457,3247,62500,0.3,-91
+160,Brighton,Chelsea,13:30,2018-12-16,"American Express Stadium, Falmer",30645.0,True,97201,5245,31876,3.0,147
+161,Crystal Palace,Leicester,15:00,2018-12-15,"Selhurst Park, London",24738.0,True,226345,10591,25486,0.375,-54
+162,Fulham,West Ham,17:30,2018-12-15,"Craven Cottage, London",24081.0,True,22141,3793,24500,0.0,-82
+163,Huddersfield,Newcastle,15:00,2018-12-15,"John Smith's Stadium, Huddersfield",24036.0,True,189872,7714,24500,0.0,-98
+164,Liverpool,Man Utd,16:00,2018-12-16,"Anfield, Liverpool",52908.0,True,53806,2958,61276,0.9,275
+165,Man City,Everton,12:30,2018-12-15,"Etihad Stadium, Manchester",54173.0,True,58339,3296,52900,1.2,288
+166,Southampton,Arsenal,13:30,2018-12-16,"St. Mary's Stadium, Southampton",29497.0,True,135457,7869,32384,0.9,168
+167,Spurs,Burnley,15:00,2018-12-15,"Wembley Stadium, London",41645.0,True,367932,15477,90000,2.0,97
+168,Watford,Cardiff,15:00,2018-12-15,"Vicarage Road, Watford",20032.0,True,244449,10212,22200,0.0,-100
+169,Wolves,Bournemouth,15:00,2018-12-15,"Molineux Stadium, Wolverhampton",30997.0,True,297546,12093,31750,0.0,-50
+170,Arsenal,Burnley,12:30,2018-12-22,"Emirates Stadium, London",59493.0,True,367634,15350,60704,3.0,103
+171,Bournemouth,Brighton,15:00,2018-12-22,"Vitality Stadium, Bournemouth",10491.0,True,154458,6761,11307,1.5,-70
+172,Cardiff,Man Utd,17:30,2018-12-22,"Cardiff City Stadium, Cardiff",33028.0,True,304539,12583,33280,1.5,83
+173,Chelsea,Leicester,15:00,2018-12-22,"Stamford Bridge, London",40558.0,True,182049,8519,40173,1.5,167
+174,Everton,Spurs,16:00,2018-12-23,"Goodison Park, Liverpool",39319.0,True,337061,14380,39414,1.8000000000000005,169
+175,Huddersfield,Southampton,15:00,2018-12-22,"John Smith's Stadium, Huddersfield",22384.0,True,394410,16625,24500,0.0,-9
+176,Man City,Crystal Palace,15:00,2018-12-22,"Etihad Stadium, Manchester",54340.0,True,381923,15832,52900,2.1,206
+177,Newcastle,Fulham,15:00,2018-12-22,"St. James' Park, Newcastle",51237.0,True,450625,19195,52258,0.0,-113
+178,West Ham,Watford,15:00,2018-12-22,"London Stadium, London",56833.0,True,50052,3730,62500,0.5,-95
+179,Wolves,Liverpool,20:00,2018-12-21,"Molineux Stadium, Wolverhampton",31358.0,False,141006,6312,31750,0.0,150
+180,Brighton,Arsenal,17:15,2018-12-26,"American Express Stadium, Falmer",30608.0,False,133875,7107,31876,0.0,127
+181,Burnley,Everton,15:00,2018-12-26,"Turf Moor, Burnley",21484.0,False,81011,4009,21744,0.0,-16
+182,Crystal Palace,Cardiff,15:00,2018-12-26,"Selhurst Park, London",25206.0,False,253163,12711,25486,3.0,-96
+183,Fulham,Wolves,12:30,2018-12-26,"Craven Cottage, London",24382.0,False,219275,9927,24500,0.0,-45
+184,Leicester,Man City,15:00,2018-12-26,"King Power Stadium, Leicester",32090.0,False,179100,8201,32259,1.125,260
+185,Liverpool,Newcastle,15:00,2018-12-26,"Anfield, Liverpool",53318.0,False,282623,11616,61276,0.375,82
+186,Man Utd,Huddersfield,15:00,2018-12-26,"Old Trafford, Manchester",74523.0,False,49972,3700,74197,0.0,95
+187,Southampton,West Ham,19:45,2018-12-27,"St. Mary's Stadium, Southampton",31654.0,False,192937,8499,32384,0.0,-16
+188,Spurs,Bournemouth,15:00,2018-12-26,"Wembley Stadium, London",45154.0,False,204361,9034,90000,2.5,91
+189,Watford,Chelsea,19:30,2018-12-26,"Vicarage Road, Watford",20415.0,False,50843,3220,22200,1.0,109
+190,Brighton,Everton,15:00,2018-12-29,"American Express Stadium, Falmer",30597.0,True,437260,16705,31876,1.5,8
+191,Burnley,West Ham,14:15,2018-12-30,"Turf Moor, Burnley",20933.0,True,399026,16092,21744,1.5,-81
+192,Crystal Palace,Chelsea,12:00,2018-12-30,"Selhurst Park, London",25781.0,True,14262,2582,25486,0.6000000000000001,113
+193,Fulham,Huddersfield,15:00,2018-12-29,"Craven Cottage, London",24423.0,True,324792,14813,24500,0.0,-75
+194,Leicester,Cardiff,15:00,2018-12-29,"King Power Stadium, Leicester",32047.0,True,241022,10388,32259,0.0,-42
+195,Liverpool,Arsenal,17:30,2018-12-29,"Anfield, Liverpool",53326.0,True,336242,14273,61276,0.6000000000000001,297
+196,Man Utd,Bournemouth,16:30,2018-12-30,"Old Trafford, Manchester",74556.0,True,399028,15982,74197,1.5,75
+197,Southampton,Man City,14:15,2018-12-30,"St. Mary's Stadium, Southampton",31381.0,True,363860,14510,32384,1.7999999999999998,281
+198,Spurs,Wolves,15:00,2018-12-29,"Wembley Stadium, London",46356.0,True,213584,10137,90000,0.0,141
+199,Watford,Newcastle,15:00,2018-12-29,"Vicarage Road, Watford",20336.0,True,429673,17410,22200,3.0,-126
+200,Arsenal,Fulham,15:00,2019-01-01,"Emirates Stadium, London",59887.0,False,19110,3205,60704,3.0,102
+201,Bournemouth,Watford,19:45,2019-01-02,"Vitality Stadium, Bournemouth",10261.0,False,168612,6978,11307,0.4999999999999999,-108
+202,Cardiff,Spurs,17:30,2019-01-01,"Cardiff City Stadium, Cardiff",32485.0,False,278210,12068,33280,3.0,99
+203,Chelsea,Southampton,19:45,2019-01-02,"Stamford Bridge, London",40668.0,False,124592,6121,40173,1.7999999999999998,188
+204,Everton,Leicester,12:30,2019-01-01,"Goodison Park, Liverpool",39052.0,False,194474,8524,39414,0.0,28
+205,Huddersfield,Burnley,19:45,2019-01-02,"John Smith's Stadium, Huddersfield",23715.0,False,40789,3568,24500,0.0,-74
+206,Man City,Liverpool,20:00,2019-01-03,"Etihad Stadium, Manchester",54511.0,False,57665,3251,52900,0.8999999999999999,410
+207,Newcastle,Man Utd,20:00,2019-01-02,"St. James' Park, Newcastle",52217.0,False,235149,10243,52258,0.75,57
+208,West Ham,Brighton,19:45,2019-01-02,"London Stadium, London",59870.0,False,117979,5391,62500,3.0,-57
+209,Wolves,Crystal Palace,19:45,2019-01-02,"Molineux Stadium, Wolverhampton",30666.0,False,279785,11655,31750,0.0,-54
+210,Brighton,Liverpool,15:00,2019-01-12,"American Express Stadium, Falmer",30682.0,True,436586,16660,31876,3.0,130
+211,Burnley,Fulham,15:00,2019-01-12,"Turf Moor, Burnley",19316.0,True,386663,15032,21744,0.0,-89
+212,Cardiff,Huddersfield,15:00,2019-01-12,"Cardiff City Stadium, Cardiff",30725.0,True,354349,14997,33280,0.0,-72
+213,Chelsea,Newcastle,17:30,2019-01-12,"Stamford Bridge, London",40491.0,True,445343,19420,40173,0.375,99
+214,Crystal Palace,Watford,15:00,2019-01-12,"Selhurst Park, London",25010.0,True,93637,5444,25486,1.0,-112
+215,Everton,Bournemouth,14:15,2019-01-13,"Goodison Park, Liverpool",38113.0,True,421060,16763,39414,0.5,-22
+216,Leicester,Southampton,15:00,2019-01-12,"King Power Stadium, Leicester",31491.0,True,251483,10467,32259,0.375,21
+217,Man City,Wolves,20:00,2019-01-14,"Etihad Stadium, Manchester",54171.0,False,123028,5832,52900,0.0,260
+218,Spurs,Man Utd,16:30,2019-01-13,"Wembley Stadium, London",80062.0,True,317755,13547,90000,0.0,266
+219,West Ham,Arsenal,12:30,2019-01-12,"London Stadium, London",59946.0,True,8805,1885,62500,1.7999999999999998,110
+220,Arsenal,Chelsea,17:30,2019-01-19,"Emirates Stadium, London",59979.0,True,11797,2903,60704,1.2,314
+221,Bournemouth,West Ham,15:00,2019-01-19,"Vitality Stadium, Bournemouth",10495.0,True,232869,9559,11307,0.0,-87
+222,Fulham,Spurs,16:00,2019-01-20,"Craven Cottage, London",24807.0,True,31812,3887,24500,3.0,96
+223,Huddersfield,Man City,13:30,2019-01-20,"John Smith's Stadium, Huddersfield",24190.0,True,46148,3099,24500,1.5,230
+224,Liverpool,Crystal Palace,15:00,2019-01-19,"Anfield, Liverpool",53171.0,True,399022,16255,61276,0.3,96
+225,Man Utd,Brighton,15:00,2019-01-19,"Old Trafford, Manchester",74532.0,True,414135,15633,74197,0.0,105
+226,Newcastle,Cardiff,15:00,2019-01-19,"St. James' Park, Newcastle",49864.0,True,508722,20641,52258,3.0,-110
+227,Southampton,Everton,15:00,2019-01-19,"St. Mary's Stadium, Southampton",29989.0,True,382656,15138,32384,0.0,49
+228,Watford,Burnley,15:00,2019-01-19,"Vicarage Road, Watford",19510.0,True,347550,13770,22200,1.5,-102
+229,Wolves,Leicester,12:30,2019-01-19,"Molineux Stadium, Wolverhampton",31278.0,True,97086,4474,31750,0.0,0
+230,Arsenal,Cardiff,19:45,2019-01-29,"Emirates Stadium, London",59933.0,False,253965,12060,60704,3.0,105
+231,Bournemouth,Chelsea,19:45,2019-01-30,"Vitality Stadium, Bournemouth",10227.0,False,165008,7060,11307,1.0,117
+232,Fulham,Brighton,19:45,2019-01-29,"Craven Cottage, London",22008.0,False,95951,4922,24500,0.0,-65
+233,Huddersfield,Everton,19:45,2019-01-29,"John Smith's Stadium, Huddersfield",23699.0,False,100473,5401,24500,3.0,-2
+234,Man Utd,Burnley,20:00,2019-01-29,"Old Trafford, Manchester",74529.0,False,56487,2960,74197,1.5,81
+235,Wolves,West Ham,19:45,2019-01-29,"Molineux Stadium, Wolverhampton",31122.0,False,242183,10548,31750,0.0,-37
+236,Liverpool,Leicester,20:00,2019-01-30,"Anfield, Liverpool",53092.0,False,193775,8502,61276,1.125,150
+237,Newcastle,Man City,20:00,2019-01-29,"St. James' Park, Newcastle",50861.0,False,229351,9553,52258,2.625,192
+238,Southampton,Crystal Palace,19:45,2019-01-30,"St. Mary's Stadium, Southampton",28339.0,False,146168,7297,32384,1.2000000000000002,-33
+239,Spurs,Watford,20:00,2019-01-30,"Wembley Stadium, London",29164.0,False,32745,2729,90000,2.5,83
+240,Brighton,Watford,15:00,2019-02-02,"American Express Stadium, Falmer",30414.0,True,130807,5682,31876,1.5,-78
+241,Burnley,Southampton,15:00,2019-02-02,"Turf Moor, Burnley",19787.0,True,412118,16592,21744,0.5,-23
+242,Cardiff,Bournemouth,17:30,2019-02-02,"Cardiff City Stadium, Cardiff",31939.0,True,257127,10353,33280,0.0,-92
+243,Chelsea,Huddersfield,15:00,2019-02-02,"Stamford Bridge, London",40626.0,True,325551,14851,40173,1.5,137
+244,Crystal Palace,Fulham,15:00,2019-02-02,"Selhurst Park, London",25355.0,True,15751,2733,25486,1.5,-99
+245,Everton,Wolves,15:00,2019-02-02,"Goodison Park, Liverpool",39380.0,True,140826,6277,39414,0.0,28
+246,Leicester,Man Utd,14:05,2019-02-03,"King Power Stadium, Leicester",32148.0,True,177687,7858,32259,1.125,125
+247,Man City,Arsenal,16:30,2019-02-03,"Etihad Stadium, Manchester",54483.0,True,319143,13850,52900,0.6000000000000001,407
+248,Spurs,Newcastle,12:30,2019-02-02,"Wembley Stadium, London",41219.0,True,453853,17476,90000,0.0,73
+249,West Ham,Liverpool,20:00,2019-02-04,"London Stadium, London",59903.0,False,367448,15123,62500,0.8999999999999999,113
+250,Brighton,Burnley,17:30,2019-02-09,"American Express Stadium, Falmer",29323.0,True,467228,17665,31876,0.0,-64
+251,Crystal Palace,West Ham,15:00,2019-02-09,"Selhurst Park, London",25552.0,True,22425,3456,25486,0.3,-91
+252,Fulham,Man Utd,12:30,2019-02-09,"Craven Cottage, London",25001.0,True,334826,13387,24500,1.5,80
+253,Huddersfield,Arsenal,15:00,2019-02-09,"John Smith's Stadium, Huddersfield",24182.0,True,301608,13899,24500,3.0,117
+254,Liverpool,Bournemouth,15:00,2019-02-09,"Anfield, Liverpool",53178.0,True,420361,16741,61276,1.5,100
+255,Man City,Chelsea,16:00,2019-02-10,"Etihad Stadium, Manchester",54452.0,True,338007,13684,52900,0.0,427
+256,Southampton,Cardiff,15:00,2019-02-09,"St. Mary's Stadium, Southampton",31438.0,True,216699,9242,32384,0.0,-21
+257,Spurs,Leicester,13:30,2019-02-10,"Wembley Stadium, London",44154.0,True,158261,7837,90000,0.75,141
+258,Watford,Everton,15:00,2019-02-09,"Vicarage Road, Watford",20333.0,True,317582,12810,22200,0.0,-30
+259,Wolves,Newcastle,20:00,2019-02-11,"Molineux Stadium, Wolverhampton",30687.0,False,328956,13895,31750,0.0,-68
+260,Arsenal,Southampton,14:05,2019-02-24,"Emirates Stadium, London",59877.0,True,146250,7673,60704,0.9,168
+261,Bournemouth,Wolves,15:00,2019-02-23,"Vitality Stadium, Bournemouth",10671.0,True,286828,11767,11307,0.0,-50
+262,Burnley,Spurs,12:30,2019-02-23,"Turf Moor, Burnley",21338.0,True,369386,15427,21744,2.0,97
+263,Cardiff,Watford,19:45,2019-02-22,"Cardiff City Stadium, Cardiff",30387.0,False,243594,10152,33280,0.0,-100
+264,Chelsea,Brighton,19:45,2019-04-03,"Stamford Bridge, London",38593.0,False,96975,5165,40173,3.0,147
+265,Everton,Man City,19:45,2019-02-06,"Goodison Park, Liverpool",39322.0,False,58157,3153,39414,1.2,288
+266,Leicester,Crystal Palace,17:30,2019-02-23,"King Power Stadium, Leicester",31778.0,True,226986,10569,32259,0.375,-54
+267,Man Utd,Liverpool,14:05,2019-02-24,"Old Trafford, Manchester",74519.0,True,53923,2979,74197,0.9,275
+268,Newcastle,Huddersfield,15:00,2019-02-23,"St. James' Park, Newcastle",52174.0,True,190342,7788,52258,0.0,-98
+269,West Ham,Fulham,19:45,2019-02-22,"London Stadium, London",59950.0,False,21778,4032,62500,0.0,-82
+270,Arsenal,Bournemouth,19:45,2019-02-27,"Emirates Stadium, London",59618.0,False,187517,8891,60704,1.5,97
+271,Cardiff,Everton,19:45,2019-02-26,"Cardiff City Stadium, Cardiff",31849.0,False,324748,13554,33280,1.5,-14
+272,Crystal Palace,Man Utd,20:00,2019-02-27,"Selhurst Park, London",25754.0,False,379880,15497,25486,2.7,71
+273,Huddersfield,Wolves,19:45,2019-02-26,"John Smith's Stadium, Huddersfield",22714.0,False,173002,7864,24500,0.0,-30
+274,Leicester,Brighton,19:45,2019-02-26,"King Power Stadium, Leicester",30558.0,False,263432,10706,32259,3.0,-20
+275,Chelsea,Spurs,20:00,2019-02-27,"Stamford Bridge, London",40542.0,False,18446,3840,40173,0.3,308
+276,Liverpool,Watford,20:00,2019-02-27,"Anfield, Liverpool",53316.0,False,316357,12786,61276,1.5,92
+277,Man City,West Ham,20:00,2019-02-27,"Etihad Stadium, Manchester",53528.0,False,348903,14600,52900,1.5000000000000002,223
+278,Newcastle,Burnley,20:00,2019-02-26,"St. James' Park, Newcastle",48323.0,False,186004,8946,52258,0.75,-112
+279,Southampton,Fulham,19:45,2019-02-27,"St. Mary's Stadium, Southampton",27597.0,False,123609,5856,32384,3.0,-24
+280,Bournemouth,Man City,15:00,2019-03-02,"Vitality Stadium, Bournemouth",10699.0,True,403791,15570,11307,3.0,210
+281,Brighton,Huddersfield,15:00,2019-03-02,"American Express Stadium, Falmer",30182.0,True,407018,17161,31876,1.5,-50
+282,Burnley,Crystal Palace,15:00,2019-03-02,"Turf Moor, Burnley",19223.0,True,432047,17324,21744,0.5,-98
+283,Everton,Liverpool,16:15,2019-03-03,"Goodison Park, Liverpool",39335.0,True,1977,331,39414,1.2000000000000002,178
+284,Fulham,Chelsea,14:05,2019-03-03,"Craven Cottage, London",24900.0,True,3209,746,24500,3.0,122
+285,Man Utd,Southampton,15:00,2019-03-02,"Old Trafford, Manchester",74459.0,True,357761,14765,74197,0.6000000000000001,146
+286,Spurs,Arsenal,12:30,2019-03-02,"Wembley Stadium, London",81332.0,True,7261,1458,90000,0.0,288
+287,Watford,Leicester,12:00,2019-03-03,"Vicarage Road, Watford",20062.0,True,137880,6130,22200,1.0,-58
+288,West Ham,Newcastle,17:30,2019-03-02,"London Stadium, London",59910.0,True,454485,17553,62500,1.125,-105
+289,Wolves,Cardiff,15:00,2019-03-02,"Molineux Stadium, Wolverhampton",31309.0,True,200615,8764,31750,0.0,-42
+290,Arsenal,Man Utd,16:30,2019-03-10,"Emirates Stadium, London",60000.0,True,317457,13420,60704,0.9,272
+291,Cardiff,West Ham,15:00,2019-03-09,"Cardiff City Stadium, Cardiff",32458.0,True,307851,12732,33280,3.0,-79
+292,Chelsea,Wolves,14:05,2019-03-10,"Stamford Bridge, London",40692.0,True,220033,9965,40173,0.0,167
+293,Crystal Palace,Brighton,12:30,2019-03-09,"Selhurst Park, London",24972.0,True,73752,3934,25486,1.5,-74
+294,Huddersfield,Bournemouth,15:00,2019-03-09,"John Smith's Stadium, Huddersfield",22304.0,True,435677,17842,24500,0.0,-80
+295,Leicester,Fulham,15:00,2019-03-09,"King Power Stadium, Leicester",32017.0,True,181603,8278,32259,0.0,-45
+296,Liverpool,Burnley,12:00,2019-03-10,"Anfield, Liverpool",53310.0,True,83775,4261,61276,1.5,106
+297,Man City,Watford,17:30,2019-03-09,"Etihad Stadium, Manchester",54104.0,True,299258,12363,52900,3.0,202
+298,Newcastle,Everton,15:00,2019-03-09,"St. James' Park, Newcastle",52242.0,True,275874,11425,52258,2.25,-40
+299,Southampton,Spurs,15:00,2019-03-09,"St. Mary's Stadium, Southampton",31890.0,True,163297,7834,32384,1.7999999999999998,162
+300,Bournemouth,Newcastle,15:00,2019-03-16,"Vitality Stadium, Bournemouth",10625.0,True,567608,21982,11307,0.75,-118
+301,Brighton,Cardiff,19:45,2019-04-16,"American Express Stadium, Falmer",30226.0,False,321622,12805,31876,0.0,-62
+302,Burnley,Leicester,15:00,2019-03-16,"Turf Moor, Burnley",20719.0,True,226800,9571,21744,0.5,-44
+303,Everton,Chelsea,16:30,2019-03-17,"Goodison Park, Liverpool",39356.0,True,355805,14128,39414,1.2,195
+304,Fulham,Liverpool,14:15,2019-03-17,"Craven Cottage, London",25043.0,True,354361,14312,24500,3.0,105
+305,Man Utd,Man City,20:00,2019-04-24,"Old Trafford, Manchester",74431.0,False,6011,638,74197,0.5999999999999999,385
+306,Spurs,Crystal Palace,19:45,2019-04-03,"Tottenham Hotspur Stadium, London",59215.0,False,42402,4306,62850,2.1,87
+307,Watford,Southampton,19:45,2019-04-23,"Vicarage Road, Watford",19170.0,False,128854,5839,22200,0.5,-37
+308,West Ham,Huddersfield,15:00,2019-03-16,"London Stadium, London",59931.0,True,321914,13742,62500,3.0,-67
+309,Wolves,Arsenal,19:45,2019-04-24,"Molineux Stadium, Wolverhampton",31436.0,False,212424,9798,31750,0.0,147
+310,Arsenal,Newcastle,20:00,2019-04-01,"Emirates Stadium, London",59869.0,False,439620,18191,60704,2.25,79
+311,Brighton,Southampton,15:00,2019-03-30,"American Express Stadium, Falmer",30636.0,True,105720,5235,31876,0.0,1
+312,Burnley,Wolves,15:00,2019-03-30,"Turf Moor, Burnley",20990.0,True,173151,7324,21744,0.0,-44
+313,Cardiff,Chelsea,14:05,2019-03-31,"Cardiff City Stadium, Cardiff",32657.0,True,240208,10213,33280,3.0,125
+314,Crystal Palace,Huddersfield,15:00,2019-03-30,"Selhurst Park, London",25193.0,True,366661,16461,25486,0.0,-84
+315,Fulham,Man City,12:30,2019-03-30,"Craven Cottage, London",25001.0,True,336238,13730,24500,3.0,215
+316,Leicester,Bournemouth,15:00,2019-03-30,"King Power Stadium, Leicester",31530.0,True,292750,11685,32259,0.4999999999999999,-50
+317,Liverpool,Spurs,16:30,2019-03-31,"Anfield, Liverpool",53322.0,True,336361,14358,61276,1.2,291
+318,Man Utd,Watford,15:00,2019-03-30,"Old Trafford, Manchester",74543.0,True,295024,12027,74197,2.0,67
+319,West Ham,Everton,17:30,2019-03-30,"London Stadium, London",59988.0,True,368121,15167,62500,1.2,-9
+320,Bournemouth,Burnley,15:00,2019-04-06,"Vitality Stadium, Bournemouth",10446.0,True,452556,17157,11307,0.0,-94
+321,Chelsea,West Ham,20:00,2019-04-08,"Stamford Bridge, London",40537.0,False,19308,3318,40173,0.9,130
+322,Everton,Arsenal,14:05,2019-04-07,"Goodison Park, Liverpool",39400.0,True,336941,14295,39414,1.2,175
+323,Huddersfield,Leicester,15:00,2019-04-06,"John Smith's Stadium, Huddersfield",24126.0,True,154660,7508,24500,1.5,-30
+324,Man City,Cardiff,19:45,2019-04-03,"Etihad Stadium, Manchester",53559.0,False,306332,12989,52900,0.0,218
+325,Newcastle,Crystal Palace,15:00,2019-04-06,"St. James' Park, Newcastle",51926.0,True,478095,20244,52258,1.125,-122
+326,Southampton,Liverpool,20:00,2019-04-05,"St. Mary's Stadium, Southampton",31797.0,False,381982,15093,32384,0.9,171
+327,Spurs,Brighton,19:45,2019-04-23,"Tottenham Hotspur Stadium, London",56251.0,False,134310,6015,62850,1.5,121
+328,Watford,Fulham,19:45,2019-04-02,"Vicarage Road, Watford",17301.0,False,49376,3076,22200,0.0,-103
+329,Wolves,Man Utd,19:45,2019-04-02,"Molineux Stadium, Wolverhampton",31302.0,False,121471,5386,31750,0.0,125
+330,Brighton,Bournemouth,15:00,2019-04-13,"American Express Stadium, Falmer",30460.0,True,156154,6921,31876,1.5,-70
+331,Burnley,Cardiff,15:00,2019-04-13,"Turf Moor, Burnley",21480.0,True,356455,14481,21744,0.0,-86
+332,Crystal Palace,Man City,14:05,2019-04-14,"Selhurst Park, London",25721.0,True,381293,15840,25486,2.1,206
+333,Fulham,Everton,15:00,2019-04-13,"Craven Cottage, London",24971.0,True,355034,14357,24500,3.0,-17
+334,Leicester,Newcastle,20:00,2019-04-12,"King Power Stadium, Leicester",32108.0,False,302933,12556,32259,1.0,-68
+335,Liverpool,Chelsea,16:30,2019-04-14,"Anfield, Liverpool",53279.0,True,355105,14106,61276,0.6000000000000001,317
+336,Man Utd,West Ham,17:30,2019-04-13,"Old Trafford, Manchester",74478.0,True,344669,14265,74197,1.2,88
+337,Southampton,Wolves,15:00,2019-04-13,"St. Mary's Stadium, Southampton",31708.0,True,246896,10707,32384,0.0,21
+338,Spurs,Huddersfield,12:30,2019-04-13,"Tottenham Hotspur Stadium, London",58308.0,True,321282,13665,62850,3.0,111
+339,Watford,Arsenal,20:00,2019-04-15,"Vicarage Road, Watford",20480.0,False,29146,2457,22200,1.0,89
+340,Arsenal,Crystal Palace,16:00,2019-04-21,"Emirates Stadium, London",59929.0,True,20722,4101,60704,2.1,93
+341,Bournemouth,Fulham,15:00,2019-04-20,"Vitality Stadium, Bournemouth",10511.0,True,163541,6916,11307,0.0,-95
+342,Cardiff,Liverpool,16:00,2019-04-21,"Cardiff City Stadium, Cardiff",33082.0,True,324075,13509,33280,3.0,108
+343,Chelsea,Burnley,20:00,2019-04-22,"Stamford Bridge, London",40642.0,False,385761,15356,40173,1.0,123
+344,Everton,Man Utd,13:30,2019-04-21,"Goodison Park, Liverpool",39395.0,True,54506,2979,39414,0.5999999999999999,153
+345,Huddersfield,Watford,15:00,2019-04-20,"John Smith's Stadium, Huddersfield",23957.0,True,281723,12412,24500,3.0,-88
+346,Man City,Spurs,12:30,2019-04-20,"Etihad Stadium, Manchester",54489.0,True,319263,13936,52900,0.8999999999999999,401
+347,Newcastle,Southampton,17:30,2019-04-20,"St. James' Park, Newcastle",52191.0,True,542606,21499,52258,1.125,-47
+348,West Ham,Leicester,15:00,2019-04-20,"London Stadium, London",59960.0,True,188419,8487,62500,0.75,-37
+349,Wolves,Brighton,15:00,2019-04-20,"Molineux Stadium, Wolverhampton",31096.0,True,316231,11792,31750,0.0,-20
+350,Brighton,Newcastle,17:30,2019-04-27,"American Express Stadium, Falmer",30587.0,True,559168,21242,31876,1.5,-88
+351,Burnley,Man City,14:05,2019-04-28,"Turf Moor, Burnley",21605.0,True,46948,2777,21744,1.0,216
+352,Crystal Palace,Everton,15:00,2019-04-27,"Selhurst Park, London",25789.0,True,400089,16467,25486,0.2999999999999998,-26
+353,Fulham,Cardiff,15:00,2019-04-27,"Craven Cottage, London",23822.0,True,239573,10431,24500,3.0,-87
+354,Leicester,Arsenal,12:00,2019-04-28,"King Power Stadium, Leicester",32037.0,True,158560,7766,32259,1.5,147
+355,Liverpool,Huddersfield,20:00,2019-04-26,"Anfield, Liverpool",53249.0,False,97965,5225,61276,3.0,120
+356,Man Utd,Chelsea,16:30,2019-04-28,"Old Trafford, Manchester",74526.0,True,333773,13348,74197,0.6000000000000001,292
+357,Southampton,Bournemouth,15:00,2019-04-27,"St. Mary's Stadium, Southampton",31310.0,True,52488,2724,32384,1.0,-29
+358,Spurs,West Ham,12:30,2019-04-27,"Tottenham Hotspur Stadium, London",60043.0,True,19115,1588,62850,0.0,104
+359,Watford,Wolves,15:00,2019-04-27,"Vicarage Road, Watford",20323.0,True,193202,8431,22200,0.0,-58
+360,Arsenal,Brighton,16:30,2019-05-05,"Emirates Stadium, London",59965.0,True,125355,6793,60704,0.0,127
+361,Bournemouth,Spurs,12:30,2019-05-04,"Vitality Stadium, Bournemouth",10630.0,True,203229,8894,11307,2.5,91
+362,Cardiff,Crystal Palace,17:30,2019-05-04,"Cardiff City Stadium, Cardiff",32133.0,True,252724,12441,33280,3.0,-96
+363,Chelsea,Watford,14:00,2019-05-05,"Stamford Bridge, London",40650.0,True,49340,3373,40173,1.0,109
+364,Everton,Burnley,20:00,2019-05-03,"Goodison Park, Liverpool",39303.0,False,81794,4039,39414,0.0,-16
+365,Huddersfield,Man Utd,14:00,2019-05-05,"John Smith's Stadium, Huddersfield",24263.0,True,51947,3790,24500,0.0,95
+366,Man City,Leicester,20:00,2019-05-06,"Etihad Stadium, Manchester",54506.0,False,176677,8080,52900,1.125,260
+367,Newcastle,Liverpool,19:45,2019-05-04,"St. James' Park, Newcastle",52206.0,True,281010,11608,52258,0.375,82
+368,West Ham,Southampton,15:00,2019-05-04,"London Stadium, London",59961.0,True,193251,8467,62500,0.0,-16
+369,Wolves,Fulham,15:00,2019-05-04,"Molineux Stadium, Wolverhampton",30456.0,True,234401,9363,31750,0.0,-45
+370,Brighton,Man City,15:00,2019-05-12,"American Express Stadium, Falmer",30662.0,True,418464,16078,31876,3.0,240
+371,Burnley,Arsenal,15:00,2019-05-12,"Turf Moor, Burnley",21461.0,True,369267,15341,21744,3.0,103
+372,Crystal Palace,Bournemouth,15:00,2019-05-12,"Selhurst Park, London",25433.0,True,187655,8567,25486,0.0,-104
+373,Fulham,Newcastle,15:00,2019-05-12,"Craven Cottage, London",24979.0,True,449924,19361,24500,0.0,-113
+374,Leicester,Chelsea,15:00,2019-05-12,"King Power Stadium, Leicester",32140.0,True,183069,8421,32259,1.5,167
+375,Liverpool,Wolves,15:00,2019-05-12,"Anfield, Liverpool",53331.0,True,140127,6255,61276,0.0,150
+376,Man Utd,Cardiff,15:00,2019-05-12,"Old Trafford, Manchester",74457.0,True,302098,12653,74197,1.5,83
+377,Southampton,Huddersfield,15:00,2019-05-12,"St. Mary's Stadium, Southampton",30367.0,True,379385,15974,32384,0.0,-9
+378,Spurs,Everton,15:00,2019-05-12,"Tottenham Hotspur Stadium, London",60124.0,True,337964,14517,62850,1.8000000000000005,169
+379,Watford,West Ham,15:00,2019-05-12,"Vicarage Road, Watford",20067.0,True,49176,3537,22200,0.5,-95
